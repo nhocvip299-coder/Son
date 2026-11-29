@@ -117,6 +117,8 @@ const Shot: React.FC<{ seg: RefSegment; source: string; trimBefore: number; trim
   const frost = seg.frostAtMs !== undefined ? interpolate(t, [seg.frostAtMs / 1000, seg.frostAtMs / 1000 + 0.25], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
   const bgIn = seg.kind === "bg" ? (seg.blurIn ? interpolate(t, [0, 0.45], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }) : 1) : 0;
   const video = <Video src={staticFile(source)} trimBefore={trimBefore} trimAfter={trimAfter} objectFit="cover" muted={muted} volume={volume} />;
+  // [AI] video do hoa thuan (khong nguoi noi): doan bg + scene + pip:false -> trong suot, chi hien canh/do hoa
+  if (seg.kind === "bg" && seg.scene && seg.pip === false) return <AbsoluteFill />;
   if (seg.kind === "bg" && seg.pip !== false) {
     // [SUA theo nguoi dung] canh tram KHONG phu kin: nguoi noi thu vao khung bo goc (duoi-trai), noi dung do hoa o tren
     const R = PIP;

@@ -1368,6 +1368,70 @@ const StockBar: React.FC<{ c: Cues }> = ({ c }) => {
 
 Object.assign(SCENES, { location: Location, scarcity: Scarcity });
 
+// ---------- Nen BAN TIN CHUYEN GIA (video do hoa thong tin, khong nguoi noi) ----------
+/** Xanh da tram + luoi vang dong mo + o dat (lo dau gia) troi cham + vet sang quet: sang trong, khong den. */
+const BriefBg: React.FC<{ c: Cues }> = () => {
+  const { t } = useSec();
+  const sweep = ((t * 90) % 1700) - 400;
+  return (
+    <Svg>
+      <defs>
+        <linearGradient id="brief" x1="0" y1="0" x2="0.4" y2="1">
+          <stop offset="0" stopColor="#3D5A63" />
+          <stop offset="0.55" stopColor="#2C434B" />
+          <stop offset="1" stopColor="#22353C" />
+        </linearGradient>
+        <linearGradient id="bshine" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stopColor="#fff" stopOpacity="0" />
+          <stop offset="0.5" stopColor="#fff" stopOpacity="0.07" />
+          <stop offset="1" stopColor="#fff" stopOpacity="0" />
+        </linearGradient>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#brief)" />
+      <g stroke="#C9A24A" strokeOpacity="0.08" strokeWidth="2">
+        {Array.from({ length: 19 }, (_, i) => <line key={`v${i}`} x1={i * 60} y1="0" x2={i * 60} y2="1920" />)}
+        {Array.from({ length: 33 }, (_, i) => <line key={`h${i}`} x1="0" y1={i * 60} x2="1080" y2={i * 60} />)}
+      </g>
+      {/* o dat (lo dau gia) troi cham */}
+      <g stroke="#C9A24A" strokeOpacity="0.22" strokeWidth="3" fill="none" transform={`translate(${-60 + Math.sin(t * 0.25) * 30} ${1500 - t * 6})`}>
+        {Array.from({ length: 12 }, (_, i) => <rect key={i} x={(i % 6) * 190} y={Math.floor(i / 6) * 150} width="170" height="130" rx="6" />)}
+      </g>
+      <rect x={sweep} y="0" width="380" height="1920" fill="url(#bshine)" transform="skewX(-15)" />
+      <rect x="0" y="0" width="1080" height="8" fill="#C9A24A" opacity="0.8" />
+    </Svg>
+  );
+};
+/** Khung ban tin: tieu de co dinh + chi bao chuong + nguon so lieu */
+const BriefFrame: React.FC<{ c: Cues }> = ({ c }) => {
+  const { t } = useSec();
+  const secs = [["Phiên đấu giá", c.s1], ["Kết quả", c.s2], ["Bối cảnh", c.s3], ["Nhận định", c.s4]] as const;
+  const cur = secs.reduce((k, [, at], i) => (t >= at ? i : k), -1);
+  const pin = interpolate(t, [0.2, 0.8], [0, 1], { ...C, easing: Easing.out(Easing.cubic) });
+  return (
+    <AbsoluteFill style={{ opacity: pin }}>
+      <div style={{ position: "absolute", left: 60, right: 60, top: 236, display: "flex", alignItems: "center", gap: 18 }}>
+        <div style={{ width: 10, height: 64, background: "#C9A24A", borderRadius: 4 }} />
+        <div>
+          <div style={{ fontFamily: RT.font.punch, fontWeight: 800, fontSize: 28, letterSpacing: 5, color: "#C9A24A" }}>PHÂN TÍCH THỊ TRƯỜNG</div>
+          <div style={{ fontFamily: RT.font.punch, fontWeight: 800, fontSize: 40, color: "#E9E2D6" }}>Đấu giá đất Văn Giang · Hưng Yên</div>
+        </div>
+      </div>
+      <div style={{ position: "absolute", left: 60, right: 60, top: 345, display: "flex", gap: 10 }}>
+        {secs.map(([name], i) => (
+          <div key={name} style={{ flex: 1 }}>
+            <div style={{ height: 6, borderRadius: 3, background: i <= cur ? "#C9A24A" : "rgba(233,226,214,0.18)" }} />
+            <div style={{ marginTop: 8, fontFamily: RT.font.punch, fontWeight: 700, fontSize: 22, color: i === cur ? "#E9E2D6" : "rgba(233,226,214,0.4)" }}>{`${i + 1}. ${name}`}</div>
+          </div>
+        ))}
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1415, textAlign: "center", fontFamily: RT.font.punch, fontWeight: 600, fontSize: 24, color: "rgba(233,226,214,0.55)" }}>
+        Số liệu: phiên đấu giá xã Phụng Công, Văn Giang (tổng hợp)
+      </div>
+    </AbsoluteFill>
+  );
+};
+Object.assign(SCENES, { briefBg: BriefBg });
+
 const LOWER: Record<string, React.FC<{ c: Cues }>> = {
   landTax: Timeline,
   taxCalc: Formula,
@@ -1388,6 +1452,7 @@ const LOWER: Record<string, React.FC<{ c: Cues }>> = {
   deadline: Countdown,
   location: SpecTable52,
   scarcity: StockBar,
+  briefBg: BriefFrame,
 };
 
 export const IllustratedScene: React.FC<{ name: string; cues?: Cues }> = ({ name, cues = {} }) => {
@@ -1395,9 +1460,9 @@ export const IllustratedScene: React.FC<{ name: string; cues?: Cues }> = ({ name
   const S = SCENES[name];
   const out = interpolate(t, [D - 0.2, D], [1, 0], C);
   return (
-    <AbsoluteFill style={{ backgroundColor: "#E9E2D6", overflow: "hidden" }}>
-      <Sky />
-      <AbsoluteFill style={{ opacity: out, scale: "1.1", transformOrigin: `540px ${GY}px` }}>{S ? <S c={cues} /> : null}</AbsoluteFill>
+    <AbsoluteFill style={{ backgroundColor: name === "briefBg" ? "#2C434B" : "#E9E2D6", overflow: "hidden" }}>
+      {name === "briefBg" ? null : <Sky />}
+      <AbsoluteFill style={{ opacity: name === "briefBg" ? 1 : out, scale: name === "briefBg" ? "1" : "1.1", transformOrigin: `540px ${GY}px` }}>{S ? <S c={cues} /> : null}</AbsoluteFill>
       {LOWER[name] ? <AbsoluteFill style={{ opacity: out }}>{React.createElement(LOWER[name], { c: cues })}</AbsoluteFill> : null}
     </AbsoluteFill>
   );

@@ -17,3 +17,5 @@ Nguồn: Drive folder 1DPXF5MDuuwhFRoInH83Yoql1FNvsZS4I — 21 clip (A001_* 4K30
 | A_09281022_C034/C035 | 11,1 + 19s | Đĩa cơm tấm cận: sườn, trứng, chả, bì, đồ chua, dưa |
 | A_09281024_C036/C037 | 4,2 + 25,8s | Đĩa cơm + bát canh + chén nước mắm, bỏ ớt |
 | A_09281025_C038, A_09281026_C040 | 22,2 + 18,6s | Cắt sườn, xúc cơm, ăn |
+
+Sơn bổ sung 29/11: mở đầu kể "ngày chủ nhật của tao" — sáng sớm cà phê dưới chân chung cư Gelexia, ngồi 2 tiếng ê mông, phi ra đường kiếm ăn rồi về ngủ tiếp. Lộ trình: **chung cư Gelexia → đèn xanh đỏ Tam Trinh quẹo phải → đâm một mạch tới đèn xanh đỏ Hoàng Mai → đi thẳng vào đường Hoàng Mai một đoạn → quán bên tay trái**. **Không dùng cảnh trời mưa** (A_10040945_C032). Địa chỉ: **30 lô 2 Đền Lừ 1**. Câu tả theo hình: để Claude quyết.

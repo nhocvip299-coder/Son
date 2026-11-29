@@ -19,3 +19,4 @@ Nguồn: Drive folder 1DPXF5MDuuwhFRoInH83Yoql1FNvsZS4I — 21 clip (A001_* 4K30
 | A_09281025_C038, A_09281026_C040 | 22,2 + 18,6s | Cắt sườn, xúc cơm, ăn |
 
 Sơn bổ sung 29/11: mở đầu kể "ngày chủ nhật của tao" — sáng sớm cà phê dưới chân chung cư Gelexia, ngồi 2 tiếng ê mông, phi ra đường kiếm ăn rồi về ngủ tiếp. Lộ trình: **chung cư Gelexia → đèn xanh đỏ Tam Trinh quẹo phải → đâm một mạch tới đèn xanh đỏ Hoàng Mai → đi thẳng vào đường Hoàng Mai một đoạn → quán bên tay trái**. **Không dùng cảnh trời mưa** (A_10040945_C032). Địa chỉ: **30 lô 2 Đền Lừ 1**. Câu tả theo hình: để Claude quyết.
+Bổ sung IMG_0122 (Drive 1hRKbpZrnuYr2CsDLve0OkSofgmmRenwC, 4K60, 5,8s): **mặt tiền lúc trời nắng** — biển tròn Cơm Tấm Sườn Khói, hàng xe máy đỗ, đi dọc vỉa hè vào cửa quán. Dùng cho đoạn "nhìn bên tay trái là thấy cơm tấm sườn khói".

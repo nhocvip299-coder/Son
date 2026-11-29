@@ -1,0 +1,206 @@
+{
+ "_note": "src = ms tren work/ep-1129/all.mp4 (xem offsets.txt). anchor = chi so tu giong.",
+ "endMs": 60100,
+ "segments": [
+  {
+   "anchor": 0,
+   "note": "hook suon nuong",
+   "src": [
+    [
+     178000,
+     179300
+    ]
+   ]
+  },
+  {
+   "anchor": 7,
+   "note": "cc Gelexia",
+   "src": [
+    [
+     0,
+     4400
+    ]
+   ]
+  },
+  {
+   "anchor": 25,
+   "note": "phi ra duong",
+   "src": [
+    [
+     8000,
+     10200
+    ]
+   ]
+  },
+  {
+   "anchor": 37,
+   "note": "den do Tam Trinh",
+   "src": [
+    [
+     26000,
+     29000
+    ]
+   ]
+  },
+  {
+   "anchor": 50,
+   "note": "nga tu Hoang Mai",
+   "src": [
+    [
+     52200,
+     54300
+    ]
+   ]
+  },
+  {
+   "anchor": 61,
+   "note": "duong Hoang Mai",
+   "src": [
+    [
+     110000,
+     111600
+    ]
+   ]
+  },
+  {
+   "anchor": 69,
+   "note": "ben trai - bien tron",
+   "src": [
+    [
+     156300,
+     158100
+    ]
+   ]
+  },
+  {
+   "anchor": 79,
+   "note": "vao quan",
+   "src": [
+    [
+     158100,
+     160600
+    ]
+   ]
+  },
+  {
+   "anchor": 90,
+   "note": "suon uop -> vi",
+   "src": [
+    [
+     163000,
+     166800
+    ]
+   ]
+  },
+  {
+   "anchor": 108,
+   "note": "lat vi",
+   "src": [
+    [
+     195000,
+     197300
+    ]
+   ]
+  },
+  {
+   "anchor": 118,
+   "note": "khay trung",
+   "src": [
+    [
+     205000,
+     207700
+    ]
+   ]
+  },
+  {
+   "anchor": 133,
+   "note": "suat 60K",
+   "src": [
+    [
+     212500,
+     214700
+    ]
+   ]
+  },
+  {
+   "anchor": 140,
+   "note": "dia com",
+   "src": [
+    [
+     224000,
+     228100
+    ]
+   ]
+  },
+  {
+   "anchor": 160,
+   "note": "nuoc mam ot",
+   "src": [
+    [
+     252000,
+     255000
+    ]
+   ]
+  },
+  {
+   "anchor": 171,
+   "note": "cat suon",
+   "src": [
+    [
+     280000,
+     283800
+    ]
+   ]
+  },
+  {
+   "anchor": 187,
+   "note": "an",
+   "src": [
+    [
+     296000,
+     298900
+    ]
+   ]
+  },
+  {
+   "anchor": 199,
+   "note": "pho - gio mo",
+   "src": [
+    [
+     140000,
+     143400
+    ]
+   ]
+  },
+  {
+   "anchor": 216,
+   "note": "cham 9",
+   "src": [
+    [
+     216000,
+     220100
+    ]
+   ]
+  },
+  {
+   "anchor": 234,
+   "note": "no cang",
+   "src": [
+    [
+     306000,
+     308200
+    ]
+   ]
+  },
+  {
+   "anchor": 244,
+   "note": "CTA vi nuong",
+   "src": [
+    [
+     184000,
+     190700
+    ]
+   ]
+  }
+ ]
+}

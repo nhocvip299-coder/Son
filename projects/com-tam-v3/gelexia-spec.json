@@ -1,0 +1,220 @@
+{
+ "_note": "Com tam suon khoi v3 'chu nhat cua tao', mau Gelexia.",
+ "wordsFrom": "projects/com-tam-v3/words.json",
+ "durationMs": 60100,
+ "fps": 60,
+ "brand": {
+  "name": "CƠM TẤM SƯỜN KHÓI",
+  "address": "30 lô 2 Đền Lừ 1 · Hoàng Mai · Hà Nội",
+  "showAddress": true
+ },
+ "background": {
+  "video": "inputs/com-tam-v3/base.mp4",
+  "muted": true
+ },
+ "voice": "inputs/com-tam-v3/voice.mp3",
+ "wordByWord": {
+  "y": 1300,
+  "accentRe": "^(60K|Gelexia|Tam|Trinh|Hoàng|Mai|sườn|than|Sài|Gòn|Đền|Lừ|9)"
+ },
+ "pages": [
+  "KIẾP NẠN NGÀY / CHỦ NHẬT ĂN CHƠI",
+  "SÁNG SỚM ĐÁ CỐC CÀ PHÊ / DƯỚI CHÂN CHUNG CƯ",
+  "GELEXIA, NGỒI 2 TIẾNG / Ê HẾT CẢ MÔNG",
+  "THẾ LÀ PHI RA ĐƯỜNG / KIẾM CÁI ĂN",
+  "XONG VỀ NGỦ TIẾP",
+  "TỪ CHUNG CƯ GELEXIA / CHẠY TỚI ĐÈN XANH ĐỎ",
+  "TAM TRINH, QUẸO PHẢI",
+  "CỨ THẾ ĐÂM MỘT MẠCH / TỚI ĐÈN XANH ĐỎ",
+  "HOÀNG MAI",
+  "ĐI THẲNG VÀO ĐƯỜNG / HOÀNG MAI MỘT ĐOẠN",
+  "NHÌN BÊN TAY TRÁI / LÀ THẤY",
+  "CƠM TẤM SƯỜN KHÓI",
+  "CHƯA BƯỚC VÀO ĐÃ / NGỬI THẤY MÙI",
+  "KHÓI THAN THƠM LỪNG",
+  "ĐI RA SAU BẾP / MỚI CHOÁNG",
+  "SƯỜN ƯỚP ĐỎ AU, / XẾP KÍN VỈ",
+  "ĐẶT THẲNG LÊN / THAN HOA",
+  "LẬT QUA LẬT LẠI / XÈO XÈO",
+  "MỠ CHẢY TÍ TÁCH",
+  "TRỨNG ỐP LA RÁN SẴN / CẢ KHAY TO",
+  "XẾP THẲNG HÀNG NHƯ / ĐI DUYỆT BINH",
+  "GỌI NGAY MỘT SUẤT / ĐẦY ĐỦ 60K",
+  "BƯNG RA MIẾNG SƯỜN / TO BẢN CHÁY CẠNH",
+  "TRỨNG ỐP, CHẢ, BÌ, / ĐỒ CHUA, DƯA LEO",
+  "KÈM BÁT CANH NÓNG",
+  "RƯỚI THÌA NƯỚC MẮM / KẸO THƠM MÙI DỨA",
+  "THÊM TÍ ỚT",
+  "CẮT MIẾNG SƯỜN / CHO VÀO MỒM",
+  "VÃI CHƯỞNG, ĐÚNG / VỊ SÀI GÒN",
+  "THIÊN NGỌT, / MỀM THƠM",
+  "CƠM TẤM TƠI / TỪNG HẠT",
+  "ĂN MỘT MẠCH / KHÔNG NGẨNG MẶT LÊN",
+  "QUÁN MỞ TỪ 10H SÁNG / ĐẾN 9H TỐI",
+  "CHỖ ĐỂ XE RỘNG / Ô TÔ VÀO THOẢI MÁI",
+  "60K MÀ ĐƯỢC THẾ NÀY / TAO CHẤM 9 ĐIỂM",
+  "CÒN MỘT ĐIỂM ĐỂ DÀNH / LẦN SAU QUAY LẠI",
+  "NO CĂNG BỤNG RỒI",
+  "GIỜ TAO VỀ / NGỦ TIẾP ĐÂY",
+  "ĐỨA NÀO Ở HOÀNG MAI / THÌ NHỚ",
+  "CƠM TẤM SƯỜN KHÓI / 30 LÔ 2 ĐỀN LỪ 1",
+  "COMMENT CHO TAO BIẾT / CHỦ NHẬT CỦA",
+  "CHÚNG MÀY ĂN GÌ?"
+ ],
+ "callouts": [
+  {
+   "kind": "intro",
+   "startMs": 100,
+   "endMs": 2200,
+   "title": "KIẾP NẠN CHỦ NHẬT"
+  },
+  {
+   "kind": "route",
+   "startMs": 2300,
+   "endMs": 5600,
+   "title": "CC GELEXIA",
+   "subtitle": "Cà phê 2 tiếng"
+  },
+  {
+   "kind": "route",
+   "startMs": 8000,
+   "endMs": 10800,
+   "title": "ĐÈN ĐỎ TAM TRINH",
+   "subtitle": "Quẹo phải"
+  },
+  {
+   "kind": "route",
+   "startMs": 14700,
+   "endMs": 18800,
+   "title": "BÊN TAY TRÁI",
+   "subtitle": "Đường Hoàng Mai"
+  },
+  {
+   "kind": "food",
+   "startMs": 19000,
+   "endMs": 22600,
+   "title": "NƯỚNG THAN HOA"
+  },
+  {
+   "kind": "food",
+   "startMs": 25100,
+   "endMs": 27600,
+   "title": "TRỨNG XẾP HÀNG"
+  },
+  {
+   "kind": "food",
+   "startMs": 27800,
+   "endMs": 29800,
+   "title": "SUẤT ĐẦY ĐỦ 60K"
+  },
+  {
+   "kind": "food",
+   "startMs": 38600,
+   "endMs": 40700,
+   "title": "CHUẨN VỊ SÀI GÒN"
+  },
+  {
+   "kind": "route",
+   "startMs": 43800,
+   "endMs": 47000,
+   "title": "MỞ 10H – 21H",
+   "subtitle": "Ô tô đỗ thoải mái"
+  },
+  {
+   "kind": "food",
+   "startMs": 49000,
+   "endMs": 51100,
+   "title": "CHẤM 9/10"
+  },
+  {
+   "kind": "cta",
+   "startMs": 53500,
+   "endMs": 60100,
+   "title": "CƠM TẤM SƯỜN KHÓI",
+   "addressMain": "30 LÔ 2 ĐỀN LỪ 1",
+   "addressRest": "Đường Hoàng Mai · bên tay trái"
+  }
+ ],
+ "sfx": [
+  {
+   "atMs": 0,
+   "file": "sfx/cc0/whoosh-ui.wav",
+   "volume": 0.8
+  },
+  {
+   "atMs": 100,
+   "file": "sfx/cc0/rise-maximize.wav",
+   "volume": 0.8
+  },
+  {
+   "atMs": 2300,
+   "file": "sfx/cc0/whoosh-swipe.wav",
+   "volume": 1.0
+  },
+  {
+   "atMs": 2300,
+   "file": "sfx/cc0/powerup.wav",
+   "volume": 0.9
+  },
+  {
+   "atMs": 8000,
+   "file": "sfx/cc0/whoosh-swipe.wav",
+   "volume": 1.0
+  },
+  {
+   "atMs": 8000,
+   "file": "sfx/cc0/powerup.wav",
+   "volume": 0.9
+  },
+  {
+   "atMs": 14700,
+   "file": "sfx/cc0/whoosh-swipe.wav",
+   "volume": 1.0
+  },
+  {
+   "atMs": 14700,
+   "file": "sfx/cc0/powerup.wav",
+   "volume": 0.9
+  },
+  {
+   "atMs": 19000,
+   "file": "sfx/cc0/sparkle-glass.wav",
+   "volume": 0.8
+  },
+  {
+   "atMs": 25100,
+   "file": "sfx/cc0/sparkle-glass.wav",
+   "volume": 0.8
+  },
+  {
+   "atMs": 27800,
+   "file": "sfx/cc0/sparkle-glass.wav",
+   "volume": 0.8
+  },
+  {
+   "atMs": 38600,
+   "file": "sfx/cc0/sparkle-glass.wav",
+   "volume": 0.8
+  },
+  {
+   "atMs": 43800,
+   "file": "sfx/cc0/whoosh-swipe.wav",
+   "volume": 1.0
+  },
+  {
+   "atMs": 43800,
+   "file": "sfx/cc0/powerup.wav",
+   "volume": 0.9
+  },
+  {
+   "atMs": 49000,
+   "file": "sfx/cc0/sparkle-glass.wav",
+   "volume": 0.8
+  },
+  {
+   "atMs": 53500,
+   "file": "sfx/cc0/select-chime.wav",
+   "volume": 0.8
+  }
+ ]
+}

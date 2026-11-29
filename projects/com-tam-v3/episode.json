@@ -1,0 +1,15 @@
+{
+ "title": "Cơm Tấm Sườn Khói v3 — 'Kiếp nạn ngày chủ nhật' (mẫu Gelexia)",
+ "info": {"price": "60K/suất đầy đủ", "hours": "10h–21h", "parking": "rộng, ô tô thoải mái", "route": "CC Gelexia → đèn đỏ Tam Trinh quẹo phải → đèn đỏ Hoàng Mai → thẳng đường Hoàng Mai, quán bên trái", "address": "30 lô 2 Đền Lừ 1, Hoàng Mai"},
+ "inputs": [
+  {"role": "footage", "path": "work/ep-1129/*.mov (21 clip + IMG_0122)", "drive_folder_id": "1DPXF5MDuuwhFRoInH83Yoql1FNvsZS4I", "extra": "drive:1hRKbpZrnuYr2CsDLve0OkSofgmmRenwC (IMG_0122)"},
+  {"role": "voice", "path": "public/inputs/com-tam-v3/voice.mp3", "note": "ElevenLabs An Vu 59,5s"}
+ ],
+ "derived": [
+  {"path": "work/ep-1129/all.mp4", "rebuild": "proxy 1080x1920 30fps từng clip, concat theo thứ tự trong source-offsets.txt"},
+  {"path": "plan.json + words.json", "rebuild_script": "node scripts/gelexia/build-shots.mjs projects/com-tam-v3"},
+  {"path": "public/inputs/com-tam-v3/base.mp4", "rebuild_script": "node scripts/gelexia/build-base.mjs projects/com-tam-v3/plan.json work/ep-1129/all.mp4 public/inputs/com-tam-v3/base.mp4 60100 60"},
+  {"path": "project.json", "rebuild_script": "node scripts/gelexia/build-gelexia-project.mjs projects/com-tam-v3/gelexia-spec.json"}
+ ],
+ "outputs": ["out/com-tam-v3.mp4", "out/com-tam-v3-chay-chu.mp4"]
+}

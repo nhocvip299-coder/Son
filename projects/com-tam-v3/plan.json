@@ -1,0 +1,124 @@
+{
+ "shots": [
+  {
+   "srcStartMs": 178000,
+   "srcEndMs": 179300,
+   "rate": 1.016,
+   "note": "hook suon nuong"
+  },
+  {
+   "srcStartMs": 0,
+   "srcEndMs": 4400,
+   "rate": 0.995,
+   "note": "cc Gelexia"
+  },
+  {
+   "srcStartMs": 8000,
+   "srcEndMs": 10200,
+   "rate": 1.019,
+   "note": "phi ra duong"
+  },
+  {
+   "srcStartMs": 26000,
+   "srcEndMs": 29000,
+   "rate": 0.987,
+   "note": "den do Tam Trinh"
+  },
+  {
+   "srcStartMs": 52200,
+   "srcEndMs": 54300,
+   "rate": 1,
+   "note": "nga tu Hoang Mai"
+  },
+  {
+   "srcStartMs": 110000,
+   "srcEndMs": 111600,
+   "rate": 1.006,
+   "note": "duong Hoang Mai"
+  },
+  {
+   "srcStartMs": 156300,
+   "srcEndMs": 158100,
+   "rate": 0.973,
+   "note": "ben trai - bien tron"
+  },
+  {
+   "srcStartMs": 158100,
+   "srcEndMs": 160600,
+   "rate": 1.008,
+   "note": "vao quan"
+  },
+  {
+   "srcStartMs": 163000,
+   "srcEndMs": 166800,
+   "rate": 1.011,
+   "note": "suon uop -> vi"
+  },
+  {
+   "srcStartMs": 195000,
+   "srcEndMs": 197300,
+   "rate": 1.018,
+   "note": "lat vi"
+  },
+  {
+   "srcStartMs": 205000,
+   "srcEndMs": 207700,
+   "rate": 0.985,
+   "note": "khay trung"
+  },
+  {
+   "srcStartMs": 212500,
+   "srcEndMs": 214700,
+   "rate": 1,
+   "note": "suat 60K"
+  },
+  {
+   "srcStartMs": 224000,
+   "srcEndMs": 228100,
+   "rate": 1.002,
+   "note": "dia com"
+  },
+  {
+   "srcStartMs": 252000,
+   "srcEndMs": 255000,
+   "rate": 0.984,
+   "note": "nuoc mam ot"
+  },
+  {
+   "srcStartMs": 280000,
+   "srcEndMs": 283800,
+   "rate": 1,
+   "note": "cat suon"
+  },
+  {
+   "srcStartMs": 296000,
+   "srcEndMs": 298900,
+   "rate": 1.003,
+   "note": "an"
+  },
+  {
+   "srcStartMs": 140000,
+   "srcEndMs": 143400,
+   "rate": 0.997,
+   "note": "pho - gio mo"
+  },
+  {
+   "srcStartMs": 216000,
+   "srcEndMs": 220100,
+   "rate": 0.995,
+   "note": "cham 9"
+  },
+  {
+   "srcStartMs": 306000,
+   "srcEndMs": 308200,
+   "rate": 1.009,
+   "note": "no cang"
+  },
+  {
+   "srcStartMs": 184000,
+   "srcEndMs": 190700,
+   "rate": 1.003,
+   "note": "CTA vi nuong"
+  }
+ ]
+}

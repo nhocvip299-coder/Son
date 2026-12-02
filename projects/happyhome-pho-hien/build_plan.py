@@ -34,12 +34,12 @@ def pan(src, a, b, f=0.3, t=0.7, note=None, zoom=None):
     if zoom: d["zoom"] = zoom
     return d
 def fit(src, a, b, note=None):
-    return {"src": f"inputs/hh/{src}.jpg", "kind": "fit", "startMs": a, "durationMs": b - a, "cy": 840, "note": note or src}
+    return {"src": f"inputs/hh/{src}.jpg", "kind": "fit", "startMs": a, "durationMs": b - a, "cy": 740, "note": note or src}
 def fly(a, b, s, note):
     return {"src": FLY, "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": s, "zoom": [1.0, 1.08], "note": note}
 
 broll = [
-    dict(fly(11400, 15200, 0, "flycam tieu de"), kind="videofit", cy=840, zoom=[1.0, 1.04]),                     # doan hong 1: camera chia xuong duong
+    dict(fly(11400, 15200, 0, "flycam tieu de"), kind="videofit", cy=740, zoom=[1.0, 1.04]),                     # doan hong 1: camera chia xuong duong
     fly(15200, 19400, 24000, "flycam nha dieu hanh"),
     pan("tuyen-pho-V3", 19400, 22700, 0.2, 0.6, "thanh toan 30%"),
     pan("tuyen-pho-V4", 22700, 26500, 0.7, 0.3, "han thang 12"),
@@ -53,14 +53,19 @@ broll = [
     pan("tuyen-pho-V2", 50600, 53700, 0.8, 0.3, "day pho"),
     pan("tong-the-V2", 53700, 57400, 0.3, 0.7, "31 ha"),
     pan("mat-bang", 57400, 59500, 0.55, 0.65, "noxh", [1.1, 1.25]),
+    fly(59500, 62300, 29000, "303 can lien ke dang thi cong"),
     fit("sk-17", 62300, 65300, "4 tang"),
     fit("sk-20", 65300, 69300, "233m2"),
     pan("tuyen-pho-V4", 69300, 73500, 0.0, 0.4, "tang tret kinh doanh", [1.15, 1.25]),
     pan("sk-24", 73500, 76300, 0.4, 0.7, "khong gian song"),
+    fit("sk-16", 76300, 80300, "an cu + kinh doanh"),
     fit("sk-13", 80300, 86500, "ket noi"),
     fly(86500, 90500, 6000, "giao thong"),
+    fly(90500, 96600, 50000, "hoc vien an ninh - toan canh"),
+    fit("sk-6", 96600, 102300, "ai la khach mua"),
+    pan("tuyen-pho-V3", 102300, 105900, 0.6, 0.95, "khoi lo dau ra", [1.1, 1.2]),
     fit("sk-14", 105900, 111600, "nguon cau"),
-    fly(111700, 115500, 40000, "nguon khach"),
+    fly(111600, 115500, 40000, "nguon khach"),
     pan("sk-15", 115600, 120700, 0.0, 0.45, "30 tien ich"),
     pan("tien-ich-PC_KID", 120700, 122400, 0.3, 0.6, "truong hoc san choi"),
     pan("tien-ich-PC_1", 122400, 123500, 0.5, 0.7, "be boi"),

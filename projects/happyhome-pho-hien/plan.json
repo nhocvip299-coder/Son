@@ -190,7 +190,7 @@
     1.04
    ],
    "note": "flycam tieu de",
-   "cy": 840
+   "cy": 740
   },
   {
    "src": "inputs/hh/flycam.mp4",
@@ -236,7 +236,7 @@
    "kind": "fit",
    "startMs": 30100,
    "durationMs": 3500,
-   "cy": 840,
+   "cy": 740,
    "note": "dai du an"
   },
   {
@@ -256,7 +256,7 @@
    "kind": "fit",
    "startMs": 37100,
    "durationMs": 3600,
-   "cy": 840,
+   "cy": 740,
    "note": "bo suu tap"
   },
   {
@@ -264,7 +264,7 @@
    "kind": "fit",
    "startMs": 40700,
    "durationMs": 3500,
-   "cy": 840,
+   "cy": 740,
    "note": "nhat kinh ky"
   },
   {
@@ -317,11 +317,23 @@
    ]
   },
   {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 59500,
+   "durationMs": 2800,
+   "srcStartMs": 29000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "303 can lien ke dang thi cong"
+  },
+  {
    "src": "inputs/hh/sk-17.jpg",
    "kind": "fit",
    "startMs": 62300,
    "durationMs": 3000,
-   "cy": 840,
+   "cy": 740,
    "note": "4 tang"
   },
   {
@@ -329,7 +341,7 @@
    "kind": "fit",
    "startMs": 65300,
    "durationMs": 4000,
-   "cy": 840,
+   "cy": 740,
    "note": "233m2"
   },
   {
@@ -355,11 +367,19 @@
    "note": "khong gian song"
   },
   {
+   "src": "inputs/hh/sk-16.jpg",
+   "kind": "fit",
+   "startMs": 76300,
+   "durationMs": 4000,
+   "cy": 740,
+   "note": "an cu + kinh doanh"
+  },
+  {
    "src": "inputs/hh/sk-13.jpg",
    "kind": "fit",
    "startMs": 80300,
    "durationMs": 6200,
-   "cy": 840,
+   "cy": 740,
    "note": "ket noi"
   },
   {
@@ -375,18 +395,51 @@
    "note": "giao thong"
   },
   {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 90500,
+   "durationMs": 6100,
+   "srcStartMs": 50000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "hoc vien an ninh - toan canh"
+  },
+  {
+   "src": "inputs/hh/sk-6.jpg",
+   "kind": "fit",
+   "startMs": 96600,
+   "durationMs": 5700,
+   "cy": 740,
+   "note": "ai la khach mua"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V3.jpg",
+   "kind": "pan",
+   "startMs": 102300,
+   "durationMs": 3600,
+   "from": 0.6,
+   "to": 0.95,
+   "note": "khoi lo dau ra",
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
    "src": "inputs/hh/sk-14.jpg",
    "kind": "fit",
    "startMs": 105900,
    "durationMs": 5700,
-   "cy": 840,
+   "cy": 740,
    "note": "nguon cau"
   },
   {
    "src": "inputs/hh/flycam.mp4",
    "kind": "video",
-   "startMs": 111700,
-   "durationMs": 3800,
+   "startMs": 111600,
+   "durationMs": 3900,
    "srcStartMs": 40000,
    "zoom": [
     1.0,

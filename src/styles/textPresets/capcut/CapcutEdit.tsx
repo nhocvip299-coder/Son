@@ -136,7 +136,7 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
       {(plan.bigNumbers ?? []).map((n, i) => (
         <Sequence key={`n${i}`} from={toF(n.startMs)} durationInFrames={toF(n.durationMs)} name={`So: ${n.text}`}>
           <Audio src={staticFile("sfx/coin.wav")} volume={0.75} />
-          <HdBigNumber text={n.text} y={n.y ?? 0.17} duration={Math.round((n.durationMs / 1000) * 30)} />
+          <HdBigNumber text={n.text} y={n.y ?? 0.12} duration={Math.round((n.durationMs / 1000) * 30)} />
         </Sequence>
       ))}
       {plan.items.map((it, i) => {

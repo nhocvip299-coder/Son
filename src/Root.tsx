@@ -8,6 +8,7 @@ import { TextPresetsCatalog40, TextPresetsGallery40 } from "./styles/textPresets
 import { CapcutCatalog } from "./styles/textPresets/capcut/CapcutCatalog";
 import { CapcutPageCompare } from "./styles/textPresets/capcut/CapcutPageCompare";
 import { CapcutSamples } from "./styles/textPresets/capcut/CapcutSamples";
+import { ChuyenGiaSample, CG_SCENE_S } from "./compositions/ChuyenGiaSample";
 import { CapcutEdit, ccPlanDurationMs, type CcEditPlan } from "./styles/textPresets/capcut/CapcutEdit";
 import { HongDangEdit, hdPlanDurationMs, type HdPlan } from "./styles/hongDang/HongDangEdit";
 import { EMPTY_PLAN, planDurationMs, type EditPlan } from "./compositions/plan";
@@ -15,6 +16,7 @@ import { EMPTY_PLAN, planDurationMs, type EditPlan } from "./compositions/plan";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="ChuyenGiaSample" component={ChuyenGiaSample} durationInFrames={Math.round(4 * CG_SCENE_S * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Demo" component={Demo} durationInFrames={450} fps={30} width={1080} height={1920} />
       <Composition id="Demo60" component={Demo} durationInFrames={900} fps={60} width={1080} height={1920} />
       <Composition

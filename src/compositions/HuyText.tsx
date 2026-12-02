@@ -8,7 +8,7 @@ import { Video } from "@remotion/media";
  *  - 3 cap chu trong 1 khoi: dan nho (sans thuong) / tu khoa RAT TO serif nghieng cam / cum IN HOA dam vua.
  *  - Mau trang + cam, bong mem; tung tu hien theo loi noi (at = giay).
  */
-export type HuyWord = { text: string; kind: "lead" | "serif" | "bold" | "small"; color?: "white" | "orange"; at: number; size?: number; br?: boolean };
+export type HuyWord = { text: string; kind: "lead" | "serif" | "bold" | "small"; color?: "white" | "orange"; at: number; size?: number; br?: boolean; dur?: number };
 const ORANGE = "linear-gradient(180deg,#FFB14A 0%,#F28C28 55%,#D9650F 100%)";
 const base: Record<HuyWord["kind"], React.CSSProperties> = {
   lead: { fontFamily: "'Be Vietnam Pro'", fontWeight: 600, fontSize: 50 },
@@ -19,7 +19,7 @@ const base: Record<HuyWord["kind"], React.CSSProperties> = {
 const Word: React.FC<{ w: HuyWord }> = ({ w }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const k = interpolate(f / fps, [w.at, w.at + 0.22], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const k = interpolate(f / fps, [w.at, w.at + (w.dur ?? 0.22)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
   const orange = w.color === "orange";
   return (
     <span
@@ -29,7 +29,7 @@ const Word: React.FC<{ w: HuyWord }> = ({ w }) => {
         display: "inline-block",
         marginRight: "0.22em",
         opacity: k,
-        translate: `0 ${(1 - k) * 24}px`,
+        translate: `0 ${(1 - k) * (w.dur ? 40 : 24)}px`,
         filter: `blur(${(1 - k) * 6}px) drop-shadow(0 4px 10px rgba(0,0,0,0.45))`,
         ...(orange ? { color: "transparent", backgroundImage: ORANGE, WebkitBackgroundClip: "text", backgroundClip: "text" } : { color: "#FFFFFF" }),
       }}

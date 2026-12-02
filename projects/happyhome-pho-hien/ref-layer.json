@@ -277,6 +277,84 @@
    "why": "card"
   },
   {
+   "atMs": 40800,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 41850,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 42830,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 43960,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 44940,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 45910,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 47060,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 47760,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 48420,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 49260,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 50740,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 51950,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
+   "atMs": 52800,
+   "sfx": "pack/tt-select",
+   "volume": 0.55,
+   "why": "pho hien nhe"
+  },
+  {
    "atMs": 55600,
    "sfx": "pack/tt-select",
    "volume": 0.9,
@@ -639,6 +717,170 @@
  "mix": [
   {
    "type": "huy",
+   "startMs": 40750,
+   "endMs": 43850,
+   "x": 540,
+   "y": 1040,
+   "align": "center",
+   "why": "ca dao",
+   "words": [
+    {
+     "text": "Người xưa có câu",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0.05,
+     "dur": 0.5
+    },
+    {
+     "text": "thứ nhất Kinh Kỳ",
+     "kind": "serif",
+     "color": "white",
+     "br": true,
+     "size": 92,
+     "at": 1.1,
+     "dur": 0.5
+    },
+    {
+     "text": "thứ nhì Phố Hiến",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "size": 92,
+     "at": 2.08,
+     "dur": 0.5
+    }
+   ],
+   "soft": true,
+   "width": 1000
+  },
+  {
+   "type": "huy",
+   "startMs": 43900,
+   "endMs": 46950,
+   "x": 540,
+   "y": 1040,
+   "align": "center",
+   "why": "thuong cang",
+   "words": [
+    {
+     "text": "Phố Hiến từng là",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0.06,
+     "dur": 0.5
+    },
+    {
+     "text": "thương cảng sầm uất",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "size": 86,
+     "at": 1.04,
+     "dur": 0.5
+    },
+    {
+     "text": "bậc nhất Đàng Ngoài",
+     "kind": "lead",
+     "color": "white",
+     "br": true,
+     "size": 56,
+     "at": 2.01,
+     "dur": 0.5
+    }
+   ],
+   "soft": true,
+   "width": 1000
+  },
+  {
+   "type": "huy",
+   "startMs": 47000,
+   "endMs": 50650,
+   "x": 540,
+   "y": 1040,
+   "align": "center",
+   "why": "danh thuc",
+   "words": [
+    {
+     "text": "hôm nay tinh thần",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0.06,
+     "dur": 0.5
+    },
+    {
+     "text": "giao thương",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "size": 110,
+     "at": 0.76,
+     "dur": 0.5
+    },
+    {
+     "text": "được đánh thức",
+     "kind": "lead",
+     "color": "white",
+     "br": true,
+     "size": 56,
+     "at": 1.42,
+     "dur": 0.5
+    },
+    {
+     "text": "trên chính mảnh đất này",
+     "kind": "small",
+     "color": "white",
+     "br": true,
+     "at": 2.26,
+     "dur": 0.5
+    }
+   ],
+   "soft": true,
+   "width": 1000
+  },
+  {
+   "type": "huy",
+   "startMs": 50700,
+   "endMs": 53850,
+   "x": 540,
+   "y": 1040,
+   "align": "center",
+   "why": "ten pho",
+   "words": [
+    {
+     "text": "với những dãy phố mang tên",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0.04,
+     "dur": 0.5
+    },
+    {
+     "text": "Thương Cảng",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "size": 104,
+     "at": 1.25,
+     "dur": 0.5
+    },
+    {
+     "text": "& Thịnh Vượng",
+     "kind": "serif",
+     "color": "white",
+     "br": true,
+     "size": 104,
+     "at": 2.1,
+     "dur": 0.5
+    }
+   ],
+   "soft": true,
+   "width": 1000
+  },
+  {
+   "type": "huy",
    "startMs": 400,
    "endMs": 4200,
    "x": 540,
@@ -865,6 +1107,7 @@
      "kind": "serif",
      "color": "orange",
      "br": true,
+     "size": 195,
      "at": 4
     },
     {
@@ -1184,74 +1427,7 @@
   }
  ],
  "subs": {
-  "y": 1150,
-  "size": 76,
-  "items": [
-   {
-    "text": "Người xưa có câu",
-    "startMs": 40750,
-    "endMs": 41800
-   },
-   {
-    "text": "thứ nhất Kinh Kỳ",
-    "startMs": 41800,
-    "endMs": 42780
-   },
-   {
-    "text": "thứ nhì Phố Hiến",
-    "startMs": 42780,
-    "endMs": 43910
-   },
-   {
-    "text": "Phố Hiến từng là",
-    "startMs": 43910,
-    "endMs": 44890
-   },
-   {
-    "text": "thương cảng sầm uất",
-    "startMs": 44890,
-    "endMs": 45860
-   },
-   {
-    "text": "bậc nhất Đàng Ngoài",
-    "startMs": 45860,
-    "endMs": 47000
-   },
-   {
-    "text": "Hôm nay tinh thần",
-    "startMs": 47000,
-    "endMs": 47700
-   },
-   {
-    "text": "giao thương ấy",
-    "startMs": 47700,
-    "endMs": 48370
-   },
-   {
-    "text": "được đánh thức",
-    "startMs": 48370,
-    "endMs": 49200
-   },
-   {
-    "text": "trên chính mảnh đất này",
-    "startMs": 49200,
-    "endMs": 50690
-   },
-   {
-    "text": "Với những dãy phố",
-    "startMs": 50690,
-    "endMs": 51740
-   },
-   {
-    "text": "mang tên Thương Cảng",
-    "startMs": 51740,
-    "endMs": 52630
-   },
-   {
-    "text": "và Thịnh Vượng",
-    "startMs": 52630,
-    "endMs": 53850
-   }
-  ]
+  "y": 0,
+  "items": []
  }
 }

@@ -35,16 +35,18 @@ def pan(src, a, b, f=0.3, t=0.7, note=None, zoom=None):
     return d
 def fit(src, a, b, note=None):
     return {"src": f"inputs/hh/{src}.jpg", "kind": "fit", "startMs": a, "durationMs": b - a, "cy": 680, "note": note or src}
+def p360(name, a, b, note):  # clip dung tu anh 360 Kuula (scripts/style/pano360.py)
+    return {"src": f"inputs/hh/360/{name}.mp4", "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": 0, "zoom": [1.0, 1.0], "note": note}
 def fly(a, b, s, note):
     return {"src": FLY, "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": s, "zoom": [1.0, 1.08], "note": note}
 
 broll = [
-    dict(fly(11400, 15200, 0, "flycam tieu de"), kind="videofit", cy=680, zoom=[1.0, 1.04]),                     # doan hong 1: camera chia xuong duong
-    fly(15200, 19400, 24000, "flycam nha dieu hanh"),
+    p360("mo-dau", 11400, 15200, "360 hanh tinh nho mo ra"),     # doan hong 1: camera chia xuong duong
+    dict(fly(15200, 19400, 0, "flycam tieu de"), kind="videofit", cy=680, zoom=[1.0, 1.04]),
     pan("tuyen-pho-V3", 19400, 22700, 0.2, 0.6, "thanh toan 30%"),
     pan("tuyen-pho-V4", 22700, 26500, 0.7, 0.3, "han thang 12"),
     pan("tong-the-V1", 26500, 30100, 0.3, 0.7, "303 can"),       # doan hong 2: khung lech
-    fit("sk-4", 30100, 33600, "dai du an"),
+    p360("dai-du-an", 30100, 33600, "360 ranh gioi du an"),
     fly(33600, 37100, 33000, "khoi cong"),
     fit("sk-9", 37100, 40700, "bo suu tap"),
     fit("sk-2", 40700, 44200, "nhat kinh ky"),
@@ -57,9 +59,9 @@ broll = [
     pan("tuyen-pho-V4", 69300, 73500, 0.0, 0.4, "tang tret kinh doanh", [1.15, 1.25]),
     pan("sk-24", 73500, 76300, 0.4, 0.7, "khong gian song"),
     fit("sk-16", 76300, 80300, "an cu + kinh doanh"),
-    fit("sk-13", 80300, 86500, "ket noi"),
-    fly(86500, 90500, 6000, "giao thong"),
-    fly(90500, 96600, 50000, "hoc vien an ninh - toan canh"),
+    p360("ket-noi", 80300, 86500, "360 truc duong ket noi"),
+    fit("sk-13", 86500, 90500, "ban do ket noi"),
+    p360("hoc-vien", 90500, 96600, "360 xung quanh du an"),
     fit("sk-6", 96600, 102300, "ai la khach mua"),
     pan("tuyen-pho-V3", 102300, 105900, 0.6, 0.95, "khoi lo dau ra", [1.1, 1.2]),
     fit("sk-14", 105900, 111600, "nguon cau"),

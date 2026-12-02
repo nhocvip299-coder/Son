@@ -180,10 +180,22 @@
  ],
  "broll": [
   {
-   "src": "inputs/hh/flycam.mp4",
-   "kind": "videofit",
+   "src": "inputs/hh/360/mo-dau.mp4",
+   "kind": "video",
    "startMs": 11400,
    "durationMs": 3800,
+   "srcStartMs": 0,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "note": "360 hanh tinh nho mo ra"
+  },
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "videofit",
+   "startMs": 15200,
+   "durationMs": 4200,
    "srcStartMs": 0,
    "zoom": [
     1.0,
@@ -191,18 +203,6 @@
    ],
    "note": "flycam tieu de",
    "cy": 680
-  },
-  {
-   "src": "inputs/hh/flycam.mp4",
-   "kind": "video",
-   "startMs": 15200,
-   "durationMs": 4200,
-   "srcStartMs": 24000,
-   "zoom": [
-    1.0,
-    1.08
-   ],
-   "note": "flycam nha dieu hanh"
   },
   {
    "src": "inputs/hh/tuyen-pho-V3.jpg",
@@ -232,12 +232,16 @@
    "note": "303 can"
   },
   {
-   "src": "inputs/hh/sk-4.jpg",
-   "kind": "fit",
+   "src": "inputs/hh/360/dai-du-an.mp4",
+   "kind": "video",
    "startMs": 30100,
    "durationMs": 3500,
-   "cy": 680,
-   "note": "dai du an"
+   "srcStartMs": 0,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "note": "360 ranh gioi du an"
   },
   {
    "src": "inputs/hh/flycam.mp4",
@@ -341,36 +345,36 @@
    "note": "an cu + kinh doanh"
   },
   {
-   "src": "inputs/hh/sk-13.jpg",
-   "kind": "fit",
+   "src": "inputs/hh/360/ket-noi.mp4",
+   "kind": "video",
    "startMs": 80300,
    "durationMs": 6200,
-   "cy": 680,
-   "note": "ket noi"
-  },
-  {
-   "src": "inputs/hh/flycam.mp4",
-   "kind": "video",
-   "startMs": 86500,
-   "durationMs": 4000,
-   "srcStartMs": 6000,
+   "srcStartMs": 0,
    "zoom": [
     1.0,
-    1.08
+    1.0
    ],
-   "note": "giao thong"
+   "note": "360 truc duong ket noi"
   },
   {
-   "src": "inputs/hh/flycam.mp4",
+   "src": "inputs/hh/sk-13.jpg",
+   "kind": "fit",
+   "startMs": 86500,
+   "durationMs": 4000,
+   "cy": 680,
+   "note": "ban do ket noi"
+  },
+  {
+   "src": "inputs/hh/360/hoc-vien.mp4",
    "kind": "video",
    "startMs": 90500,
    "durationMs": 6100,
-   "srcStartMs": 50000,
+   "srcStartMs": 0,
    "zoom": [
     1.0,
-    1.08
+    1.0
    ],
-   "note": "hoc vien an ninh - toan canh"
+   "note": "360 xung quanh du an"
   },
   {
    "src": "inputs/hh/sk-6.jpg",

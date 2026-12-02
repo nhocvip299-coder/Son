@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio, Video } from "@remotion/media";
-import { HdBigNumber, HdWatermark } from "../../hongDang/components";
+import { HdBigNumber, HdKeywordReveal, HdQuestionCard, HdSpinIcon3D, HdWatermark } from "../../hongDang/components";
 import { CC_PRESETS, CapcutPreset, type CcFit } from "./CapcutPreset";
 import { WordByWord, type WbwWord } from "./WordByWord";
 
@@ -13,6 +13,10 @@ export type CcEditPlan = {
   items: Array<{ preset: string; startMs: number; durationMs: number; texts?: Record<string, string>; fit: CcFit; note?: string }>;
   watermark?: { line1: string; line2?: string };
   broll?: CcBroll[]; // canh tram (theo moc thoi gian dau ra)
+  hd?: Array<
+    | { type: "keyword"; startMs: number; durationMs: number; lead?: string; keyword: string; y?: number; color?: "cyan" | "yellow"; icon?: { glyph: string; arrow: "up" | "down" | null } }
+    | { type: "card"; startMs: number; durationMs: number; line1: string; line2?: string; y?: number }
+  >;
   bigNumbers?: Array<{ text: string; startMs: number; durationMs: number; y?: number }>;
   words?: WbwWord[]; // co -> ban "chay chu tung chu"
   wordsY?: number;
@@ -139,6 +143,31 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
           <HdBigNumber text={n.text} y={n.y ?? 0.12} duration={Math.round((n.durationMs / 1000) * 30)} />
         </Sequence>
       ))}
+      {(plan.hd ?? []).map((it, i) => {
+        const d30 = Math.round((it.durationMs / 1000) * 30);
+        return (
+          <Sequence key={`h${i}`} from={toF(it.startMs)} durationInFrames={toF(it.durationMs)} name={`HD: ${it.type === "keyword" ? it.keyword : it.line1}`}>
+            {it.type === "keyword" ? (
+              <>
+                <Sequence from={it.lead ? toF(130) : 0} layout="none">
+                  <Audio src={staticFile("sfx/whoosh.wav")} volume={0.7} />
+                </Sequence>
+                {it.icon ? (
+                  <Sequence from={toF(270)} layout="none">
+                    <Audio src={staticFile("sfx/shine.wav")} volume={0.6} />
+                  </Sequence>
+                ) : null}
+                <HdKeywordReveal lead={it.lead} keyword={it.keyword} y={it.y} color={it.color} duration={d30} icon={it.icon ? <HdSpinIcon3D glyph={it.icon.glyph} arrow={it.icon.arrow} size={190} /> : undefined} />
+              </>
+            ) : (
+              <>
+                <Audio src={staticFile("sfx/typing.wav")} volume={0.65} />
+                <HdQuestionCard line1={it.line1} line2={it.line2} y={it.y} duration={d30} />
+              </>
+            )}
+          </Sequence>
+        );
+      })}
       {plan.items.map((it, i) => {
         const p = CC_PRESETS.find((x) => x.id === it.preset);
         if (!p) return null;

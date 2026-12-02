@@ -82,27 +82,32 @@ bigNumbers = [
     big("10.000+ CƯ DÂN", 110400, 112400), big("4,5 – 10 TỶ", 131400, 133400),
 ]
 
-F = {"cx": 540, "cy": 1150, "width": 800}
-def it(p, a, d, texts, note, fitw=800):
-    return {"preset": f"Kobe Text {p:02d}", "startMs": a, "durationMs": d, "texts": texts, "fit": dict(F, width=fitw), "note": note}
-items = [
-    it(9, 4400, 2400, {"Tiết kiệm": "Voucher", "50 TRIỆU": "30%", "50 Triệu": "30%"}, "voucher"),
-    it(1, 9300, 2100, {"Bất động sản": "Happy Home", "Đáng sống": "Phố Hiến"}, "ten du an"),
-    it(25, 27600, 2500, {"Phù Hợp": "303 căn", "với mọi khách hàng": "nhà phố thương mại"}, "303 can"),
-    it(31, 41700, 2500, {"Hãy nắm bắt": "Thứ nhất", "Cơ hội": "Kinh Kỳ", "Ngay bây giờ": "thứ nhì Phố Hiến"}, "cau ca dao"),
-    it(17, 77400, 2800, {"Cơ hội": "1 căn nhà", "Đầu Tư": "An cư", "Sinh lời": "Kinh doanh"}, "2 gia tri"),
-    it(33, 82400, 2700, {"Vị Trí": "10 phút", "trung tâm đắc địa": "tới TP Hưng Yên"}, "vi tri"),
-    it(1, 94500, 2300, {"Bất động sản": "Học viện An ninh", "Đáng sống": "2 phân khu"}, "hoc vien"),
-    it(15, 100700, 2200, {"Bí quyết": "Ai mua"}, "cau hoi", 640),
-    it(21, 119000, 1700, {"Tiện ích": "30 tiện ích", "Nổi Bật": "Chuẩn Vinhomes"}, "tien ich"),
-    it(12, 133500, 3000, {"Đăng Ký": "Liên hệ", "Ngay hôm nay": "Em Sơn ngay"}, "CTA"),
+# Chu hieu ung phong cach Hong Dang (KHONG dung preset Kobe theo yeu cau)
+def kw(a, d, lead, k, color="cyan", icon=None):
+    x = {"type": "keyword", "startMs": a, "durationMs": d, "lead": lead, "keyword": k, "color": color, "y": 0.62}
+    if icon: x["icon"] = icon
+    return x
+def card(a, d, l1, l2):
+    return {"type": "card", "startMs": a, "durationMs": d, "line1": l1, "line2": l2, "y": 0.6}
+hd = [
+    kw(4400, 2400, "Duy nhất tháng 12", "VOUCHER 30%", "yellow"),
+    kw(9300, 2100, "Cùng em Sơn khám phá", "HAPPY HOME PHỐ HIẾN"),
+    kw(27600, 2500, "Bộ sưu tập", "303 NHÀ PHỐ"),
+    card(41700, 2700, "THỨ NHẤT KINH KỲ", "thứ nhì Phố Hiến"),
+    kw(77400, 2800, "1 căn nhà – 2 giá trị", "AN CƯ + KINH DOANH", "yellow"),
+    kw(82400, 2700, "Chỉ 10 phút", "TỚI TP HƯNG YÊN"),
+    kw(94500, 2300, "Ngay cạnh dự án", "HỌC VIỆN AN NINH"),
+    card(100300, 2600, "AI SẼ LÀ KHÁCH MUA?", "nỗi lo khi mua liền kề kinh doanh"),
+    kw(119000, 1700, "Chuẩn sống Vinhomes", "30 TIỆN ÍCH"),
+    card(133400, 3100, "LIÊN HỆ EM SƠN", "nhận tư vấn voucher 30%"),
 ]
+items = []
 
-plan = {"source": "inputs/hh/goc.mp4", "fps": 60, "segments": segments, "broll": broll, "bigNumbers": bigNumbers, "items": items}
+plan = {"source": "inputs/hh/goc.mp4", "fps": 60, "segments": segments, "broll": broll, "bigNumbers": bigNumbers, "hd": hd, "items": items}
 json.dump(plan, open(os.path.join(HERE, "plan.json"), "w"), ensure_ascii=False, indent=1)
 cc = copy.deepcopy(plan)
-for x in cc["items"]:
-    x["fit"]["cy"] -= 80
+for x in cc["hd"]:
+    x["y"] = 0.6 if x["type"] == "keyword" else 0.565  # nhuong cho phu de chay chu o 1365px
 cc["words"] = [{"text": w["text"], "startMs": w["startMs"], "endMs": w["endMs"]} for w in words]
 cc["wordsY"] = 1365
 cc["accentRe"] = r"^(\d|Happy|Home|Phố|Hiến|Vinhomes|Thịnh|Vượng|voucher|Hưng|Yên|tầng|căn|tiện|Sơn|tỷ)"

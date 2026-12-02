@@ -546,160 +546,96 @@
    "durationMs": 2000
   }
  ],
- "items": [
+ "hd": [
   {
-   "preset": "Kobe Text 09",
+   "type": "keyword",
    "startMs": 4400,
    "durationMs": 2400,
-   "texts": {
-    "Tiết kiệm": "Voucher",
-    "50 TRIỆU": "30%",
-    "50 Triệu": "30%"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 800
-   },
-   "note": "voucher"
+   "lead": "Duy nhất tháng 12",
+   "keyword": "VOUCHER 30%",
+   "color": "yellow",
+   "y": 0.6
   },
   {
-   "preset": "Kobe Text 01",
+   "type": "keyword",
    "startMs": 9300,
    "durationMs": 2100,
-   "texts": {
-    "Bất động sản": "Happy Home",
-    "Đáng sống": "Phố Hiến"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 800
-   },
-   "note": "ten du an"
+   "lead": "Cùng em Sơn khám phá",
+   "keyword": "HAPPY HOME PHỐ HIẾN",
+   "color": "cyan",
+   "y": 0.6
   },
   {
-   "preset": "Kobe Text 25",
+   "type": "keyword",
    "startMs": 27600,
    "durationMs": 2500,
-   "texts": {
-    "Phù Hợp": "303 căn",
-    "với mọi khách hàng": "nhà phố thương mại"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 800
-   },
-   "note": "303 can"
+   "lead": "Bộ sưu tập",
+   "keyword": "303 NHÀ PHỐ",
+   "color": "cyan",
+   "y": 0.6
   },
   {
-   "preset": "Kobe Text 31",
+   "type": "card",
    "startMs": 41700,
-   "durationMs": 2500,
-   "texts": {
-    "Hãy nắm bắt": "Thứ nhất",
-    "Cơ hội": "Kinh Kỳ",
-    "Ngay bây giờ": "thứ nhì Phố Hiến"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 800
-   },
-   "note": "cau ca dao"
+   "durationMs": 2700,
+   "line1": "THỨ NHẤT KINH KỲ",
+   "line2": "thứ nhì Phố Hiến",
+   "y": 0.565
   },
   {
-   "preset": "Kobe Text 17",
+   "type": "keyword",
    "startMs": 77400,
    "durationMs": 2800,
-   "texts": {
-    "Cơ hội": "1 căn nhà",
-    "Đầu Tư": "An cư",
-    "Sinh lời": "Kinh doanh"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 800
-   },
-   "note": "2 gia tri"
+   "lead": "1 căn nhà – 2 giá trị",
+   "keyword": "AN CƯ + KINH DOANH",
+   "color": "yellow",
+   "y": 0.6
   },
   {
-   "preset": "Kobe Text 33",
+   "type": "keyword",
    "startMs": 82400,
    "durationMs": 2700,
-   "texts": {
-    "Vị Trí": "10 phút",
-    "trung tâm đắc địa": "tới TP Hưng Yên"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 800
-   },
-   "note": "vi tri"
+   "lead": "Chỉ 10 phút",
+   "keyword": "TỚI TP HƯNG YÊN",
+   "color": "cyan",
+   "y": 0.6
   },
   {
-   "preset": "Kobe Text 01",
+   "type": "keyword",
    "startMs": 94500,
    "durationMs": 2300,
-   "texts": {
-    "Bất động sản": "Học viện An ninh",
-    "Đáng sống": "2 phân khu"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 800
-   },
-   "note": "hoc vien"
+   "lead": "Ngay cạnh dự án",
+   "keyword": "HỌC VIỆN AN NINH",
+   "color": "cyan",
+   "y": 0.6
   },
   {
-   "preset": "Kobe Text 15",
-   "startMs": 100700,
-   "durationMs": 2200,
-   "texts": {
-    "Bí quyết": "Ai mua"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 640
-   },
-   "note": "cau hoi"
+   "type": "card",
+   "startMs": 100300,
+   "durationMs": 2600,
+   "line1": "AI SẼ LÀ KHÁCH MUA?",
+   "line2": "nỗi lo khi mua liền kề kinh doanh",
+   "y": 0.565
   },
   {
-   "preset": "Kobe Text 21",
+   "type": "keyword",
    "startMs": 119000,
    "durationMs": 1700,
-   "texts": {
-    "Tiện ích": "30 tiện ích",
-    "Nổi Bật": "Chuẩn Vinhomes"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 800
-   },
-   "note": "tien ich"
+   "lead": "Chuẩn sống Vinhomes",
+   "keyword": "30 TIỆN ÍCH",
+   "color": "cyan",
+   "y": 0.6
   },
   {
-   "preset": "Kobe Text 12",
-   "startMs": 133500,
-   "durationMs": 3000,
-   "texts": {
-    "Đăng Ký": "Liên hệ",
-    "Ngay hôm nay": "Em Sơn ngay"
-   },
-   "fit": {
-    "cx": 540,
-    "cy": 1070,
-    "width": 800
-   },
-   "note": "CTA"
+   "type": "card",
+   "startMs": 133400,
+   "durationMs": 3100,
+   "line1": "LIÊN HỆ EM SƠN",
+   "line2": "nhận tư vấn voucher 30%",
+   "y": 0.565
   }
  ],
+ "items": [],
  "words": [
   {
    "text": "Đây",

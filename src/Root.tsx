@@ -9,6 +9,7 @@ import { CapcutCatalog } from "./styles/textPresets/capcut/CapcutCatalog";
 import { CapcutPageCompare } from "./styles/textPresets/capcut/CapcutPageCompare";
 import { CapcutSamples } from "./styles/textPresets/capcut/CapcutSamples";
 import { ChuyenGiaSample, CG_SCENE_S } from "./compositions/ChuyenGiaSample";
+import { FontTest } from "./compositions/FontTest";
 import { CapcutEdit, ccPlanDurationMs, type CcEditPlan } from "./styles/textPresets/capcut/CapcutEdit";
 import { HongDangEdit, hdPlanDurationMs, type HdPlan } from "./styles/hongDang/HongDangEdit";
 import { RefEdit, refPlanDurationMs, type RefPlan } from "./styles/refEdit/RefEdit";
@@ -48,6 +49,7 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{ plan: { source: "demo/bg.mp4", fps: 60, segments: [{ srcStartMs: 0, srcEndMs: 1000, kind: "bg" }], items: [], sfx: [] } as RefPlan }}
         calculateMetadata={({ props }) => ({ fps: props.plan.fps, durationInFrames: Math.max(1, Math.round((refPlanDurationMs(props.plan) / 1000) * props.plan.fps)) })}
       />
+      <Composition id="FontTest" component={FontTest} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ font: "'Be Vietnam Pro'", weight: 800, label: "1", src: "inputs/hh/goc.mp4", at: 9.6 }} />
       <Composition id="Demo" component={Demo} durationInFrames={450} fps={30} width={1080} height={1920} />
       <Composition id="Demo60" component={Demo} durationInFrames={900} fps={60} width={1080} height={1920} />
       <Composition

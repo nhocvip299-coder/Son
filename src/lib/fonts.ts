@@ -38,6 +38,16 @@ import "@fontsource/barlow-condensed/900-italic.css";
 import "@fontsource/barlow-condensed/900.css";
 import "@fontsource/dancing-script/700.css";
 import "@fontsource/ms-madi/400.css";
+import "@fontsource/oswald/500.css";
+import "@fontsource/archivo-narrow/700";
+import "@fontsource/league-gothic/400";
+import "@fontsource/fjalla-one/400";
+import "@fontsource/unbounded/800";
+import "@fontsource/lexend-zetta/800";
+import "@fontsource/saira-condensed/800";
+import "@fontsource/saira-extra-condensed/800";
+import "@fontsource/big-shoulders-display/800";
+import "@fontsource/big-shoulders-display/900";
 import "@fontsource/oswald/600.css";
 import "@fontsource/playfair-display/400.css";
 import "@fontsource/phudu/900.css";
@@ -95,6 +105,16 @@ const SPECS: Array<[number, string, string?]> = [
   [900, "Barlow Condensed"],
   [700, "Dancing Script"],
   [400, "Ms Madi"],
+  [500, "Oswald"],
+  [700, "Archivo Narrow"],
+  [400, "League Gothic"],
+  [400, "Fjalla One"],
+  [800, "Unbounded"],
+  [800, "Lexend Zetta"],
+  [800, "Saira Condensed"],
+  [800, "Saira Extra Condensed"],
+  [800, "Big Shoulders Display"],
+  [900, "Big Shoulders Display"],
   [600, "Oswald"],
   [400, "Playfair Display"],
   [700, "Playfair Display", "italic"],

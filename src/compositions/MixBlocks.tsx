@@ -14,12 +14,14 @@ export type MixBlock =
   | { type: "mind"; startMs: number; endMs: number; center: string; nodes: Array<{ text: string; at: number }>; y: number; why?: string };
 
 /** Cap font hoc tu video lopphovlog (ban thay the co dau tieng Viet) */
-export type CondFont = "tall" | "wide" | "slant" | "impact";
-const COND_FONTS: Record<CondFont, { family: string; weight: number; italic: boolean; ls: string; k: number }> = {
-  tall: { family: "'Oswald'", weight: 700, italic: false, ls: "0.01em", k: 0.48 }, // Bebas / Morganite
-  wide: { family: "'Montserrat'", weight: 900, italic: false, ls: "0.04em", k: 0.78 }, // Magnesium
-  slant: { family: "'Barlow Condensed'", weight: 900, italic: true, ls: "0", k: 0.5 }, // Barlow
-  impact: { family: "'Barlow Condensed'", weight: 900, italic: false, ls: "0", k: 0.5 }, // UTM Impact
+export type CondFont = "tall" | "bebas" | "wide" | "slant" | "impact";
+// [HOC FONT tu video lopphovlog 12/2026] so tung chu mau voi font mien phi co dau tieng Viet (work/happyhome-pho-hien/fm/*.jpg)
+const COND_FONTS: Record<CondFont, { family: string; weight: number; italic: boolean; ls: string; k: number; sy?: number }> = {
+  tall: { family: "'Big Shoulders Display'", weight: 900, italic: false, ls: "-0.01em", k: 0.42, sy: 1.12 }, // ~ MTD Morganite
+  bebas: { family: "'Fjalla One'", weight: 400, italic: false, ls: "0.01em", k: 0.46 }, // ~ UTM Bebas
+  impact: { family: "'Oswald'", weight: 700, italic: false, ls: "0", k: 0.48 }, // ~ UTM Impact
+  wide: { family: "'Montserrat'", weight: 800, italic: false, ls: "0.06em", k: 0.82 }, // ~ UTM Magnesium
+  slant: { family: "'Barlow Condensed'", weight: 900, italic: true, ls: "0", k: 0.5 }, // Barlow Condensed (dung font goc)
 };
 /** Gradient xanh nhu mau: 2 mep xanh duong dam, giua sang xanh ngoc */
 const BLUE = "linear-gradient(100deg, #1747C9 0%, #1E86F2 28%, #2BF0F0 52%, #1E86F2 76%, #1747C9 100%)";
@@ -47,12 +49,14 @@ const Cond: React.FC<{ b: Extract<MixBlock, { type: "cond" }> }> = ({ b }) => {
   const above = b.scriptPos === "above";
   return (
     <div style={{ position: "absolute", left: 0, right: 0, top: b.y, textAlign: "center" }}>
+      {/* nen toi mem: doc duoc tren canh sang (360, phoi canh) */}
+      <div style={{ position: "absolute", left: -40, right: -40, top: -size * 0.6, height: size * 2.6, opacity: Math.max(k, s), background: "radial-gradient(ellipse at center, rgba(4,10,30,0.55) 0%, rgba(4,10,30,0.3) 45%, rgba(4,10,30,0) 72%)" }} />
       <div
         style={{
           fontFamily: F.family, fontWeight: F.weight, fontStyle: F.italic ? "italic" : "normal", letterSpacing: F.ls, fontSize: size, lineHeight: 1.3, paddingTop: size * 0.12, whiteSpace: "nowrap", // du cho dau chong (TẦNG, TRỆT)
           color: "transparent", backgroundImage: BLUE, WebkitBackgroundClip: "text", backgroundClip: "text",
           filter: `drop-shadow(0 0 18px rgba(43,200,255,0.35)) drop-shadow(0 6px 10px rgba(0,0,0,0.5)) blur(${(1 - k) * 8}px)`,
-          opacity: k, translate: `0 ${(1 - k) * 50}px`, scale: String(1.1 - 0.1 * k),
+          opacity: k, translate: `0 ${(1 - k) * 50}px`, scale: `${1.1 - 0.1 * k} ${(1.1 - 0.1 * k) * (F.sy ?? 1)}`,
         }}
       >
         {b.main}

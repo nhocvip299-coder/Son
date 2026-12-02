@@ -41,7 +41,7 @@ const mix = [
   huy(6.3, 9.2, 540, 90, "center", [W("đón đầu hơn", "lead", "white", false, 6.3), W("10 vạn", "serif", "orange", true, 7.3), W("cư dân", "bold", "white", true, 7.8)], "quy mo"),
   cond(30.1, 33.5, "VINHOMES", "chủ đầu tư", 32.2, 30.7, "chu dau tu", { font: "wide" }),
   cond(69.4, 73.4, "TẦNG TRỆT", "kinh doanh", 69.4, 71.1, "cong nang tang 1", { font: "slant", scriptPos: "above" }),
-  cond(73.5, 76.3, "3 TẦNG TRÊN", "không gian sống", 73.6, 74.4, "cong nang tang tren", { font: "tall" }),
+  cond(73.5, 76.3, "3 TẦNG TRÊN", "không gian sống", 73.6, 74.4, "cong nang tang tren", { font: "bebas" }),
   huy(96.7, 100.4, 540, 70, "center", [W("bình thường", "small", "white", false, 96.7), W("khách mua", "lead", "white", true, 97.9), W("liền kề", "serif", "orange", true, 98.3), W("luôn hỏi", "small", "white", true, 100.3)], "dan cau hoi"),
   huy(107.2, 109.5, 540, 70, "center", [W("với", "small", "white", false, 107.2), W("4.400", "serif", "orange", true, 107.5), W("căn nhà ở xã hội", "bold", "white", true, 108.4)], "nguon cau"),
   huy(112.7, 115.5, 540, 70, "center", [W("nguồn khách", "lead", "white", false, 112.7), W("dồi dào", "serif", "orange", true, 113.3), W("cho anh chị kinh doanh", "small", "white", true, 114.0)], "loi ich"),

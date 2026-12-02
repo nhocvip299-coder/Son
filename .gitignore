@@ -19,3 +19,5 @@ public/sfx/pack/
 # bo tieng phim Mixkit du phong (khong len Git, giong public/sfx/pack/)
 public/sfx/pack-mixkit/
 public/sfx/pack-vid8/
+# font UTM (ban quyen, giai nen tu rar cua nguoi dung) - khong dua len Git
+public/fonts/utm/

@@ -11,6 +11,7 @@ import { CapcutSamples } from "./styles/textPresets/capcut/CapcutSamples";
 import { ChuyenGiaSample, CG_SCENE_S } from "./compositions/ChuyenGiaSample";
 import { FontTest } from "./compositions/FontTest";
 import { StyleTest } from "./compositions/StyleTest";
+import { HuyTextTest } from "./compositions/HuyText";
 import { CapcutEdit, ccPlanDurationMs, type CcEditPlan } from "./styles/textPresets/capcut/CapcutEdit";
 import { HongDangEdit, hdPlanDurationMs, type HdPlan } from "./styles/hongDang/HongDangEdit";
 import { RefEdit, refPlanDurationMs, type RefPlan } from "./styles/refEdit/RefEdit";
@@ -52,6 +53,7 @@ export const RemotionRoot: React.FC = () => {
       />
       <Composition id="FontTest" component={FontTest} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ font: "'Be Vietnam Pro'", weight: 800, label: "1", src: "inputs/hh/goc.mp4", at: 9.6 }} />
       <Composition id="StyleTest" component={StyleTest} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ v: { main: "10 PHÚT", script: "Kết nối", mainFont: "'Barlow Condensed'", mainWeight: 900, italic: true, grad: ["#FFFFFF", "#7FD3FF", "#1E6BFF"], glow: "rgba(30,107,255,0.6)", scriptFont: "'Great Vibes'", scriptWeight: 400, label: "A" }, bg: { video: "inputs/hh/goc.mp4", at: 84 } }} />
+      <Composition id="HuyTextTest" component={HuyTextTest} durationInFrames={90} fps={30} width={1080} height={1920} defaultProps={{ words: [], x: 540, y: 200, align: "center", bg: { video: "inputs/hh/goc.mp4", at: 84 } }} />
       <Composition id="Demo" component={Demo} durationInFrames={450} fps={30} width={1080} height={1920} />
       <Composition id="Demo60" component={Demo} durationInFrames={900} fps={60} width={1080} height={1920} />
       <Composition

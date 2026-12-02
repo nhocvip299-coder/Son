@@ -30,6 +30,10 @@ import "@fontsource/poppins/800.css";
 import "@fontsource/poppins/900.css";
 import "@fontsource/phudu/800.css";
 import "@fontsource/barlow-condensed/800-italic.css";
+import "@fontsource/playfair-display/700-italic.css";
+import "@fontsource/playfair-display/800-italic.css";
+import "@fontsource/be-vietnam-pro/400.css";
+import "@fontsource/be-vietnam-pro/600.css";
 import "@fontsource/barlow-condensed/900-italic.css";
 import "@fontsource/barlow-condensed/900.css";
 import "@fontsource/dancing-script/700.css";
@@ -87,6 +91,10 @@ const SPECS: Array<[number, string, string?]> = [
   [900, "Barlow Condensed", "italic"],
   [900, "Barlow Condensed"],
   [700, "Dancing Script"],
+  [700, "Playfair Display", "italic"],
+  [800, "Playfair Display", "italic"],
+  [400, "Be Vietnam Pro"],
+  [600, "Be Vietnam Pro"],
 ];
 // Chuoi mau phu ca 3 subset (latin, latin-ext, vietnamese) de trinh duyet tai du file
 const SAMPLE = "AaBb09 ĂăÂâĐđÊêÔôƠơƯư ẠạẢảẤấẦầẨẩẪẫẬậẮắẰằẲẳẴẵẶặ ỆệỐốỒồỔổỖỗỘộỚớỜờỞởỠỡỢợỨứỪừỬửỮữỰựỲỳỴỵỶỷỸỹ ŁłŚś₫";

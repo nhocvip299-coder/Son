@@ -50,10 +50,8 @@ broll = [
     fit("sk-2", 40700, 44200, "nhat kinh ky"),
     pan("tuyen-pho-V5", 44200, 47000, 0.4, 0.6, "thuong cang"),
     pan("tuyen-pho-V1", 47000, 50600, 0.2, 0.7, "giao thuong"),
-    pan("tuyen-pho-V2", 50600, 53700, 0.8, 0.3, "day pho"),
-    pan("tong-the-V2", 53700, 57400, 0.3, 0.7, "31 ha"),
-    pan("mat-bang", 57400, 59500, 0.55, 0.65, "noxh", [1.1, 1.25]),
-    fly(59500, 62300, 29000, "303 can lien ke dang thi cong"),
+    pan("tuyen-pho-V2", 50600, 53900, 0.8, 0.3, "day pho"),
+    # 53.9-62.3s: LO MAT nguoi noi (yeu cau: canh dep)
     fit("sk-17", 62300, 65300, "4 tang"),
     fit("sk-20", 65300, 69300, "233m2"),
     pan("tuyen-pho-V4", 69300, 73500, 0.0, 0.4, "tang tret kinh doanh", [1.15, 1.25]),

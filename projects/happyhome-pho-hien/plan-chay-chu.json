@@ -289,44 +289,10 @@
    "src": "inputs/hh/tuyen-pho-V2.jpg",
    "kind": "pan",
    "startMs": 50600,
-   "durationMs": 3100,
+   "durationMs": 3300,
    "from": 0.8,
    "to": 0.3,
    "note": "day pho"
-  },
-  {
-   "src": "inputs/hh/tong-the-V2.jpg",
-   "kind": "pan",
-   "startMs": 53700,
-   "durationMs": 3700,
-   "from": 0.3,
-   "to": 0.7,
-   "note": "31 ha"
-  },
-  {
-   "src": "inputs/hh/mat-bang.jpg",
-   "kind": "pan",
-   "startMs": 57400,
-   "durationMs": 2100,
-   "from": 0.55,
-   "to": 0.65,
-   "note": "noxh",
-   "zoom": [
-    1.1,
-    1.25
-   ]
-  },
-  {
-   "src": "inputs/hh/flycam.mp4",
-   "kind": "video",
-   "startMs": 59500,
-   "durationMs": 2800,
-   "srcStartMs": 29000,
-   "zoom": [
-    1.0,
-    1.08
-   ],
-   "note": "303 can lien ke dang thi cong"
   },
   {
    "src": "inputs/hh/sk-17.jpg",

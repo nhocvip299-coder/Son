@@ -24,7 +24,7 @@ const items = [
   it("list", 63.4, 69.3, { title: "Mỗi căn liền kề", titleAt: 0, layout: "stack", y: 0.62, items: [{ text: "Cao 4 tầng", at: 0.2 }, { text: "Sàn 233 m²", at: 2.0 }, { text: "Đất 70 m²", at: 4.3 }], why: "thong so can -> danh sach duoi anh" }),
   sp(76.4, 80.3, "1 căn nhà, 2 giá trị", "AN CƯ + KINH DOANH", 78.4, { why: "loi ich cot loi" }),
   sp(82.3, 86.4, "Kết nối TP Hưng Yên", "CHỈ 10 PHÚT", 84.4, { why: "vi tri" }),
-  it("list", 87.2, 90.5, { title: "Tiện ích lân cận", titleAt: 0, layout: "stack", y: 0.62, items: [{ text: "Bệnh viện", at: 0.5 }, { text: "Đại học", at: 1.6 }, { text: "Trung tâm hành chính", at: 2.4 }], why: "liet ke 3 tien ich" }),
+  it("list", 87.2, 91.2, { title: "Tiện ích lân cận", titleAt: 0, layout: "stack", y: 0.62, items: [{ text: "Bệnh viện", at: 0.5 }, { text: "Đại học", at: 1.6 }, { text: "Trung tâm hành chính", at: 2.4 }], why: "liet ke 3 tien ich" }),
   sp(93.0, 96.6, "Cạnh dự án", "HỌC VIỆN AN NINH", 94.6, { why: "diem cong lon" }),
   it("pills", 100.5, 105.8, { pills: [{ text: "Ai sẽ là khách mua?", at: 0.2 }, { text: "Khỏi lo đầu ra!", at: 2.4 }], why: "cau hoi cua nha dau tu -> the kinh" }),
   sp(109.6, 112.6, "Nguồn khách dồi dào", "10.000+ CƯ DÂN", 110.6, { why: "con so thuyet phuc" }),

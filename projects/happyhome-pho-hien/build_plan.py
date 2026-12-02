@@ -88,6 +88,9 @@ def it(p, a, d, texts, note, fitw=800):
     return {"preset": f"Kobe Text {p:02d}", "startMs": a, "durationMs": d, "texts": texts, "fit": dict(F, width=fitw), "note": note}
 items = [
     it(9, 4400, 2400, {"Tiết kiệm": "Voucher", "50 TRIỆU": "30%", "50 Triệu": "30%"}, "voucher"),
+]
+items[0]["fit"]["cy"] = 1400  # ha xuong vung nguc: khong de chu de len mat nguoi noi (canh can mat 0-7s)
+items += [
     it(1, 9300, 2100, {"Bất động sản": "Happy Home", "Đáng sống": "Phố Hiến"}, "ten du an"),
     it(25, 27600, 2500, {"Phù Hợp": "303 căn", "với mọi khách hàng": "nhà phố thương mại"}, "303 can"),
     it(31, 41700, 2500, {"Hãy nắm bắt": "Thứ nhất", "Cơ hội": "Kinh Kỳ", "Ngay bây giờ": "thứ nhì Phố Hiến"}, "cau ca dao"),

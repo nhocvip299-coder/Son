@@ -1,7 +1,7 @@
 # Kịch bản video — 303 căn liền kề Phố Hiến Heritage Collection
 
 **Sản phẩm:** 303 căn nhà phố thương mại khu Thịnh Vượng (bộ sưu tập "Phố Hiến Heritage Collection") trong dự án Happy Home Phố Hiến, phường Phố Hiến, Hưng Yên. Chủ đầu tư: Vinhomes.
-**Bản đầy đủ:** khoảng 3 phút 30 giây, gồm 11 phần · 9:16 · talking-head + chữ hiệu ứng (mẫu Hồng Đăng / Kobe Text).
+**Bản đầy đủ:** khoảng 4 phút, gồm 12 phần · 9:16 · talking-head + chữ hiệu ứng (mẫu Hồng Đăng / Kobe Text).
 **Bản cắt ngắn:** có thể tách thành 4–5 clip ngắn, mỗi clip 30–45 giây (xem mục 5).
 
 Ký hiệu độ tin cậy: ✅ có báo chính thống đưa tin · 🟡 chỉ trang môi giới đưa · ⚠️ chưa có số liệu, phải hỏi chủ đầu tư hoặc đại lý.
@@ -59,6 +59,14 @@ Ký hiệu độ tin cậy: ✅ có báo chính thống đưa tin · 🟡 chỉ 
 Công viên trung tâm · sân thể thao (có pickleball) · khu vui chơi trẻ em · vườn BBQ · đường dạo bộ · trường mầm non · trạm y tế · công trình thương mại và văn phòng.
 Toàn dự án còn có: trường tiểu học, THCS, chợ, nhà văn hóa, bãi đỗ xe, an ninh 24/7.
 
+### 🔥 Voucher 30%, key quan trọng nhất
+- ⚠️ **Dự án cuối cùng của Vinhomes được áp Voucher 30%**: thông tin do người dùng/đại lý cung cấp, **chưa có bài báo nào xác nhận** → cần văn bản chính sách của đại lý trước khi nói trên video
+- ✅ "**Voucher Đặc quyền sở hữu nhà Vinhomes**" dùng để **thanh toán tối đa 30% giá trị căn nhà** (nhiều báo đưa tin cho các dự án Vinhomes khác)
+- ✅ **Hạn chót 31/12/2026** → tính từ hôm nay (02/12/2026) **chưa đầy 1 tháng**
+- 🟡 Người nhận voucher là chủ sở hữu hoặc bên nhận chuyển nhượng hợp pháp nhà Vinhomes tại thời điểm nhận. Báo có bài "cha mẹ góp vốn bằng voucher cho con", nhưng ⚠️ **điều kiện chuyển cho người thân chưa rõ**, phải hỏi đại lý
+- 🟡 Một số dự án đi kèm **cố định lãi vay** (ví dụ 3%/năm trong 18 tháng). Mức áp cho Phố Hiến ⚠️ cần hỏi
+- Cách nói an toàn: "**Mỗi 1 tỷ giá trị căn nhà, voucher có thể thanh toán tới 300 triệu**"
+
 ### Giá và chính sách
 - ⚠️ **Chưa có bảng giá chính thức được công bố** → video **không nêu giá**, chỉ kêu gọi đăng ký nhận bảng giá
 - 🟡 Thanh toán dự kiến chia nhiều đợt theo tiến độ xây dựng
@@ -67,7 +75,8 @@ Toàn dự án còn có: trường tiểu học, THCS, chợ, nhà văn hóa, b�
 
 ---
 
-## 2. Mười key bán hàng (xếp theo độ mạnh)
+## 2. Mười một key bán hàng (xếp theo độ mạnh)
+0. 🔥 **Dự án cuối cùng của Vinhomes được áp Voucher 30%, hạn chót 31/12/2026:** thanh toán tới 30% giá trị nhà, chưa đầy 1 tháng nữa là hết
 1. **Khan hiếm:** chỉ 303 căn nhà phố trong khu hơn 10.000 dân
 2. **Khách hàng có sẵn ngay trước cửa:** cư dân, sinh viên, bệnh nhân và người nhà, công nhân
 3. **Thương hiệu Vinhomes:** quy hoạch đồng bộ, vận hành chuyên nghiệp, thanh khoản tốt
@@ -81,15 +90,23 @@ Toàn dự án còn có: trường tiểu học, THCS, chợ, nhà văn hóa, b�
 
 ---
 
-## 3. Kịch bản lời thoại bản đầy đủ (~3 phút 30 giây)
+## 3. Kịch bản lời thoại bản đầy đủ (~4 phút; các mốc giờ phía sau Phần 1B lùi thêm khoảng 25 giây)
 
 > **[CHỮ]** = chữ hiệu ứng · (B-roll) = cảnh chèn · 🔊 = tiếng hiệu ứng
 
-### Phần 1. HOOK (0:00–0:08)
-**Lời:** "Hơn **10.000 cư dân**, cạnh **khu đại học 1.000 héc-ta**, sắp có **bệnh viện 1.500 giường**. Vậy mà chỉ có đúng **303 căn nhà phố** để kinh doanh. Đó là **Phố Hiến Heritage Collection**."
-- [CHỮ] chạy số `10.000 CƯ DÂN` → `1.000 HA` → `1.500 GIƯỜNG` 🔊 tick từng số
-- [CHỮ] số lớn vàng `303 CĂN` 🔊 whoosh mạnh
+### Phần 1. HOOK (0:00–0:10)
+**Lời:** "Đây là **dự án cuối cùng** của Vinhomes còn được áp **Voucher 30%**, và **31 tháng 12** là hết. Hơn **10.000 cư dân**, cạnh **khu đại học 1.000 héc-ta**, nhưng chỉ có đúng **303 căn nhà phố**. Đó là **Phố Hiến Heritage Collection**."
+- [CHỮ] số lớn vàng phát sáng `VOUCHER 30%` + thẻ đỏ `DỰ ÁN CUỐI CÙNG` 🔊 boom mạnh
+- [CHỮ] đồng hồ đếm ngược `HẠN CHÓT 31/12` 🔊 tick-tock
+- [CHỮ] chạy số `10.000 CƯ DÂN` → `1.000 HA` → `303 CĂN` 🔊 whoosh
 - (B-roll) flycam dãy nhà phố, kéo ra toàn cảnh
+
+### Phần 1B. VOUCHER 30% (0:10–0:35)
+**Lời:** "Nói nhanh về Voucher 30% cho bạn nào chưa biết. Đây là **Voucher Đặc quyền sở hữu nhà Vinhomes**, được dùng để **thanh toán tới 30% giá trị căn nhà**. Nghĩa là cứ **1 tỷ** giá trị nhà, voucher có thể trả thay tới **300 triệu**. Nhưng voucher chỉ có hiệu lực đến **hết ngày 31 tháng 12 năm 2026**, và **Phố Hiến Heritage Collection** là **dự án cuối cùng** còn được áp. Sau ngày này, **cơ hội đóng lại**."
+- [CHỮ] phép tính động `1 TỶ` → `– 300 TRIỆU` (voucher) 🔊 ka-ching
+- [CHỮ] `TỐI ĐA 30% GIÁ TRỊ NHÀ`
+- [CHỮ] lịch lật đến `31/12/2026` + chữ đỏ `CƠ HỘI CUỐI` 🔊 stamp
+- [CHỮ] chú thích nhỏ: *"Áp dụng theo điều kiện chương trình của Vinhomes"*
 
 ### Phần 2. GIỚI THIỆU VÀ CHỦ ĐẦU TƯ (0:08–0:25)
 **Lời:** "Đây là bộ sưu tập **303 căn nhà phố thương mại** khu **Thịnh Vượng**, nằm trong đại dự án **Happy Home Phố Hiến** do **Vinhomes** làm chủ đầu tư. Dự án được UBND tỉnh chấp thuận chủ trương theo **Quyết định 1901**, đã **khởi công tháng 12 năm 2025**, và bộ sưu tập nhà phố vừa **chính thức ra mắt ngày 18 tháng 11**."
@@ -143,13 +160,14 @@ Cà phê, quán ăn, nhà thuốc, văn phòng phẩm, phòng khám, cho thuê..
 - [CHỮ] mũi tên hội tụ về `PHỐ HIẾN`
 
 ### Phần 10. TIẾN ĐỘ VÀ THANH TOÁN (2:55–3:10)
-**Lời:** "Dự án đã khởi công, dự kiến bàn giao **2027 đến 2028**. Thanh toán **chia nhiều đợt theo tiến độ**, giúp nhẹ áp lực tài chính. Bảng giá và chính sách ưu đãi chi tiết đang được các đại lý cập nhật."
+**Lời:** "Dự án đã khởi công, dự kiến bàn giao **2027 đến 2028**. Thanh toán **chia nhiều đợt theo tiến độ**. Cộng thêm **voucher thanh toán tới 30%**, số vốn bạn cần bỏ ra ban đầu **nhẹ hơn rất nhiều**. Bảng giá và chính sách ưu đãi chi tiết đang được các đại lý cập nhật."
 - [CHỮ] timeline `12/2025 KHỞI CÔNG → 11/2026 RA MẮT → 2027–2028 BÀN GIAO` 🔊 whoosh
 - [CHỮ] chú thích nhỏ: *"Thông tin dự kiến, theo chính sách chủ đầu tư từng thời điểm"*
 
 ### Phần 11. CTA (3:10–3:30)
-**Lời:** "**303 căn**, trong đó **căn góc** và **căn mặt đại lộ Thương Cảng** chỉ đếm trên đầu ngón tay. Ai đến trước sẽ được chọn trước. Bình luận **'303'** hoặc nhắn tin ngay để nhận **mặt bằng phân lô**, **bảng giá** và **chính sách ưu đãi** sớm nhất."
-- [CHỮ] thẻ CTA lớn `BÌNH LUẬN "303" – NHẬN BẢNG GIÁ` 🔊 pop
+**Lời:** "Nhắc lại: **dự án cuối cùng** áp **Voucher 30%**, hạn chót **31 tháng 12**. Chỉ **303 căn**, trong đó **căn góc** và **căn mặt đại lộ Thương Cảng** chỉ đếm trên đầu ngón tay. Bình luận **'303'** hoặc nhắn tin ngay để mình **kiểm tra voucher** của bạn, gửi **mặt bằng phân lô**, **bảng giá** và **chính sách ưu đãi** sớm nhất."
+- [CHỮ] đồng hồ đếm ngược `CÒN … NGÀY ĐẾN 31/12` 🔊 tick-tock
+- [CHỮ] thẻ CTA lớn `BÌNH LUẬN "303" – CHECK VOUCHER + BẢNG GIÁ` 🔊 pop
 - [CHỮ] hotline + watermark kênh *(người dùng điền)*
 
 ---
@@ -157,6 +175,8 @@ Cà phê, quán ăn, nhà thuốc, văn phòng phẩm, phòng khám, cho thuê..
 ## 4. Câu hỏi khách hay hỏi (dùng làm clip phụ hoặc ghim bình luận)
 | Câu hỏi | Trả lời trong video | Cần xác nhận |
 |---|---|---|
+| Voucher 30% là gì, ai được dùng? | "Voucher Đặc quyền sở hữu nhà Vinhomes, thanh toán tới 30% giá trị nhà, hạn 31/12/2026. Nhắn mình để check bạn hoặc người thân có voucher không." | ⚠️ điều kiện nhận, chuyển cho người thân |
+| Có thật là dự án cuối cùng áp voucher? | Nêu theo văn bản đại lý | ⚠️ **bắt buộc có văn bản** |
 | Đây có phải nhà ở xã hội không? | "Không. Đây là 303 căn **nhà phố thương mại**, ai cũng mua được, không cần xét điều kiện." | ✅ báo Dân trí, Tiền Phong, Tin tức đều ghi "thương mại" |
 | Sổ lâu dài không? | "Mình gửi hồ sơ pháp lý chi tiết khi bạn nhắn tin." | ⚠️ hỏi đại lý |
 | Giá bao nhiêu? | Không nêu số, mời nhận bảng giá | ⚠️ |
@@ -165,6 +185,7 @@ Cà phê, quán ăn, nhà thuốc, văn phòng phẩm, phòng khám, cho thuê..
 | Có vay ngân hàng được không? | Nêu theo chính sách đại lý | ⚠️ |
 
 ## 5. Gợi ý tách clip ngắn (30–45 giây)
+0. 🔥 **"Dự án cuối cùng áp Voucher 30%"**: Phần 1 + Phần 1B + Phần 5 + CTA. **Đăng ngay**, vì hạn chót 31/12
 1. **"303 căn giữa 10.000 dân"**: Phần 1 + Phần 4 + CTA
 2. **"Khách ở đâu?"**: Phần 7 + CTA
 3. **"Nhà 4 tầng vừa ở vừa kinh doanh"**: Phần 5 + CTA
@@ -181,6 +202,7 @@ Cà phê, quán ăn, nhà thuốc, văn phòng phẩm, phòng khám, cho thuê..
 
 ## 7. Lưu ý khi đăng quảng cáo
 - **Không nêu giá, lãi suất, cam kết lợi nhuận** hay "chắc chắn tăng giá".
+- Câu "**dự án cuối cùng áp Voucher 30%**" phải có **văn bản chính sách** của Vinhomes hoặc đại lý làm căn cứ. Luôn kèm dòng "theo điều kiện chương trình".
 - Học viện An ninh, Học viện Cảnh sát và bệnh viện 1.500 giường đều **đang ở dạng kế hoạch**. Trong lời thoại đã dùng "sắp", "dự kiến".
 - Mục đích kinh doanh tầng trệt phải đúng công năng được phê duyệt.
 - Không dùng logo Vinhomes nếu không phải đại lý được ủy quyền.
@@ -194,6 +216,13 @@ Cà phê, quán ăn, nhà thuốc, văn phòng phẩm, phòng khám, cho thuê..
 - Nông nghiệp & Môi trường: https://nongnghiepmoitruong.vn/pho-hien-hut-cu-dan-don-dong-giao-thuong-voi-dai-hoc-benh-vien-nha-may-d843397.html
 - Giáo dục & Thời đại (bệnh viện 1.500 giường): https://giaoducthoidai.vn/hung-yen-sap-co-benh-vien-da-khoa-quy-mo-1500-giuong-tai-phuong-pho-hien-post770328.html
 - Dân trí (2 học viện): https://dantri.com.vn/thoi-su/de-xuat-xay-dung-hai-hoc-vien-an-ninh-va-canh-sat-o-hung-yen-20260804195931196.htm
+
+**Voucher 30%:**
+- https://baotintuc.vn/thanh-toan-toi-30-bang-voucher-giu-von-mo-cua-hang-don-nhip-hoan-thien-cua-sieu-do-thi-ben-vinh-di-san-post1401534.html
+- https://www.vietnam.vn/tan-dung-voucher-toi-30-truoc-han-chot-31-12-so-huu-ngoi-nha-ben-vinh-di-san-cho-nhieu-the-he
+- https://www.vietnam.vn/cha-me-gop-von-bang-voucher-30-con-nhe-ganh-lai-vay-khi-mua-nha-vinhomes
+- https://nguoiquansat.vn/mua-them-nha-van-giu-von-lam-an-loi-giai-tu-voucher-vinhomes-va-uu-dai-co-dinh-lai-vay-3-nam-328624.html
+- https://adongland.vn/voucher-vinhomes/
 
 **Trang dự án và môi giới:**
 - https://market.vinhomes.vn/du-an/happy-home-pho-hien

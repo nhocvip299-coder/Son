@@ -105,7 +105,7 @@ cc = copy.deepcopy(plan)
 for x in cc["items"]:
     x["fit"]["cy"] -= 80  # skill: preset doi len ~80px nhuong phu de chay chu
 cc["words"] = [{"text": w["text"], "startMs": w["startMs"], "endMs": w["endMs"]} for w in words]
-cc["wordsY"] = 1365
+cc["wordsY"] = 1430
 cc["accentRe"] = r"^(\d|Happy|Home|Phố|Hiến|Vinhomes|Thịnh|Vượng|voucher|Hưng|Yên|tầng|căn|tiện|Sơn|tỷ)"
 json.dump(cc, open(os.path.join(HERE, "plan-chay-chu.json"), "w"), ensure_ascii=False, indent=1)
 print(len(segments), "doan,", len(broll), "canh tram,", len(items), "preset,", len(bigNumbers), "so lon")

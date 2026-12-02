@@ -34,7 +34,9 @@ const items = [
   sp(133.5, 136.6, "Liên hệ trực tiếp", "EM SƠN", 135.3, { why: "CTA" }),
 ];
 
-const sfx = autoSfx({ items, segments: [] });
+// [NGUOI DUNG 12/2026] SFX lay tu video TikTok @tongkronganclipper.br (bo SFX sach): Cyber/Select/Keyboard/Text bubble/Clock
+const REMAP = { "pack/correct-jewel": "pack/tt-cyber", "pack/pop-bells-sang": "pack/tt-select", "pack/ui-notification": "pack/tt-bubble", "pack/ui-error": "pack/tt-clock" };
+const sfx = autoSfx({ items, segments: [] }).map((c) => ({ ...c, sfx: REMAP[c.sfx] ?? c.sfx }));
 fs.writeFileSync(new URL("./ref-layer.json", import.meta.url), JSON.stringify({ items, sfx, reveal: REVEAL }, null, 1));
 const missing = [...new Set([...sfx.map((c) => c.sfx), ...REVEAL.keyFiles])].filter((n) => !fs.existsSync(`public/sfx/${n}.wav`));
 console.log(`ref-layer: ${items.length} khoi chu, ${sfx.length} SFX${missing.length ? ` | THIEU ${missing.length} file SFX pack` : ""}`);

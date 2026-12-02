@@ -19,3 +19,7 @@ Thông tin nhận cọc (tài khoản công ty): có trong tin nhắn gốc, kh�
 
 ## Tiếng gõ phím (thay pack/ty1..16 của gói zip)
 - Cắt 16 phím từ Mixkit "Keyboard typing" (id 2531, giấy phép Mixkit Free – dùng thương mại được) → `public/sfx/pack/ty1..16.wav` (không lên Git).
+
+## SFX chữ (12/2026) — từ TikTok @tongkronganclipper.br (https://vt.tiktok.com/ZSsdgWW9P/)
+- Cắt vào `public/sfx/pack/` (không lên Git): ty1..16 (Keyboard typing), tt-cyber (chữ đỏ), tt-select (dòng danh sách), tt-bubble (thẻ câu hỏi), tt-clock / tt-tick (cảnh báo hạn).
+- Bản dự phòng: `pack-vid8/` (tách từ clip vid8), `pack-mixkit/` (Mixkit).

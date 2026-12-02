@@ -21,7 +21,7 @@ const p = CC_PRESETS.find((x) => x.id === "Kobe Text 40")!; // "tri gia 100 Trie
 - Chọn preset: `references/capcut-catalog.md` (40 dòng: chữ, animation, SFX, khối hình). Xem tất cả: `out/capcut-40-presets-bds.mp4` (mỗi preset 3 s, có mã số).
 
 ## Bắt buộc khi xuất video
-- Luôn có **2 bản**: thường + **chạy chữ từng chữ** (`plan.words` → `WordByWord`, preset dời lên ~80px để không chồng).
+- Chỉ xuất bản thường. Bản **chạy chữ từng chữ** (`plan.words` → `WordByWord`, preset dời lên ~80px) chỉ làm khi người dùng yêu cầu.
 - SFX phải nghe rõ: `sfxGain` (≥0.55); kiểm năng lượng >3 kHz quanh mốc SFX sau render.
 - Mỗi preset có thoát mượt 0.3s (`ExitFade` trong `CapcutEdit`) + nền tối mềm (`Backdrop`) khi chèn lên video sáng.
 

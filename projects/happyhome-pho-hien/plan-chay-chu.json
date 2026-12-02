@@ -190,7 +190,7 @@
     1.04
    ],
    "note": "flycam tieu de",
-   "cy": 740
+   "cy": 680
   },
   {
    "src": "inputs/hh/flycam.mp4",
@@ -236,7 +236,7 @@
    "kind": "fit",
    "startMs": 30100,
    "durationMs": 3500,
-   "cy": 740,
+   "cy": 680,
    "note": "dai du an"
   },
   {
@@ -256,7 +256,7 @@
    "kind": "fit",
    "startMs": 37100,
    "durationMs": 3600,
-   "cy": 740,
+   "cy": 680,
    "note": "bo suu tap"
   },
   {
@@ -264,7 +264,7 @@
    "kind": "fit",
    "startMs": 40700,
    "durationMs": 3500,
-   "cy": 740,
+   "cy": 680,
    "note": "nhat kinh ky"
   },
   {
@@ -333,7 +333,7 @@
    "kind": "fit",
    "startMs": 62300,
    "durationMs": 3000,
-   "cy": 740,
+   "cy": 680,
    "note": "4 tang"
   },
   {
@@ -341,7 +341,7 @@
    "kind": "fit",
    "startMs": 65300,
    "durationMs": 4000,
-   "cy": 740,
+   "cy": 680,
    "note": "233m2"
   },
   {
@@ -371,7 +371,7 @@
    "kind": "fit",
    "startMs": 76300,
    "durationMs": 4000,
-   "cy": 740,
+   "cy": 680,
    "note": "an cu + kinh doanh"
   },
   {
@@ -379,7 +379,7 @@
    "kind": "fit",
    "startMs": 80300,
    "durationMs": 6200,
-   "cy": 740,
+   "cy": 680,
    "note": "ket noi"
   },
   {
@@ -411,7 +411,7 @@
    "kind": "fit",
    "startMs": 96600,
    "durationMs": 5700,
-   "cy": 740,
+   "cy": 680,
    "note": "ai la khach mua"
   },
   {
@@ -432,7 +432,7 @@
    "kind": "fit",
    "startMs": 105900,
    "durationMs": 5700,
-   "cy": 740,
+   "cy": 680,
    "note": "nguon cau"
   },
   {
@@ -546,96 +546,160 @@
    "durationMs": 2000
   }
  ],
- "hd": [
+ "items": [
   {
-   "type": "keyword",
+   "preset": "Kobe Text 09",
    "startMs": 4400,
    "durationMs": 2400,
-   "lead": "Duy nhất tháng 12",
-   "keyword": "VOUCHER 30%",
-   "color": "yellow",
-   "y": 0.6
+   "texts": {
+    "Tiết kiệm": "Voucher",
+    "50 TRIỆU": "30%",
+    "50 Triệu": "30%"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 800
+   },
+   "note": "voucher"
   },
   {
-   "type": "keyword",
+   "preset": "Kobe Text 01",
    "startMs": 9300,
    "durationMs": 2100,
-   "lead": "Cùng em Sơn khám phá",
-   "keyword": "HAPPY HOME PHỐ HIẾN",
-   "color": "cyan",
-   "y": 0.6
+   "texts": {
+    "Bất động sản": "Happy Home",
+    "Đáng sống": "Phố Hiến"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 800
+   },
+   "note": "ten du an"
   },
   {
-   "type": "keyword",
+   "preset": "Kobe Text 25",
    "startMs": 27600,
    "durationMs": 2500,
-   "lead": "Bộ sưu tập",
-   "keyword": "303 NHÀ PHỐ",
-   "color": "cyan",
-   "y": 0.6
+   "texts": {
+    "Phù Hợp": "303 căn",
+    "với mọi khách hàng": "nhà phố thương mại"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 800
+   },
+   "note": "303 can"
   },
   {
-   "type": "card",
+   "preset": "Kobe Text 31",
    "startMs": 41700,
-   "durationMs": 2700,
-   "line1": "THỨ NHẤT KINH KỲ",
-   "line2": "thứ nhì Phố Hiến",
-   "y": 0.565
+   "durationMs": 2500,
+   "texts": {
+    "Hãy nắm bắt": "Thứ nhất",
+    "Cơ hội": "Kinh Kỳ",
+    "Ngay bây giờ": "thứ nhì Phố Hiến"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 800
+   },
+   "note": "cau ca dao"
   },
   {
-   "type": "keyword",
+   "preset": "Kobe Text 17",
    "startMs": 77400,
    "durationMs": 2800,
-   "lead": "1 căn nhà – 2 giá trị",
-   "keyword": "AN CƯ + KINH DOANH",
-   "color": "yellow",
-   "y": 0.6
+   "texts": {
+    "Cơ hội": "1 căn nhà",
+    "Đầu Tư": "An cư",
+    "Sinh lời": "Kinh doanh"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 800
+   },
+   "note": "2 gia tri"
   },
   {
-   "type": "keyword",
+   "preset": "Kobe Text 33",
    "startMs": 82400,
    "durationMs": 2700,
-   "lead": "Chỉ 10 phút",
-   "keyword": "TỚI TP HƯNG YÊN",
-   "color": "cyan",
-   "y": 0.6
+   "texts": {
+    "Vị Trí": "10 phút",
+    "trung tâm đắc địa": "tới TP Hưng Yên"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 800
+   },
+   "note": "vi tri"
   },
   {
-   "type": "keyword",
+   "preset": "Kobe Text 01",
    "startMs": 94500,
    "durationMs": 2300,
-   "lead": "Ngay cạnh dự án",
-   "keyword": "HỌC VIỆN AN NINH",
-   "color": "cyan",
-   "y": 0.6
+   "texts": {
+    "Bất động sản": "Học viện An ninh",
+    "Đáng sống": "2 phân khu"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 800
+   },
+   "note": "hoc vien"
   },
   {
-   "type": "card",
-   "startMs": 100300,
-   "durationMs": 2600,
-   "line1": "AI SẼ LÀ KHÁCH MUA?",
-   "line2": "nỗi lo khi mua liền kề kinh doanh",
-   "y": 0.565
+   "preset": "Kobe Text 15",
+   "startMs": 100700,
+   "durationMs": 2200,
+   "texts": {
+    "Bí quyết": "Ai mua"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 640
+   },
+   "note": "cau hoi"
   },
   {
-   "type": "keyword",
+   "preset": "Kobe Text 21",
    "startMs": 119000,
    "durationMs": 1700,
-   "lead": "Chuẩn sống Vinhomes",
-   "keyword": "30 TIỆN ÍCH",
-   "color": "cyan",
-   "y": 0.6
+   "texts": {
+    "Tiện ích": "30 tiện ích",
+    "Nổi Bật": "Chuẩn Vinhomes"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 800
+   },
+   "note": "tien ich"
   },
   {
-   "type": "card",
-   "startMs": 133400,
-   "durationMs": 3100,
-   "line1": "LIÊN HỆ EM SƠN",
-   "line2": "nhận tư vấn voucher 30%",
-   "y": 0.565
+   "preset": "Kobe Text 12",
+   "startMs": 133500,
+   "durationMs": 3000,
+   "texts": {
+    "Đăng Ký": "Liên hệ",
+    "Ngay hôm nay": "Em Sơn ngay"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1120,
+    "width": 800
+   },
+   "note": "CTA"
   }
  ],
- "items": [],
  "words": [
   {
    "text": "Đây",

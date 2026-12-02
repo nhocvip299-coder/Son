@@ -11,3 +11,8 @@ Chỉ lưu liên kết, chưa tải/dựng video.
 - Tài liệu đào tạo: https://drive.google.com/drive/folders/1tHMJwzzPQz9OFtRl8bIlhf6EIO7lWm-V
 
 Thông tin nhận cọc (tài khoản công ty): có trong tin nhắn gốc, không lưu ở đây.
+
+## Source gốc (video quay)
+- Thư mục: https://drive.google.com/drive/folders/1nw8P35OKQ3pmZxtXa-VOhee1OooivW-2
+- File: copy_7CE12A94-8BAB-4CE5-A743-0D7EDB006537.mov (id 1yBrODnIoNFTZSbg0-SoyKP17Ik2S-2Ja), HEVC 1080x1920, 59.94fps, 2:17
+- Bản tải về (không lên Git): `inputs/happyhome-pho-hien/goc.mov`, proxy H.264: `inputs/happyhome-pho-hien/proxy.mp4`

@@ -11,6 +11,9 @@ import "@fontsource/lexend/800.css";
 import "@fontsource/be-vietnam-pro/500.css";
 import "@fontsource/be-vietnam-pro/500-italic.css";
 import "@fontsource/montserrat/800.css";
+import "@fontsource/montserrat/700.css";
+import "@fontsource/montserrat/600.css";
+import "@fontsource/montserrat/500.css";
 import "@fontsource/montserrat/900.css";
 import "@fontsource/dancing-script/600.css";
 import "@fontsource/playfair-display/700.css";
@@ -82,6 +85,9 @@ const SPECS: Array<[number, string, string?]> = [
   [800, "Lexend"],
   [500, "Be Vietnam Pro"],
   [800, "Montserrat"],
+  [700, "Montserrat"],
+  [600, "Montserrat"],
+  [500, "Montserrat"],
   [900, "Montserrat"],
   [600, "Dancing Script"],
   [700, "Playfair Display"],

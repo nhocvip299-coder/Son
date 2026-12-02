@@ -18,7 +18,7 @@ Người dùng điều khiển từ iPhone/iPad bằng tiếng Việt. Trả l�
 
 ## Sở thích đã chốt (video Happy Home, 11/2026)
 - Font: chữ trắng **Phudu** (đổi 12/2026, trước là Nexa/Kasepi), chữ nhấn Phudu. Không Poppins/Anton/Netto (lỗi dấu).
-- Chữ lớn trên cảnh trám = kiểu video font lopphovlog (gradient xanh 2 mép đậm, giữa xanh ngọc + chữ ký trắng phát sáng). Font đã HỌC (bản có dấu tiếng Việt, `src/compositions/MixBlocks.tsx` COND_FONTS): Morganite→Big Shoulders Display 900 (kéo cao 12%), UTM Bebas→Fjalla One, UTM Impact→Oswald 700, Magnesium→Montserrat 800 giãn 0.06em, Barlow Condensed Italic (gốc); chữ ký Pretty Dahlia/Autography→Ms Madi. Có file UTM thật (rar có mật khẩu) thì thay vào.
+- Font chữ (12/2026, người dùng chốt "tự triển khai"): cặp BĐS cao cấp theo Phú Films **Montserrat + Playfair Display Italic** cho khối chữ lớn/khối huyvid/sơ đồ tư duy; số chốt kiểu chuyên gia giữ Phudu. Nguyên tắc "không quá 3 font". Màu khối lớn: gradient xanh (lopphovlog). Có bộ font Phú Films (1FTV VIP Borish + UTM Bebas cho dự án đầu tư; VL Analogue + MTD Brand Pro cho shophouse) thì thay vào.
 - Cảnh trám: CHỈ trám khi không có hình người hoặc người nói đang liếc đọc kịch bản (đo `gaze.py`); đoạn nói tự nhiên giữ mặt. Đoạn giải thích khái niệm (vd voucher) → cảnh minh họa động tự thiết kế.
 - Cảnh trám không phủ kín: thu người nói vào khung góc; điểm nhấn dùng animation.
 - Chữ hiện kiểu gõ (không tiếng gõ phím). SFX = bộ pack TikTok, nhỏ hơn giọng 10 dB (sfx-level.py -10); giọng giữ nguyên.

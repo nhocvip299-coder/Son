@@ -11,10 +11,10 @@ import { Video } from "@remotion/media";
 export type HuyWord = { text: string; kind: "lead" | "serif" | "bold" | "small"; color?: "white" | "orange"; at: number; size?: number; br?: boolean; dur?: number };
 const ORANGE = "linear-gradient(180deg,#FFB14A 0%,#F28C28 55%,#D9650F 100%)";
 const base: Record<HuyWord["kind"], React.CSSProperties> = {
-  lead: { fontFamily: "'Be Vietnam Pro'", fontWeight: 600, fontSize: 50 },
-  small: { fontFamily: "'Be Vietnam Pro'", fontWeight: 400, fontSize: 40 },
+  lead: { fontFamily: "'Montserrat'", fontWeight: 600, fontSize: 48 },
+  small: { fontFamily: "'Montserrat'", fontWeight: 500, fontSize: 38 },
   serif: { fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 800, fontSize: 150, lineHeight: 1.12, letterSpacing: "-0.01em" },
-  bold: { fontFamily: "'Be Vietnam Pro'", fontWeight: 900, fontSize: 64, textTransform: "uppercase" },
+  bold: { fontFamily: "'Montserrat'", fontWeight: 800, fontSize: 60, textTransform: "uppercase", letterSpacing: "0.03em" },
 };
 const Word: React.FC<{ w: HuyWord }> = ({ w }) => {
   const f = useCurrentFrame();

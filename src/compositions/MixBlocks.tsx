@@ -16,12 +16,13 @@ export type MixBlock =
 /** Cap font hoc tu video lopphovlog (ban thay the co dau tieng Viet) */
 export type CondFont = "tall" | "bebas" | "wide" | "slant" | "impact";
 // [HOC FONT tu video lopphovlog 12/2026] so tung chu mau voi font mien phi co dau tieng Viet (work/happyhome-pho-hien/fm/*.jpg)
+// [12/2026] Cap font BDS cao cap (Phu Films goi y): Montserrat + Playfair Display Italic. Cac "kieu" chi khac do dam/gian chu.
 const COND_FONTS: Record<CondFont, { family: string; weight: number; italic: boolean; ls: string; k: number; sy?: number }> = {
-  tall: { family: "'Big Shoulders Display'", weight: 900, italic: false, ls: "-0.01em", k: 0.42, sy: 1.12 }, // ~ MTD Morganite
-  bebas: { family: "'Fjalla One'", weight: 400, italic: false, ls: "0.01em", k: 0.46 }, // ~ UTM Bebas
-  impact: { family: "'Oswald'", weight: 700, italic: false, ls: "0", k: 0.48 }, // ~ UTM Impact
-  wide: { family: "'Montserrat'", weight: 800, italic: false, ls: "0.06em", k: 0.82 }, // ~ UTM Magnesium
-  slant: { family: "'Barlow Condensed'", weight: 900, italic: true, ls: "0", k: 0.5 }, // Barlow Condensed (dung font goc)
+  tall: { family: "'Montserrat'", weight: 800, italic: false, ls: "0.02em", k: 0.74 },
+  bebas: { family: "'Montserrat'", weight: 700, italic: false, ls: "0.04em", k: 0.76 },
+  impact: { family: "'Montserrat'", weight: 800, italic: false, ls: "0.01em", k: 0.74 },
+  wide: { family: "'Montserrat'", weight: 800, italic: false, ls: "0.12em", k: 0.88 },
+  slant: { family: "'Montserrat'", weight: 800, italic: false, ls: "0.02em", k: 0.74 },
 };
 /** Gradient xanh nhu mau: 2 mep xanh duong dam, giua sang xanh ngoc */
 const BLUE = "linear-gradient(100deg, #1747C9 0%, #1E86F2 28%, #2BF0F0 52%, #1E86F2 76%, #1747C9 100%)";
@@ -63,8 +64,8 @@ const Cond: React.FC<{ b: Extract<MixBlock, { type: "cond" }> }> = ({ b }) => {
       </div>
       <div
         style={{
-          position: "absolute", left: above ? "8%" : 0, right: 0, top: above ? -size * 0.55 : size * 1.0, textAlign: above ? "left" : "center",
-          fontFamily: "'Ms Madi'", fontSize: Math.max(90, size * 0.62), color: "#fff", whiteSpace: "nowrap", rotate: above ? "-6deg" : "-3deg",
+          position: "absolute", left: above ? "8%" : 0, right: 0, top: above ? -size * 0.42 : size * 1.08, textAlign: above ? "left" : "center",
+          fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 700, fontSize: Math.max(64, size * 0.46), color: "#fff", whiteSpace: "nowrap", rotate: "0deg",
           textShadow: "0 0 10px rgba(255,255,255,0.75), 0 0 24px rgba(255,255,255,0.35), 0 3px 8px rgba(0,0,0,0.6)",
           clipPath: `inset(-40% ${(1 - s) * 100}% -40% -5%)`,
         }}
@@ -107,12 +108,12 @@ const Mind: React.FC<{ b: Extract<MixBlock, { type: "mind" }> }> = ({ b }) => {
         return (
           <div key={i} style={{ position: "absolute", left: x, top: y, translate: `-50% calc(-50% + ${(1 - p) * 24}px)`, opacity: p, filter: `blur(${(1 - p) * 6}px)`, padding: "18px 30px", borderRadius: 18, background: "rgba(255,255,255,0.08)", border: `1.5px solid rgba(217,182,106,0.8)`, boxShadow: "0 10px 30px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.15)", backdropFilter: "blur(8px)", textAlign: "center", whiteSpace: "nowrap" }}>
             <div style={{ fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 700, fontSize: 30, color: GOLD, lineHeight: 1 }}>{String(i + 1).padStart(2, "0")}</div>
-            <div style={{ fontFamily: "'Be Vietnam Pro'", fontWeight: 600, fontSize: 46, color: "#F5F1E8", marginTop: 6 }}>{nd.text}</div>
+            <div style={{ fontFamily: "'Montserrat'", fontWeight: 600, fontSize: 44, color: "#F5F1E8", marginTop: 6 }}>{nd.text}</div>
           </div>
         );
       })}
       <div style={{ position: "absolute", left: 540, top: cy, translate: "-50% -50%", opacity: c, scale: String(0.9 + 0.1 * c), width: 360, height: 360, borderRadius: "50%", border: `2px solid ${GOLD}`, background: "radial-gradient(circle, rgba(217,182,106,0.22) 0%, rgba(20,24,32,0.75) 70%)", boxShadow: "0 0 40px rgba(217,182,106,0.35)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center" }}>
-        <div style={{ fontFamily: "'Be Vietnam Pro'", fontWeight: 400, fontSize: 30, letterSpacing: 6, color: "rgba(245,241,232,0.8)" }}>HAPPY HOME</div>
+        <div style={{ fontFamily: "'Montserrat'", fontWeight: 500, fontSize: 28, letterSpacing: 6, color: "rgba(245,241,232,0.8)" }}>HAPPY HOME</div>
         <div style={{ fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 800, fontSize: 66, color: GOLD, lineHeight: 1.1, padding: "0 20px" }}>{b.center}</div>
       </div>
     </AbsoluteFill>

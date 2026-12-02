@@ -101,7 +101,7 @@ REF = json.load(open(os.path.join(HERE, "ref-layer.json")))
 items = []
 bigNumbers = []
 
-plan = {"source": "inputs/hh/goc.mp4", "fps": 60, "segments": segments, "broll": broll, "bigNumbers": bigNumbers, "items": items, "refLayer": REF}
+plan = {"source": "inputs/hh/goc.mp4", "fps": 60, "segments": segments, "broll": broll, "bigNumbers": bigNumbers, "items": items, "refLayer": {k: REF[k] for k in ("items", "sfx", "reveal")}, "mix": REF["mix"]}
 json.dump(plan, open(os.path.join(HERE, "plan.json"), "w"), ensure_ascii=False, indent=1)
 cc = copy.deepcopy(plan)
 for x in cc["items"]:

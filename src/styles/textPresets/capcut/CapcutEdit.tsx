@@ -7,6 +7,7 @@ import { WordByWord, type WbwWord } from "./WordByWord";
 import { renderItem, refLabel, type RefItem } from "../../refEdit/RefEdit";
 import { RevealCtx } from "../../refEdit/components";
 import { IllustratedScene } from "../../refEdit/scenes";
+import { MixLayer, type MixBlock } from "../../../compositions/MixBlocks";
 
 /** Dung video BDS: cat canh theo plan + chen preset CapCut tai cac moc loi noi. */
 export type CcEditPlan = {
@@ -17,6 +18,7 @@ export type CcEditPlan = {
   watermark?: { line1: string; line2?: string };
   broll?: CcBroll[];
   /** lop chu + SFX cua skill reference-video-edit-thinking ("chuyen gia"), giu nguyen canh tram kin */
+  mix?: MixBlock[];
   refLayer?: { items: RefItem[]; sfx: Array<{ atMs: number; sfx: string; volume?: number }>; reveal: { mode: "orig" | "type"; cps: number; keyVolume: number; keyFiles?: string[] } }; // canh tram (theo moc thoi gian dau ra)
   hd?: Array<
     | { type: "keyword"; startMs: number; durationMs: number; lead?: string; keyword: string; y?: number; color?: "cyan" | "yellow"; icon?: { glyph: string; arrow: "up" | "down" | null } }
@@ -215,6 +217,7 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
           ))}
         </RevealCtx.Provider>
       ) : null}
+      {plan.mix ? <MixLayer blocks={plan.mix} /> : null}
       {plan.words ? <WordByWord words={plan.words} y={plan.wordsY} accentRe={plan.accentRe} /> : null}
       {plan.watermark ? <HdWatermark line1={plan.watermark.line1} line2={plan.watermark.line2} /> : null}
     </AbsoluteFill>

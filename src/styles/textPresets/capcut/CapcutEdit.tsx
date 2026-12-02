@@ -1,7 +1,7 @@
 import React from "react";
-import { AbsoluteFill, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Video } from "@remotion/media";
-import { HdWatermark } from "../../hongDang/components";
+import { AbsoluteFill, Easing, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { Audio, Video } from "@remotion/media";
+import { HdBigNumber, HdWatermark } from "../../hongDang/components";
 import { CC_PRESETS, CapcutPreset, type CcFit } from "./CapcutPreset";
 import { WordByWord, type WbwWord } from "./WordByWord";
 
@@ -12,9 +12,27 @@ export type CcEditPlan = {
   segments: Array<{ srcStartMs: number; srcEndMs: number; zoom: number }>;
   items: Array<{ preset: string; startMs: number; durationMs: number; texts?: Record<string, string>; fit: CcFit; note?: string }>;
   watermark?: { line1: string; line2?: string };
+  broll?: CcBroll[]; // canh tram (theo moc thoi gian dau ra)
+  bigNumbers?: Array<{ text: string; startMs: number; durationMs: number; y?: number }>;
   words?: WbwWord[]; // co -> ban "chay chu tung chu"
   wordsY?: number;
   accentRe?: string;
+};
+/**
+ * Canh tram: "pan" = anh phu kin chieu cao, lia ngang tu from->to (0..1 cua phan du);
+ * "fit" = trang tai lieu ngang dat giua khung tren nen mo toi; "video" = flycam phu kin, cat tu srcStartMs.
+ */
+export type CcBroll = {
+  src: string;
+  kind: "pan" | "fit" | "video" | "videofit";
+  startMs: number;
+  durationMs: number;
+  from?: number;
+  to?: number;
+  zoom?: [number, number];
+  srcStartMs?: number;
+  cy?: number; // tam doc cua anh "fit"
+  note?: string;
 };
 export const ccPlanDurationMs = (p: CcEditPlan) => p.segments.reduce((a, s) => a + s.srcEndMs - s.srcStartMs, 0);
 
@@ -38,6 +56,60 @@ const Backdrop: React.FC<{ fit: CcFit; dur: number }> = ({ fit, dur }) => {
   );
 };
 
+const BrollShot: React.FC<{ b: CcBroll; dur: number }> = ({ b, dur }) => {
+  const f = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const t = interpolate(f, [0, dur], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.sin) });
+  const nIn = Math.round(0.22 * fps);
+  const inP = interpolate(f, [0, nIn], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const outP = interpolate(f, [dur - Math.round(0.15 * fps), dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const [z0, z1] = b.zoom ?? (b.kind === "fit" ? [1, 1.05] : [1.04, 1.12]);
+  const z = (z0 + (z1 - z0) * t) * (1 + 0.08 * (1 - inP));
+  const wrap: React.CSSProperties = { opacity: Math.min(inP * 1.6, 1) * outP };
+  if (b.kind === "video") {
+    return (
+      <AbsoluteFill style={wrap}>
+        <AbsoluteFill style={{ scale: z }}>
+          <Video src={staticFile(b.src)} trimBefore={Math.round(((b.srcStartMs ?? 0) / 1000) * fps)} muted objectFit="cover" style={{ width: "100%", height: "100%" }} />
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
+  if (b.kind === "videofit") {
+    const w = width * 0.96;
+    const tb = Math.round(((b.srcStartMs ?? 0) / 1000) * fps);
+    return (
+      <AbsoluteFill style={wrap}>
+        <AbsoluteFill style={{ filter: "blur(34px) brightness(0.5)", scale: 1.2 }}>
+          <Video src={staticFile(b.src)} trimBefore={tb} muted objectFit="cover" style={{ width: "100%", height: "100%" }} />
+        </AbsoluteFill>
+        <div style={{ position: "absolute", left: (width - w) / 2, top: (b.cy ?? height * 0.44) - (w * 9) / 32, width: w, height: (w * 9) / 16, borderRadius: 26, overflow: "hidden", scale: z, boxShadow: "0 30px 80px rgba(0,0,0,0.6), 0 0 0 3px rgba(255,255,255,0.18)" }}>
+          <Video src={staticFile(b.src)} trimBefore={tb} muted style={{ width: "100%", height: "100%" }} />
+        </div>
+      </AbsoluteFill>
+    );
+  }
+  if (b.kind === "fit") {
+    const w = width * 0.96;
+    return (
+      <AbsoluteFill style={wrap}>
+        <Img src={staticFile(b.src)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", filter: "blur(38px) brightness(0.45)", scale: 1.2 }} />
+        <div style={{ position: "absolute", left: (width - w) / 2, top: (b.cy ?? height * 0.52) - (w * 9) / 32, width: w, height: (w * 9) / 16, borderRadius: 26, overflow: "hidden", scale: z, boxShadow: "0 30px 80px rgba(0,0,0,0.6), 0 0 0 3px rgba(255,255,255,0.18)" }}>
+          <Img src={staticFile(b.src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        </div>
+      </AbsoluteFill>
+    );
+  }
+  const x = (b.from ?? 0.3) + ((b.to ?? 0.7) - (b.from ?? 0.3)) * t;
+  return (
+    <AbsoluteFill style={wrap}>
+      <AbsoluteFill style={{ scale: z }}>
+        <Img src={staticFile(b.src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `${x * 100}% 50%` }} />
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
 export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
   const { fps } = useVideoConfig();
   const toF = (ms: number) => Math.round((ms / 1000) * fps);
@@ -56,6 +128,17 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
           </Sequence>
         );
       })}
+      {(plan.broll ?? []).map((b, i) => (
+        <Sequence key={`b${i}`} from={toF(b.startMs)} durationInFrames={toF(b.durationMs)} name={`Tram: ${b.note ?? b.src}`}>
+          <BrollShot b={b} dur={toF(b.durationMs)} />
+        </Sequence>
+      ))}
+      {(plan.bigNumbers ?? []).map((n, i) => (
+        <Sequence key={`n${i}`} from={toF(n.startMs)} durationInFrames={toF(n.durationMs)} name={`So: ${n.text}`}>
+          <Audio src={staticFile("sfx/coin.wav")} volume={0.75} />
+          <HdBigNumber text={n.text} y={n.y ?? 0.17} duration={Math.round((n.durationMs / 1000) * 30)} />
+        </Sequence>
+      ))}
       {plan.items.map((it, i) => {
         const p = CC_PRESETS.find((x) => x.id === it.preset);
         if (!p) return null;

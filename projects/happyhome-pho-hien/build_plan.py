@@ -1,0 +1,105 @@
+"""Lap ke hoach dung Happy Home Pho Hien -> plan.json (ban thuong) + plan-chay-chu.json.
+Truc thoi gian = thoi gian video goc (khong cat bo doan nao). Chay: python3 -I build_plan.py"""
+import json, os, copy
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+words = json.load(open(os.path.join(ROOT, "work/happyhome-pho-hien/words-raw.json")))
+
+# Sua loi nhan dang theo chi so tu (da doi chieu voi loi noi)
+FIX = {36: "Happy Home", 122: "Happy Home", 208: "Happy Home", 104: "sưu", 143: "sưu", 117: "Nằm",
+       172: "uất", 195: "dãy", 221: "ở", 246: "sàn", 258: "trệt", 308: "nối", 312: "Hưng Yên",
+       359: "ninh", 467: "pickleball", 501: "4,5", 504: "10", 214: "hecta", 248: "233m²", 256: "70m²"}
+for i in (10, 74, 126, 304, 347, 391, 451):
+    FIX[i] = "Vinhomes"
+for i, t in FIX.items():
+    words[i]["text"] = t
+json.dump(words, open(os.path.join(HERE, "words.json"), "w"), ensure_ascii=False, indent=0)
+
+END = 136600
+# Punch-in luan phien tai dau moi cau (tu viet hoa)
+cuts = [0] + [w["startMs"] - 60 for i, w in enumerate(words) if i and w["text"][:1].isupper() and w["text"] not in ("Happy", "Happy Home", "Vinhomes", "Phố", "Hiến", "Thịnh", "Vượng", "Thương", "Cảng", "Hưng Yên", "Sơn", "Học", "An")]
+cuts = sorted(set(c for c in cuts if c >= 0))
+merged = [0]
+for c in cuts[1:]:
+    if c - merged[-1] >= 2200:
+        merged.append(c)
+segments = []
+for k, a in enumerate(merged):
+    b = merged[k + 1] if k + 1 < len(merged) else END
+    segments.append({"srcStartMs": a, "srcEndMs": b, "zoom": 1 if k % 2 == 0 else 1.12})
+
+FLY = "inputs/hh/flycam.mp4"
+def pan(src, a, b, f=0.3, t=0.7, note=None, zoom=None):
+    d = {"src": f"inputs/hh/{src}.jpg", "kind": "pan", "startMs": a, "durationMs": b - a, "from": f, "to": t, "note": note or src}
+    if zoom: d["zoom"] = zoom
+    return d
+def fit(src, a, b, note=None):
+    return {"src": f"inputs/hh/{src}.jpg", "kind": "fit", "startMs": a, "durationMs": b - a, "cy": 840, "note": note or src}
+def fly(a, b, s, note):
+    return {"src": FLY, "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": s, "zoom": [1.0, 1.08], "note": note}
+
+broll = [
+    dict(fly(11400, 15200, 0, "flycam tieu de"), kind="videofit", cy=840, zoom=[1.0, 1.04]),                     # doan hong 1: camera chia xuong duong
+    fly(15200, 19400, 24000, "flycam nha dieu hanh"),
+    pan("tuyen-pho-V3", 19400, 22700, 0.2, 0.6, "thanh toan 30%"),
+    pan("tuyen-pho-V4", 22700, 26500, 0.7, 0.3, "han thang 12"),
+    pan("tong-the-V1", 26500, 30100, 0.3, 0.7, "303 can"),       # doan hong 2: khung lech
+    fit("sk-4", 30100, 33600, "dai du an"),
+    fly(33600, 37100, 33000, "khoi cong"),
+    fit("sk-9", 37100, 40700, "bo suu tap"),
+    fit("sk-2", 40700, 44200, "nhat kinh ky"),
+    pan("tuyen-pho-V5", 44200, 47000, 0.4, 0.6, "thuong cang"),
+    pan("tuyen-pho-V1", 47000, 50600, 0.2, 0.7, "giao thuong"),
+    pan("tuyen-pho-V2", 50600, 53700, 0.8, 0.3, "day pho"),
+    pan("tong-the-V2", 53700, 57400, 0.3, 0.7, "31 ha"),
+    pan("mat-bang", 57400, 59500, 0.55, 0.65, "noxh", [1.1, 1.25]),
+    fit("sk-17", 62300, 65300, "4 tang"),
+    fit("sk-20", 65300, 69300, "233m2"),
+    pan("tuyen-pho-V4", 69300, 73500, 0.0, 0.4, "tang tret kinh doanh", [1.15, 1.25]),
+    pan("sk-24", 73500, 76300, 0.4, 0.7, "khong gian song"),
+    fit("sk-13", 80300, 86500, "ket noi"),
+    fly(86500, 90500, 6000, "giao thong"),
+    fit("sk-14", 105900, 111600, "nguon cau"),
+    fly(111700, 115500, 40000, "nguon khach"),
+    pan("sk-15", 115600, 120700, 0.0, 0.45, "30 tien ich"),
+    pan("tien-ich-PC_KID", 120700, 122400, 0.3, 0.6, "truong hoc san choi"),
+    pan("tien-ich-PC_1", 122400, 123500, 0.5, 0.7, "be boi"),
+    pan("tien-ich-PC_SAN_TT", 123500, 125000, 0.3, 0.6, "pickleball"),
+]
+
+def big(t, a, b):
+    return {"text": t, "startMs": a, "durationMs": b - a}
+bigNumbers = [
+    big("THANH TOÁN 30%", 20900, 22600), big("CHỈ TRONG THÁNG 12", 24400, 26400),
+    big("KHỞI CÔNG 12/2025", 35200, 37000), big("RA MẮT 18/11", 39300, 40700),
+    big("31 HA", 55800, 57400), big("4.400 CĂN NOXH", 57500, 59500), big("303 CĂN LIỀN KỀ", 60600, 62300),
+    big("4 TẦNG", 63600, 65300), big("SÀN 233 M²", 65400, 67400), big("ĐẤT 70 M²", 67700, 69300),
+    big("10.000+ CƯ DÂN", 110400, 112400), big("4,5 – 10 TỶ", 131400, 133400),
+]
+
+F = {"cx": 540, "cy": 1150, "width": 800}
+def it(p, a, d, texts, note, fitw=800):
+    return {"preset": f"Kobe Text {p:02d}", "startMs": a, "durationMs": d, "texts": texts, "fit": dict(F, width=fitw), "note": note}
+items = [
+    it(9, 4400, 2400, {"Tiết kiệm": "Voucher", "50 TRIỆU": "30%", "50 Triệu": "30%"}, "voucher"),
+    it(1, 9300, 2100, {"Bất động sản": "Happy Home", "Đáng sống": "Phố Hiến"}, "ten du an"),
+    it(25, 27600, 2500, {"Phù Hợp": "303 căn", "với mọi khách hàng": "nhà phố thương mại"}, "303 can"),
+    it(31, 41700, 2500, {"Hãy nắm bắt": "Thứ nhất", "Cơ hội": "Kinh Kỳ", "Ngay bây giờ": "thứ nhì Phố Hiến"}, "cau ca dao"),
+    it(17, 77400, 2800, {"Cơ hội": "1 căn nhà", "Đầu Tư": "An cư", "Sinh lời": "Kinh doanh"}, "2 gia tri"),
+    it(33, 82400, 2700, {"Vị Trí": "10 phút", "trung tâm đắc địa": "tới TP Hưng Yên"}, "vi tri"),
+    it(1, 94500, 2300, {"Bất động sản": "Học viện An ninh", "Đáng sống": "2 phân khu"}, "hoc vien"),
+    it(15, 100700, 2200, {"Bí quyết": "Ai mua"}, "cau hoi", 640),
+    it(21, 119000, 1700, {"Tiện ích": "30 tiện ích", "Nổi Bật": "Chuẩn Vinhomes"}, "tien ich"),
+    it(12, 133500, 3000, {"Đăng Ký": "Liên hệ", "Ngay hôm nay": "Em Sơn ngay"}, "CTA"),
+]
+
+plan = {"source": "inputs/hh/goc.mp4", "fps": 60, "segments": segments, "broll": broll, "bigNumbers": bigNumbers, "items": items}
+json.dump(plan, open(os.path.join(HERE, "plan.json"), "w"), ensure_ascii=False, indent=1)
+cc = copy.deepcopy(plan)
+for x in cc["items"]:
+    x["fit"]["cy"] -= 80
+cc["words"] = [{"text": w["text"], "startMs": w["startMs"], "endMs": w["endMs"]} for w in words]
+cc["wordsY"] = 1365
+cc["accentRe"] = r"^(\d|Happy|Home|Phố|Hiến|Vinhomes|Thịnh|Vượng|voucher|Hưng|Yên|tầng|căn|tiện|Sơn|tỷ)"
+json.dump(cc, open(os.path.join(HERE, "plan-chay-chu.json"), "w"), ensure_ascii=False, indent=1)
+print(len(segments), "doan,", len(broll), "canh tram,", len(items), "preset,", len(bigNumbers), "so lon")

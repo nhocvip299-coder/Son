@@ -1,0 +1,3239 @@
+{
+ "source": "inputs/hh/goc.mp4",
+ "fps": 60,
+ "segments": [
+  {
+   "srcStartMs": 0,
+   "srcEndMs": 6200,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 6200,
+   "srcEndMs": 12680,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 12680,
+   "srcEndMs": 16120,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 16120,
+   "srcEndMs": 19360,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 19360,
+   "srcEndMs": 22620,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 22620,
+   "srcEndMs": 26540,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 26540,
+   "srcEndMs": 30140,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 30140,
+   "srcEndMs": 33520,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 33520,
+   "srcEndMs": 37120,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 37120,
+   "srcEndMs": 40740,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 40740,
+   "srcEndMs": 47000,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 47000,
+   "srcEndMs": 50680,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 50680,
+   "srcEndMs": 53720,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 53720,
+   "srcEndMs": 56820,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 56820,
+   "srcEndMs": 59520,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 59520,
+   "srcEndMs": 62240,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 62240,
+   "srcEndMs": 66960,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 66960,
+   "srcEndMs": 69320,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 69320,
+   "srcEndMs": 71800,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 71800,
+   "srcEndMs": 76300,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 76300,
+   "srcEndMs": 80340,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 80340,
+   "srcEndMs": 83740,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 83740,
+   "srcEndMs": 87280,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 87280,
+   "srcEndMs": 90520,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 90520,
+   "srcEndMs": 93120,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 93120,
+   "srcEndMs": 96660,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 96660,
+   "srcEndMs": 102340,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 102340,
+   "srcEndMs": 105820,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 105820,
+   "srcEndMs": 111600,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 111600,
+   "srcEndMs": 115560,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 115560,
+   "srcEndMs": 120620,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 120620,
+   "srcEndMs": 125080,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 125080,
+   "srcEndMs": 129460,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 129460,
+   "srcEndMs": 133400,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 133400,
+   "srcEndMs": 136600,
+   "zoom": 1
+  }
+ ],
+ "broll": [
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "videofit",
+   "startMs": 11400,
+   "durationMs": 3800,
+   "srcStartMs": 0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "flycam tieu de",
+   "cy": 840
+  },
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 15200,
+   "durationMs": 4200,
+   "srcStartMs": 24000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "flycam nha dieu hanh"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V3.jpg",
+   "kind": "pan",
+   "startMs": 19400,
+   "durationMs": 3300,
+   "from": 0.2,
+   "to": 0.6,
+   "note": "thanh toan 30%"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V4.jpg",
+   "kind": "pan",
+   "startMs": 22700,
+   "durationMs": 3800,
+   "from": 0.7,
+   "to": 0.3,
+   "note": "han thang 12"
+  },
+  {
+   "src": "inputs/hh/tong-the-V1.jpg",
+   "kind": "pan",
+   "startMs": 26500,
+   "durationMs": 3600,
+   "from": 0.3,
+   "to": 0.7,
+   "note": "303 can"
+  },
+  {
+   "src": "inputs/hh/sk-4.jpg",
+   "kind": "fit",
+   "startMs": 30100,
+   "durationMs": 3500,
+   "cy": 840,
+   "note": "dai du an"
+  },
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 33600,
+   "durationMs": 3500,
+   "srcStartMs": 33000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "khoi cong"
+  },
+  {
+   "src": "inputs/hh/sk-9.jpg",
+   "kind": "fit",
+   "startMs": 37100,
+   "durationMs": 3600,
+   "cy": 840,
+   "note": "bo suu tap"
+  },
+  {
+   "src": "inputs/hh/sk-2.jpg",
+   "kind": "fit",
+   "startMs": 40700,
+   "durationMs": 3500,
+   "cy": 840,
+   "note": "nhat kinh ky"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V5.jpg",
+   "kind": "pan",
+   "startMs": 44200,
+   "durationMs": 2800,
+   "from": 0.4,
+   "to": 0.6,
+   "note": "thuong cang"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V1.jpg",
+   "kind": "pan",
+   "startMs": 47000,
+   "durationMs": 3600,
+   "from": 0.2,
+   "to": 0.7,
+   "note": "giao thuong"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V2.jpg",
+   "kind": "pan",
+   "startMs": 50600,
+   "durationMs": 3100,
+   "from": 0.8,
+   "to": 0.3,
+   "note": "day pho"
+  },
+  {
+   "src": "inputs/hh/tong-the-V2.jpg",
+   "kind": "pan",
+   "startMs": 53700,
+   "durationMs": 3700,
+   "from": 0.3,
+   "to": 0.7,
+   "note": "31 ha"
+  },
+  {
+   "src": "inputs/hh/mat-bang.jpg",
+   "kind": "pan",
+   "startMs": 57400,
+   "durationMs": 2100,
+   "from": 0.55,
+   "to": 0.65,
+   "note": "noxh",
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "src": "inputs/hh/sk-17.jpg",
+   "kind": "fit",
+   "startMs": 62300,
+   "durationMs": 3000,
+   "cy": 840,
+   "note": "4 tang"
+  },
+  {
+   "src": "inputs/hh/sk-20.jpg",
+   "kind": "fit",
+   "startMs": 65300,
+   "durationMs": 4000,
+   "cy": 840,
+   "note": "233m2"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V4.jpg",
+   "kind": "pan",
+   "startMs": 69300,
+   "durationMs": 4200,
+   "from": 0.0,
+   "to": 0.4,
+   "note": "tang tret kinh doanh",
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "src": "inputs/hh/sk-24.jpg",
+   "kind": "pan",
+   "startMs": 73500,
+   "durationMs": 2800,
+   "from": 0.4,
+   "to": 0.7,
+   "note": "khong gian song"
+  },
+  {
+   "src": "inputs/hh/sk-13.jpg",
+   "kind": "fit",
+   "startMs": 80300,
+   "durationMs": 6200,
+   "cy": 840,
+   "note": "ket noi"
+  },
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 86500,
+   "durationMs": 4000,
+   "srcStartMs": 6000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "giao thong"
+  },
+  {
+   "src": "inputs/hh/sk-14.jpg",
+   "kind": "fit",
+   "startMs": 105900,
+   "durationMs": 5700,
+   "cy": 840,
+   "note": "nguon cau"
+  },
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 111700,
+   "durationMs": 3800,
+   "srcStartMs": 40000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "nguon khach"
+  },
+  {
+   "src": "inputs/hh/sk-15.jpg",
+   "kind": "pan",
+   "startMs": 115600,
+   "durationMs": 5100,
+   "from": 0.0,
+   "to": 0.45,
+   "note": "30 tien ich"
+  },
+  {
+   "src": "inputs/hh/tien-ich-PC_KID.jpg",
+   "kind": "pan",
+   "startMs": 120700,
+   "durationMs": 1700,
+   "from": 0.3,
+   "to": 0.6,
+   "note": "truong hoc san choi"
+  },
+  {
+   "src": "inputs/hh/tien-ich-PC_1.jpg",
+   "kind": "pan",
+   "startMs": 122400,
+   "durationMs": 1100,
+   "from": 0.5,
+   "to": 0.7,
+   "note": "be boi"
+  },
+  {
+   "src": "inputs/hh/tien-ich-PC_SAN_TT.jpg",
+   "kind": "pan",
+   "startMs": 123500,
+   "durationMs": 1500,
+   "from": 0.3,
+   "to": 0.6,
+   "note": "pickleball"
+  }
+ ],
+ "bigNumbers": [
+  {
+   "text": "THANH TOÁN 30%",
+   "startMs": 20900,
+   "durationMs": 1700
+  },
+  {
+   "text": "CHỈ TRONG THÁNG 12",
+   "startMs": 24400,
+   "durationMs": 2000
+  },
+  {
+   "text": "KHỞI CÔNG 12/2025",
+   "startMs": 35200,
+   "durationMs": 1800
+  },
+  {
+   "text": "RA MẮT 18/11",
+   "startMs": 39300,
+   "durationMs": 1400
+  },
+  {
+   "text": "31 HA",
+   "startMs": 55800,
+   "durationMs": 1600
+  },
+  {
+   "text": "4.400 CĂN NOXH",
+   "startMs": 57500,
+   "durationMs": 2000
+  },
+  {
+   "text": "303 CĂN LIỀN KỀ",
+   "startMs": 60600,
+   "durationMs": 1700
+  },
+  {
+   "text": "4 TẦNG",
+   "startMs": 63600,
+   "durationMs": 1700
+  },
+  {
+   "text": "SÀN 233 M²",
+   "startMs": 65400,
+   "durationMs": 2000
+  },
+  {
+   "text": "ĐẤT 70 M²",
+   "startMs": 67700,
+   "durationMs": 1600
+  },
+  {
+   "text": "10.000+ CƯ DÂN",
+   "startMs": 110400,
+   "durationMs": 2000
+  },
+  {
+   "text": "4,5 – 10 TỶ",
+   "startMs": 131400,
+   "durationMs": 2000
+  }
+ ],
+ "items": [
+  {
+   "preset": "Kobe Text 09",
+   "startMs": 4400,
+   "durationMs": 2400,
+   "texts": {
+    "Tiết kiệm": "Voucher",
+    "50 TRIỆU": "30%",
+    "50 Triệu": "30%"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 800
+   },
+   "note": "voucher"
+  },
+  {
+   "preset": "Kobe Text 01",
+   "startMs": 9300,
+   "durationMs": 2100,
+   "texts": {
+    "Bất động sản": "Happy Home",
+    "Đáng sống": "Phố Hiến"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 800
+   },
+   "note": "ten du an"
+  },
+  {
+   "preset": "Kobe Text 25",
+   "startMs": 27600,
+   "durationMs": 2500,
+   "texts": {
+    "Phù Hợp": "303 căn",
+    "với mọi khách hàng": "nhà phố thương mại"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 800
+   },
+   "note": "303 can"
+  },
+  {
+   "preset": "Kobe Text 31",
+   "startMs": 41700,
+   "durationMs": 2500,
+   "texts": {
+    "Hãy nắm bắt": "Thứ nhất",
+    "Cơ hội": "Kinh Kỳ",
+    "Ngay bây giờ": "thứ nhì Phố Hiến"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 800
+   },
+   "note": "cau ca dao"
+  },
+  {
+   "preset": "Kobe Text 17",
+   "startMs": 77400,
+   "durationMs": 2800,
+   "texts": {
+    "Cơ hội": "1 căn nhà",
+    "Đầu Tư": "An cư",
+    "Sinh lời": "Kinh doanh"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 800
+   },
+   "note": "2 gia tri"
+  },
+  {
+   "preset": "Kobe Text 33",
+   "startMs": 82400,
+   "durationMs": 2700,
+   "texts": {
+    "Vị Trí": "10 phút",
+    "trung tâm đắc địa": "tới TP Hưng Yên"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 800
+   },
+   "note": "vi tri"
+  },
+  {
+   "preset": "Kobe Text 01",
+   "startMs": 94500,
+   "durationMs": 2300,
+   "texts": {
+    "Bất động sản": "Học viện An ninh",
+    "Đáng sống": "2 phân khu"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 800
+   },
+   "note": "hoc vien"
+  },
+  {
+   "preset": "Kobe Text 15",
+   "startMs": 100700,
+   "durationMs": 2200,
+   "texts": {
+    "Bí quyết": "Ai mua"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 640
+   },
+   "note": "cau hoi"
+  },
+  {
+   "preset": "Kobe Text 21",
+   "startMs": 119000,
+   "durationMs": 1700,
+   "texts": {
+    "Tiện ích": "30 tiện ích",
+    "Nổi Bật": "Chuẩn Vinhomes"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 800
+   },
+   "note": "tien ich"
+  },
+  {
+   "preset": "Kobe Text 12",
+   "startMs": 133500,
+   "durationMs": 3000,
+   "texts": {
+    "Đăng Ký": "Liên hệ",
+    "Ngay hôm nay": "Em Sơn ngay"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1070,
+    "width": 800
+   },
+   "note": "CTA"
+  }
+ ],
+ "words": [
+  {
+   "text": "Đây",
+   "startMs": 380,
+   "endMs": 400
+  },
+  {
+   "text": "là",
+   "startMs": 400,
+   "endMs": 440
+  },
+  {
+   "text": "dự",
+   "startMs": 440,
+   "endMs": 650
+  },
+  {
+   "text": "án",
+   "startMs": 650,
+   "endMs": 880
+  },
+  {
+   "text": "cuối",
+   "startMs": 880,
+   "endMs": 1140
+  },
+  {
+   "text": "cùng",
+   "startMs": 1140,
+   "endMs": 1440
+  },
+  {
+   "text": "của",
+   "startMs": 1440,
+   "endMs": 1700
+  },
+  {
+   "text": "chủ",
+   "startMs": 1700,
+   "endMs": 2030
+  },
+  {
+   "text": "đầu",
+   "startMs": 2030,
+   "endMs": 2310
+  },
+  {
+   "text": "tư",
+   "startMs": 2310,
+   "endMs": 2460
+  },
+  {
+   "text": "Vinhomes",
+   "startMs": 2460,
+   "endMs": 2940
+  },
+  {
+   "text": "mà",
+   "startMs": 2940,
+   "endMs": 3090
+  },
+  {
+   "text": "anh",
+   "startMs": 3090,
+   "endMs": 3240
+  },
+  {
+   "text": "chị",
+   "startMs": 3240,
+   "endMs": 3490
+  },
+  {
+   "text": "được",
+   "startMs": 3490,
+   "endMs": 3900
+  },
+  {
+   "text": "sử",
+   "startMs": 3900,
+   "endMs": 4150
+  },
+  {
+   "text": "dụng",
+   "startMs": 4150,
+   "endMs": 4400
+  },
+  {
+   "text": "voucher",
+   "startMs": 4400,
+   "endMs": 4800
+  },
+  {
+   "text": "30%",
+   "startMs": 4800,
+   "endMs": 5110
+  },
+  {
+   "text": "trong",
+   "startMs": 5110,
+   "endMs": 5350
+  },
+  {
+   "text": "tháng",
+   "startMs": 5350,
+   "endMs": 5660
+  },
+  {
+   "text": "12",
+   "startMs": 5660,
+   "endMs": 6020
+  },
+  {
+   "text": "này",
+   "startMs": 6020,
+   "endMs": 6260
+  },
+  {
+   "text": "Đón",
+   "startMs": 6260,
+   "endMs": 6760
+  },
+  {
+   "text": "đầu",
+   "startMs": 6760,
+   "endMs": 6900
+  },
+  {
+   "text": "hơn",
+   "startMs": 6900,
+   "endMs": 7310
+  },
+  {
+   "text": "10",
+   "startMs": 7310,
+   "endMs": 7490
+  },
+  {
+   "text": "vạn",
+   "startMs": 7490,
+   "endMs": 7840
+  },
+  {
+   "text": "cư",
+   "startMs": 7840,
+   "endMs": 7950
+  },
+  {
+   "text": "dân",
+   "startMs": 7950,
+   "endMs": 8240
+  },
+  {
+   "text": "thì",
+   "startMs": 8240,
+   "endMs": 8430
+  },
+  {
+   "text": "mời",
+   "startMs": 8430,
+   "endMs": 8660
+  },
+  {
+   "text": "anh",
+   "startMs": 8660,
+   "endMs": 8800
+  },
+  {
+   "text": "chị",
+   "startMs": 8800,
+   "endMs": 9040
+  },
+  {
+   "text": "đến",
+   "startMs": 9040,
+   "endMs": 9330
+  },
+  {
+   "text": "với",
+   "startMs": 9330,
+   "endMs": 9570
+  },
+  {
+   "text": "Happy Home",
+   "startMs": 9570,
+   "endMs": 9840
+  },
+  {
+   "text": "Phố",
+   "startMs": 9840,
+   "endMs": 10080
+  },
+  {
+   "text": "Hiến",
+   "startMs": 10080,
+   "endMs": 10350
+  },
+  {
+   "text": "cùng",
+   "startMs": 10350,
+   "endMs": 10650
+  },
+  {
+   "text": "em",
+   "startMs": 10650,
+   "endMs": 10680
+  },
+  {
+   "text": "Sơn",
+   "startMs": 10680,
+   "endMs": 10860
+  },
+  {
+   "text": "khám",
+   "startMs": 10860,
+   "endMs": 11090
+  },
+  {
+   "text": "phá",
+   "startMs": 11090,
+   "endMs": 11290
+  },
+  {
+   "text": "xem",
+   "startMs": 11290,
+   "endMs": 11450
+  },
+  {
+   "text": "nó",
+   "startMs": 11450,
+   "endMs": 11550
+  },
+  {
+   "text": "có",
+   "startMs": 11550,
+   "endMs": 11690
+  },
+  {
+   "text": "những",
+   "startMs": 11690,
+   "endMs": 12030
+  },
+  {
+   "text": "cái",
+   "startMs": 12030,
+   "endMs": 12220
+  },
+  {
+   "text": "gì",
+   "startMs": 12220,
+   "endMs": 12360
+  },
+  {
+   "text": "nhé",
+   "startMs": 12360,
+   "endMs": 12740
+  },
+  {
+   "text": "Để",
+   "startMs": 12740,
+   "endMs": 13240
+  },
+  {
+   "text": "nói",
+   "startMs": 13240,
+   "endMs": 13250
+  },
+  {
+   "text": "nhanh",
+   "startMs": 13250,
+   "endMs": 13520
+  },
+  {
+   "text": "về",
+   "startMs": 13520,
+   "endMs": 13800
+  },
+  {
+   "text": "voucher",
+   "startMs": 13800,
+   "endMs": 14150
+  },
+  {
+   "text": "30%",
+   "startMs": 14150,
+   "endMs": 14550
+  },
+  {
+   "text": "cho",
+   "startMs": 14550,
+   "endMs": 14720
+  },
+  {
+   "text": "anh",
+   "startMs": 14720,
+   "endMs": 14890
+  },
+  {
+   "text": "chị",
+   "startMs": 14890,
+   "endMs": 15180
+  },
+  {
+   "text": "nào",
+   "startMs": 15180,
+   "endMs": 15410
+  },
+  {
+   "text": "chưa",
+   "startMs": 15410,
+   "endMs": 15690
+  },
+  {
+   "text": "biết",
+   "startMs": 15690,
+   "endMs": 16180
+  },
+  {
+   "text": "Thì",
+   "startMs": 16180,
+   "endMs": 16480
+  },
+  {
+   "text": "đây",
+   "startMs": 16480,
+   "endMs": 16680
+  },
+  {
+   "text": "chính",
+   "startMs": 16680,
+   "endMs": 16930
+  },
+  {
+   "text": "là",
+   "startMs": 16930,
+   "endMs": 17230
+  },
+  {
+   "text": "voucher",
+   "startMs": 17230,
+   "endMs": 17430
+  },
+  {
+   "text": "đặc",
+   "startMs": 17430,
+   "endMs": 17830
+  },
+  {
+   "text": "quyền",
+   "startMs": 17830,
+   "endMs": 18110
+  },
+  {
+   "text": "sở",
+   "startMs": 18110,
+   "endMs": 18280
+  },
+  {
+   "text": "hữu",
+   "startMs": 18280,
+   "endMs": 18530
+  },
+  {
+   "text": "nhà",
+   "startMs": 18530,
+   "endMs": 18730
+  },
+  {
+   "text": "của",
+   "startMs": 18730,
+   "endMs": 18980
+  },
+  {
+   "text": "Vinhomes",
+   "startMs": 18980,
+   "endMs": 19420
+  },
+  {
+   "text": "Được",
+   "startMs": 19420,
+   "endMs": 19920
+  },
+  {
+   "text": "dùng",
+   "startMs": 19920,
+   "endMs": 20140
+  },
+  {
+   "text": "để",
+   "startMs": 20140,
+   "endMs": 20470
+  },
+  {
+   "text": "thanh",
+   "startMs": 20470,
+   "endMs": 20690
+  },
+  {
+   "text": "toán",
+   "startMs": 20690,
+   "endMs": 21060
+  },
+  {
+   "text": "tới",
+   "startMs": 21060,
+   "endMs": 21250
+  },
+  {
+   "text": "30%",
+   "startMs": 21250,
+   "endMs": 21690
+  },
+  {
+   "text": "giá",
+   "startMs": 21690,
+   "endMs": 21860
+  },
+  {
+   "text": "trị",
+   "startMs": 21860,
+   "endMs": 22140
+  },
+  {
+   "text": "căn",
+   "startMs": 22140,
+   "endMs": 22360
+  },
+  {
+   "text": "nhà",
+   "startMs": 22360,
+   "endMs": 22680
+  },
+  {
+   "text": "Nhưng",
+   "startMs": 22680,
+   "endMs": 23180
+  },
+  {
+   "text": "voucher",
+   "startMs": 23180,
+   "endMs": 23370
+  },
+  {
+   "text": "này",
+   "startMs": 23370,
+   "endMs": 23730
+  },
+  {
+   "text": "nó",
+   "startMs": 23730,
+   "endMs": 23740
+  },
+  {
+   "text": "chỉ",
+   "startMs": 23740,
+   "endMs": 24010
+  },
+  {
+   "text": "có",
+   "startMs": 24010,
+   "endMs": 24170
+  },
+  {
+   "text": "hạn",
+   "startMs": 24170,
+   "endMs": 24430
+  },
+  {
+   "text": "trong",
+   "startMs": 24430,
+   "endMs": 24700
+  },
+  {
+   "text": "tháng",
+   "startMs": 24700,
+   "endMs": 25020
+  },
+  {
+   "text": "12",
+   "startMs": 25020,
+   "endMs": 25340
+  },
+  {
+   "text": "này",
+   "startMs": 25340,
+   "endMs": 25550
+  },
+  {
+   "text": "thôi",
+   "startMs": 25550,
+   "endMs": 25820
+  },
+  {
+   "text": "anh",
+   "startMs": 25820,
+   "endMs": 25980
+  },
+  {
+   "text": "chị",
+   "startMs": 25980,
+   "endMs": 26240
+  },
+  {
+   "text": "nhé",
+   "startMs": 26240,
+   "endMs": 26580
+  },
+  {
+   "text": "Đây",
+   "startMs": 26600,
+   "endMs": 26780
+  },
+  {
+   "text": "là",
+   "startMs": 26780,
+   "endMs": 26910
+  },
+  {
+   "text": "bộ",
+   "startMs": 26910,
+   "endMs": 27080
+  },
+  {
+   "text": "sưu",
+   "startMs": 27080,
+   "endMs": 27270
+  },
+  {
+   "text": "tập",
+   "startMs": 27270,
+   "endMs": 27630
+  },
+  {
+   "text": "303",
+   "startMs": 27630,
+   "endMs": 27850
+  },
+  {
+   "text": "căn",
+   "startMs": 27850,
+   "endMs": 28010
+  },
+  {
+   "text": "nhà",
+   "startMs": 28010,
+   "endMs": 28230
+  },
+  {
+   "text": "phố",
+   "startMs": 28230,
+   "endMs": 28380
+  },
+  {
+   "text": "thương",
+   "startMs": 28380,
+   "endMs": 28710
+  },
+  {
+   "text": "mại",
+   "startMs": 28710,
+   "endMs": 28920
+  },
+  {
+   "text": "tại",
+   "startMs": 28920,
+   "endMs": 29130
+  },
+  {
+   "text": "phân",
+   "startMs": 29130,
+   "endMs": 29330
+  },
+  {
+   "text": "khu",
+   "startMs": 29330,
+   "endMs": 29450
+  },
+  {
+   "text": "Thịnh",
+   "startMs": 29450,
+   "endMs": 29730
+  },
+  {
+   "text": "Vượng",
+   "startMs": 29730,
+   "endMs": 30200
+  },
+  {
+   "text": "Nằm",
+   "startMs": 30200,
+   "endMs": 30500
+  },
+  {
+   "text": "trong",
+   "startMs": 30500,
+   "endMs": 30700
+  },
+  {
+   "text": "đại",
+   "startMs": 30700,
+   "endMs": 30950
+  },
+  {
+   "text": "dự",
+   "startMs": 30950,
+   "endMs": 31250
+  },
+  {
+   "text": "án",
+   "startMs": 31250,
+   "endMs": 31300
+  },
+  {
+   "text": "Happy Home",
+   "startMs": 31300,
+   "endMs": 31600
+  },
+  {
+   "text": "Phố",
+   "startMs": 31600,
+   "endMs": 31840
+  },
+  {
+   "text": "Hiến",
+   "startMs": 31840,
+   "endMs": 32150
+  },
+  {
+   "text": "do",
+   "startMs": 32150,
+   "endMs": 32250
+  },
+  {
+   "text": "Vinhomes",
+   "startMs": 32250,
+   "endMs": 32600
+  },
+  {
+   "text": "làm",
+   "startMs": 32600,
+   "endMs": 32800
+  },
+  {
+   "text": "chủ",
+   "startMs": 32800,
+   "endMs": 33050
+  },
+  {
+   "text": "đầu",
+   "startMs": 33050,
+   "endMs": 33350
+  },
+  {
+   "text": "tư",
+   "startMs": 33350,
+   "endMs": 33580
+  },
+  {
+   "text": "Dự",
+   "startMs": 33580,
+   "endMs": 33820
+  },
+  {
+   "text": "án",
+   "startMs": 33820,
+   "endMs": 34080
+  },
+  {
+   "text": "được",
+   "startMs": 34080,
+   "endMs": 34610
+  },
+  {
+   "text": "khởi",
+   "startMs": 34610,
+   "endMs": 34850
+  },
+  {
+   "text": "công",
+   "startMs": 34850,
+   "endMs": 35220
+  },
+  {
+   "text": "vào",
+   "startMs": 35220,
+   "endMs": 35400
+  },
+  {
+   "text": "tháng",
+   "startMs": 35400,
+   "endMs": 35760
+  },
+  {
+   "text": "12",
+   "startMs": 35760,
+   "endMs": 36130
+  },
+  {
+   "text": "năm",
+   "startMs": 36130,
+   "endMs": 36370
+  },
+  {
+   "text": "2025",
+   "startMs": 36370,
+   "endMs": 37180
+  },
+  {
+   "text": "Và",
+   "startMs": 37180,
+   "endMs": 37360
+  },
+  {
+   "text": "bộ",
+   "startMs": 37360,
+   "endMs": 37680
+  },
+  {
+   "text": "sưu",
+   "startMs": 37680,
+   "endMs": 37900
+  },
+  {
+   "text": "tập",
+   "startMs": 37900,
+   "endMs": 38240
+  },
+  {
+   "text": "chính",
+   "startMs": 38240,
+   "endMs": 38560
+  },
+  {
+   "text": "thức",
+   "startMs": 38560,
+   "endMs": 38920
+  },
+  {
+   "text": "ra",
+   "startMs": 38920,
+   "endMs": 39100
+  },
+  {
+   "text": "mắt",
+   "startMs": 39100,
+   "endMs": 39340
+  },
+  {
+   "text": "ngày",
+   "startMs": 39340,
+   "endMs": 39690
+  },
+  {
+   "text": "18",
+   "startMs": 39690,
+   "endMs": 40000
+  },
+  {
+   "text": "tháng",
+   "startMs": 40000,
+   "endMs": 40360
+  },
+  {
+   "text": "11",
+   "startMs": 40360,
+   "endMs": 40800
+  },
+  {
+   "text": "Người",
+   "startMs": 40800,
+   "endMs": 41260
+  },
+  {
+   "text": "xưa",
+   "startMs": 41260,
+   "endMs": 41410
+  },
+  {
+   "text": "có",
+   "startMs": 41410,
+   "endMs": 41560
+  },
+  {
+   "text": "câu",
+   "startMs": 41560,
+   "endMs": 41850
+  },
+  {
+   "text": "thứ",
+   "startMs": 41850,
+   "endMs": 42020
+  },
+  {
+   "text": "nhất",
+   "startMs": 42020,
+   "endMs": 42380
+  },
+  {
+   "text": "kinh",
+   "startMs": 42380,
+   "endMs": 42530
+  },
+  {
+   "text": "kỳ,",
+   "startMs": 42530,
+   "endMs": 42830
+  },
+  {
+   "text": "thứ",
+   "startMs": 42830,
+   "endMs": 43090
+  },
+  {
+   "text": "nhì",
+   "startMs": 43090,
+   "endMs": 43310
+  },
+  {
+   "text": "Phố",
+   "startMs": 43310,
+   "endMs": 43540
+  },
+  {
+   "text": "Hiến",
+   "startMs": 43540,
+   "endMs": 43960
+  },
+  {
+   "text": "Phố",
+   "startMs": 43960,
+   "endMs": 44180
+  },
+  {
+   "text": "Hiến",
+   "startMs": 44180,
+   "endMs": 44460
+  },
+  {
+   "text": "từng",
+   "startMs": 44460,
+   "endMs": 44720
+  },
+  {
+   "text": "là",
+   "startMs": 44720,
+   "endMs": 44940
+  },
+  {
+   "text": "thương",
+   "startMs": 44940,
+   "endMs": 45210
+  },
+  {
+   "text": "cảng",
+   "startMs": 45210,
+   "endMs": 45520
+  },
+  {
+   "text": "sầm",
+   "startMs": 45520,
+   "endMs": 45690
+  },
+  {
+   "text": "uất",
+   "startMs": 45690,
+   "endMs": 45910
+  },
+  {
+   "text": "bậc",
+   "startMs": 45910,
+   "endMs": 46120
+  },
+  {
+   "text": "nhất",
+   "startMs": 46120,
+   "endMs": 46390
+  },
+  {
+   "text": "đàng",
+   "startMs": 46390,
+   "endMs": 46660
+  },
+  {
+   "text": "ngoài",
+   "startMs": 46660,
+   "endMs": 47060
+  },
+  {
+   "text": "Hôm",
+   "startMs": 47060,
+   "endMs": 47220
+  },
+  {
+   "text": "nay",
+   "startMs": 47220,
+   "endMs": 47350
+  },
+  {
+   "text": "tinh",
+   "startMs": 47350,
+   "endMs": 47560
+  },
+  {
+   "text": "thần",
+   "startMs": 47560,
+   "endMs": 47760
+  },
+  {
+   "text": "giao",
+   "startMs": 47760,
+   "endMs": 48000
+  },
+  {
+   "text": "thương",
+   "startMs": 48000,
+   "endMs": 48250
+  },
+  {
+   "text": "ấy",
+   "startMs": 48250,
+   "endMs": 48420
+  },
+  {
+   "text": "được",
+   "startMs": 48420,
+   "endMs": 48760
+  },
+  {
+   "text": "đánh",
+   "startMs": 48760,
+   "endMs": 49010
+  },
+  {
+   "text": "thức",
+   "startMs": 49010,
+   "endMs": 49260
+  },
+  {
+   "text": "tại",
+   "startMs": 49260,
+   "endMs": 49470
+  },
+  {
+   "text": "trên",
+   "startMs": 49470,
+   "endMs": 49680
+  },
+  {
+   "text": "chính",
+   "startMs": 49680,
+   "endMs": 49930
+  },
+  {
+   "text": "mảnh",
+   "startMs": 49930,
+   "endMs": 50170
+  },
+  {
+   "text": "đất",
+   "startMs": 50170,
+   "endMs": 50420
+  },
+  {
+   "text": "này",
+   "startMs": 50420,
+   "endMs": 50740
+  },
+  {
+   "text": "Với",
+   "startMs": 50740,
+   "endMs": 51240
+  },
+  {
+   "text": "những",
+   "startMs": 51240,
+   "endMs": 51270
+  },
+  {
+   "text": "dãy",
+   "startMs": 51270,
+   "endMs": 51490
+  },
+  {
+   "text": "phố",
+   "startMs": 51490,
+   "endMs": 51790
+  },
+  {
+   "text": "mang",
+   "startMs": 51790,
+   "endMs": 51890
+  },
+  {
+   "text": "tên",
+   "startMs": 51890,
+   "endMs": 52060
+  },
+  {
+   "text": "Thương",
+   "startMs": 52060,
+   "endMs": 52420
+  },
+  {
+   "text": "Cảng",
+   "startMs": 52420,
+   "endMs": 52680
+  },
+  {
+   "text": "và",
+   "startMs": 52680,
+   "endMs": 52810
+  },
+  {
+   "text": "Thịnh",
+   "startMs": 52810,
+   "endMs": 53120
+  },
+  {
+   "text": "Vượng",
+   "startMs": 53120,
+   "endMs": 53560
+  },
+  {
+   "text": "Toàn",
+   "startMs": 53780,
+   "endMs": 54030
+  },
+  {
+   "text": "bộ",
+   "startMs": 54030,
+   "endMs": 54260
+  },
+  {
+   "text": "dự",
+   "startMs": 54260,
+   "endMs": 54450
+  },
+  {
+   "text": "án",
+   "startMs": 54450,
+   "endMs": 54610
+  },
+  {
+   "text": "Happy Home",
+   "startMs": 54610,
+   "endMs": 54930
+  },
+  {
+   "text": "Phố",
+   "startMs": 54930,
+   "endMs": 55200
+  },
+  {
+   "text": "Hiến",
+   "startMs": 55200,
+   "endMs": 55530
+  },
+  {
+   "text": "với",
+   "startMs": 55530,
+   "endMs": 55810
+  },
+  {
+   "text": "hơn",
+   "startMs": 55810,
+   "endMs": 56030
+  },
+  {
+   "text": "31",
+   "startMs": 56030,
+   "endMs": 56370
+  },
+  {
+   "text": "hecta",
+   "startMs": 56370,
+   "endMs": 56880
+  },
+  {
+   "text": "Trong",
+   "startMs": 56880,
+   "endMs": 57380
+  },
+  {
+   "text": "đó",
+   "startMs": 57380,
+   "endMs": 57380
+  },
+  {
+   "text": "có",
+   "startMs": 57380,
+   "endMs": 57550
+  },
+  {
+   "text": "4.400",
+   "startMs": 57550,
+   "endMs": 58530
+  },
+  {
+   "text": "căn",
+   "startMs": 58530,
+   "endMs": 58620
+  },
+  {
+   "text": "nhà",
+   "startMs": 58620,
+   "endMs": 58840
+  },
+  {
+   "text": "ở",
+   "startMs": 58840,
+   "endMs": 59060
+  },
+  {
+   "text": "xã",
+   "startMs": 59060,
+   "endMs": 59220
+  },
+  {
+   "text": "hội",
+   "startMs": 59220,
+   "endMs": 59580
+  },
+  {
+   "text": "Nhưng",
+   "startMs": 59580,
+   "endMs": 60020
+  },
+  {
+   "text": "đặc",
+   "startMs": 60020,
+   "endMs": 60240
+  },
+  {
+   "text": "biệt",
+   "startMs": 60240,
+   "endMs": 60630
+  },
+  {
+   "text": "chỉ",
+   "startMs": 60630,
+   "endMs": 60840
+  },
+  {
+   "text": "có",
+   "startMs": 60840,
+   "endMs": 61000
+  },
+  {
+   "text": "303",
+   "startMs": 61000,
+   "endMs": 61510
+  },
+  {
+   "text": "căn",
+   "startMs": 61510,
+   "endMs": 61700
+  },
+  {
+   "text": "liền",
+   "startMs": 61700,
+   "endMs": 62030
+  },
+  {
+   "text": "kề",
+   "startMs": 62030,
+   "endMs": 62300
+  },
+  {
+   "text": "Mỗi",
+   "startMs": 62300,
+   "endMs": 62570
+  },
+  {
+   "text": "căn",
+   "startMs": 62570,
+   "endMs": 62800
+  },
+  {
+   "text": "nhà",
+   "startMs": 62800,
+   "endMs": 62970
+  },
+  {
+   "text": "liền",
+   "startMs": 62970,
+   "endMs": 63330
+  },
+  {
+   "text": "kề",
+   "startMs": 63330,
+   "endMs": 63480
+  },
+  {
+   "text": "là",
+   "startMs": 63480,
+   "endMs": 63630
+  },
+  {
+   "text": "cao",
+   "startMs": 63630,
+   "endMs": 63780
+  },
+  {
+   "text": "4",
+   "startMs": 63780,
+   "endMs": 63950
+  },
+  {
+   "text": "tầng",
+   "startMs": 63950,
+   "endMs": 64300
+  },
+  {
+   "text": "Mẫu",
+   "startMs": 64300,
+   "endMs": 64800
+  },
+  {
+   "text": "nhà",
+   "startMs": 64800,
+   "endMs": 64840
+  },
+  {
+   "text": "có",
+   "startMs": 64840,
+   "endMs": 65020
+  },
+  {
+   "text": "tổng",
+   "startMs": 65020,
+   "endMs": 65380
+  },
+  {
+   "text": "sàn",
+   "startMs": 65380,
+   "endMs": 65680
+  },
+  {
+   "text": "khoảng",
+   "startMs": 65680,
+   "endMs": 66230
+  },
+  {
+   "text": "233m²",
+   "startMs": 66230,
+   "endMs": 67020
+  },
+  {
+   "text": "Trên",
+   "startMs": 67020,
+   "endMs": 67270
+  },
+  {
+   "text": "mỗi",
+   "startMs": 67270,
+   "endMs": 67520
+  },
+  {
+   "text": "lô",
+   "startMs": 67520,
+   "endMs": 67670
+  },
+  {
+   "text": "đất",
+   "startMs": 67670,
+   "endMs": 68070
+  },
+  {
+   "text": "với",
+   "startMs": 68070,
+   "endMs": 68230
+  },
+  {
+   "text": "diện",
+   "startMs": 68230,
+   "endMs": 68530
+  },
+  {
+   "text": "tích",
+   "startMs": 68530,
+   "endMs": 68780
+  },
+  {
+   "text": "70m²",
+   "startMs": 68780,
+   "endMs": 69380
+  },
+  {
+   "text": "Tầng",
+   "startMs": 69380,
+   "endMs": 69640
+  },
+  {
+   "text": "trệt",
+   "startMs": 69640,
+   "endMs": 69920
+  },
+  {
+   "text": "cực",
+   "startMs": 69920,
+   "endMs": 70140
+  },
+  {
+   "text": "kỳ",
+   "startMs": 70140,
+   "endMs": 70400
+  },
+  {
+   "text": "thông",
+   "startMs": 70400,
+   "endMs": 70580
+  },
+  {
+   "text": "thoáng",
+   "startMs": 70580,
+   "endMs": 71030
+  },
+  {
+   "text": "để",
+   "startMs": 71030,
+   "endMs": 71130
+  },
+  {
+   "text": "mở",
+   "startMs": 71130,
+   "endMs": 71310
+  },
+  {
+   "text": "cửa",
+   "startMs": 71310,
+   "endMs": 71530
+  },
+  {
+   "text": "hàng",
+   "startMs": 71530,
+   "endMs": 71860
+  },
+  {
+   "text": "Văn",
+   "startMs": 71860,
+   "endMs": 72060
+  },
+  {
+   "text": "phòng",
+   "startMs": 72060,
+   "endMs": 72360
+  },
+  {
+   "text": "hoặc",
+   "startMs": 72360,
+   "endMs": 72660
+  },
+  {
+   "text": "cho",
+   "startMs": 72660,
+   "endMs": 72910
+  },
+  {
+   "text": "thuê",
+   "startMs": 72910,
+   "endMs": 73060
+  },
+  {
+   "text": "mặt",
+   "startMs": 73060,
+   "endMs": 73310
+  },
+  {
+   "text": "bằng",
+   "startMs": 73310,
+   "endMs": 73640
+  },
+  {
+   "text": "3",
+   "startMs": 73640,
+   "endMs": 73780
+  },
+  {
+   "text": "tầng",
+   "startMs": 73780,
+   "endMs": 74140
+  },
+  {
+   "text": "trên",
+   "startMs": 74140,
+   "endMs": 74280
+  },
+  {
+   "text": "là",
+   "startMs": 74280,
+   "endMs": 74420
+  },
+  {
+   "text": "không",
+   "startMs": 74420,
+   "endMs": 74700
+  },
+  {
+   "text": "gian",
+   "startMs": 74700,
+   "endMs": 74880
+  },
+  {
+   "text": "sống",
+   "startMs": 74880,
+   "endMs": 75150
+  },
+  {
+   "text": "riêng",
+   "startMs": 75150,
+   "endMs": 75420
+  },
+  {
+   "text": "tư",
+   "startMs": 75420,
+   "endMs": 75570
+  },
+  {
+   "text": "cho",
+   "startMs": 75570,
+   "endMs": 75690
+  },
+  {
+   "text": "cả",
+   "startMs": 75690,
+   "endMs": 75910
+  },
+  {
+   "text": "gia",
+   "startMs": 75910,
+   "endMs": 76010
+  },
+  {
+   "text": "đình",
+   "startMs": 76010,
+   "endMs": 76360
+  },
+  {
+   "text": "Một",
+   "startMs": 76360,
+   "endMs": 76860
+  },
+  {
+   "text": "căn",
+   "startMs": 76860,
+   "endMs": 76950
+  },
+  {
+   "text": "nhà",
+   "startMs": 76950,
+   "endMs": 77410
+  },
+  {
+   "text": "mang",
+   "startMs": 77410,
+   "endMs": 77490
+  },
+  {
+   "text": "2",
+   "startMs": 77490,
+   "endMs": 77690
+  },
+  {
+   "text": "giá",
+   "startMs": 77690,
+   "endMs": 78010
+  },
+  {
+   "text": "trị",
+   "startMs": 78010,
+   "endMs": 78360
+  },
+  {
+   "text": "An",
+   "startMs": 78360,
+   "endMs": 78570
+  },
+  {
+   "text": "cư",
+   "startMs": 78570,
+   "endMs": 78880
+  },
+  {
+   "text": "và",
+   "startMs": 78880,
+   "endMs": 79200
+  },
+  {
+   "text": "kinh",
+   "startMs": 79200,
+   "endMs": 79620
+  },
+  {
+   "text": "doanh",
+   "startMs": 79620,
+   "endMs": 80180
+  },
+  {
+   "text": "Đặc",
+   "startMs": 80400,
+   "endMs": 80680
+  },
+  {
+   "text": "biệt",
+   "startMs": 80680,
+   "endMs": 80980
+  },
+  {
+   "text": "từ",
+   "startMs": 80980,
+   "endMs": 81180
+  },
+  {
+   "text": "dự",
+   "startMs": 81180,
+   "endMs": 81430
+  },
+  {
+   "text": "án",
+   "startMs": 81430,
+   "endMs": 81530
+  },
+  {
+   "text": "Vinhomes",
+   "startMs": 81530,
+   "endMs": 81880
+  },
+  {
+   "text": "Phố",
+   "startMs": 81880,
+   "endMs": 82130
+  },
+  {
+   "text": "Hiến",
+   "startMs": 82130,
+   "endMs": 82440
+  },
+  {
+   "text": "Kết",
+   "startMs": 82440,
+   "endMs": 82640
+  },
+  {
+   "text": "nối",
+   "startMs": 82640,
+   "endMs": 82940
+  },
+  {
+   "text": "tới",
+   "startMs": 82940,
+   "endMs": 83040
+  },
+  {
+   "text": "thành",
+   "startMs": 83040,
+   "endMs": 83280
+  },
+  {
+   "text": "phố",
+   "startMs": 83280,
+   "endMs": 83490
+  },
+  {
+   "text": "Hưng Yên",
+   "startMs": 83490,
+   "endMs": 83800
+  },
+  {
+   "text": "Chỉ",
+   "startMs": 83800,
+   "endMs": 84100
+  },
+  {
+   "text": "trong",
+   "startMs": 84100,
+   "endMs": 84290
+  },
+  {
+   "text": "vòng",
+   "startMs": 84290,
+   "endMs": 84470
+  },
+  {
+   "text": "10",
+   "startMs": 84470,
+   "endMs": 84830
+  },
+  {
+   "text": "phút",
+   "startMs": 84830,
+   "endMs": 85000
+  },
+  {
+   "text": "là",
+   "startMs": 85000,
+   "endMs": 85240
+  },
+  {
+   "text": "anh",
+   "startMs": 85240,
+   "endMs": 85450
+  },
+  {
+   "text": "chị",
+   "startMs": 85450,
+   "endMs": 85520
+  },
+  {
+   "text": "đã",
+   "startMs": 85520,
+   "endMs": 85730
+  },
+  {
+   "text": "có",
+   "startMs": 85730,
+   "endMs": 85750
+  },
+  {
+   "text": "thể",
+   "startMs": 85750,
+   "endMs": 85920
+  },
+  {
+   "text": "sở",
+   "startMs": 85920,
+   "endMs": 86100
+  },
+  {
+   "text": "hữu",
+   "startMs": 86100,
+   "endMs": 86360
+  },
+  {
+   "text": "đầy",
+   "startMs": 86360,
+   "endMs": 86620
+  },
+  {
+   "text": "đủ",
+   "startMs": 86620,
+   "endMs": 86860
+  },
+  {
+   "text": "các",
+   "startMs": 86860,
+   "endMs": 86990
+  },
+  {
+   "text": "tiện",
+   "startMs": 86990,
+   "endMs": 87180
+  },
+  {
+   "text": "ích",
+   "startMs": 87180,
+   "endMs": 87340
+  },
+  {
+   "text": "Như",
+   "startMs": 87340,
+   "endMs": 87670
+  },
+  {
+   "text": "bệnh",
+   "startMs": 87670,
+   "endMs": 88160
+  },
+  {
+   "text": "viện,",
+   "startMs": 88160,
+   "endMs": 88810
+  },
+  {
+   "text": "đại",
+   "startMs": 88810,
+   "endMs": 89150
+  },
+  {
+   "text": "học,",
+   "startMs": 89150,
+   "endMs": 89610
+  },
+  {
+   "text": "trung",
+   "startMs": 89610,
+   "endMs": 89850
+  },
+  {
+   "text": "tâm",
+   "startMs": 89850,
+   "endMs": 90010
+  },
+  {
+   "text": "hành",
+   "startMs": 90010,
+   "endMs": 90260
+  },
+  {
+   "text": "chính",
+   "startMs": 90260,
+   "endMs": 90580
+  },
+  {
+   "text": "Đặc",
+   "startMs": 90580,
+   "endMs": 91020
+  },
+  {
+   "text": "biệt",
+   "startMs": 91020,
+   "endMs": 91240
+  },
+  {
+   "text": "hơn",
+   "startMs": 91240,
+   "endMs": 91630
+  },
+  {
+   "text": "nữa",
+   "startMs": 91630,
+   "endMs": 91740
+  },
+  {
+   "text": "Cạnh",
+   "startMs": 91740,
+   "endMs": 92010
+  },
+  {
+   "text": "dự",
+   "startMs": 92010,
+   "endMs": 92240
+  },
+  {
+   "text": "án",
+   "startMs": 92240,
+   "endMs": 92310
+  },
+  {
+   "text": "Vinhomes",
+   "startMs": 92310,
+   "endMs": 92700
+  },
+  {
+   "text": "Phố",
+   "startMs": 92700,
+   "endMs": 92830
+  },
+  {
+   "text": "Hiến",
+   "startMs": 92830,
+   "endMs": 93180
+  },
+  {
+   "text": "Sẽ",
+   "startMs": 93180,
+   "endMs": 93420
+  },
+  {
+   "text": "có",
+   "startMs": 93420,
+   "endMs": 93680
+  },
+  {
+   "text": "2",
+   "startMs": 93680,
+   "endMs": 93780
+  },
+  {
+   "text": "phân",
+   "startMs": 93780,
+   "endMs": 94200
+  },
+  {
+   "text": "khu",
+   "startMs": 94200,
+   "endMs": 94260
+  },
+  {
+   "text": "của",
+   "startMs": 94260,
+   "endMs": 94560
+  },
+  {
+   "text": "Học",
+   "startMs": 94560,
+   "endMs": 94860
+  },
+  {
+   "text": "viện",
+   "startMs": 94860,
+   "endMs": 95220
+  },
+  {
+   "text": "An",
+   "startMs": 95220,
+   "endMs": 95340
+  },
+  {
+   "text": "ninh",
+   "startMs": 95340,
+   "endMs": 95690
+  },
+  {
+   "text": "về",
+   "startMs": 95690,
+   "endMs": 95860
+  },
+  {
+   "text": "đây",
+   "startMs": 95860,
+   "endMs": 96130
+  },
+  {
+   "text": "xây",
+   "startMs": 96130,
+   "endMs": 96340
+  },
+  {
+   "text": "dựng",
+   "startMs": 96340,
+   "endMs": 96700
+  },
+  {
+   "text": "Bình",
+   "startMs": 96720,
+   "endMs": 96930
+  },
+  {
+   "text": "thường",
+   "startMs": 96930,
+   "endMs": 97350
+  },
+  {
+   "text": "thì",
+   "startMs": 97350,
+   "endMs": 97540
+  },
+  {
+   "text": "những",
+   "startMs": 97540,
+   "endMs": 97870
+  },
+  {
+   "text": "khách",
+   "startMs": 97870,
+   "endMs": 98150
+  },
+  {
+   "text": "mua",
+   "startMs": 98150,
+   "endMs": 98350
+  },
+  {
+   "text": "liền",
+   "startMs": 98350,
+   "endMs": 98600
+  },
+  {
+   "text": "kề",
+   "startMs": 98600,
+   "endMs": 98820
+  },
+  {
+   "text": "biệt",
+   "startMs": 98820,
+   "endMs": 99060
+  },
+  {
+   "text": "thự",
+   "startMs": 99060,
+   "endMs": 99280
+  },
+  {
+   "text": "sau",
+   "startMs": 99280,
+   "endMs": 99480
+  },
+  {
+   "text": "kinh",
+   "startMs": 99480,
+   "endMs": 99740
+  },
+  {
+   "text": "doanh",
+   "startMs": 99740,
+   "endMs": 100100
+  },
+  {
+   "text": "thì",
+   "startMs": 100100,
+   "endMs": 100260
+  },
+  {
+   "text": "luôn",
+   "startMs": 100260,
+   "endMs": 100520
+  },
+  {
+   "text": "luôn",
+   "startMs": 100520,
+   "endMs": 100660
+  },
+  {
+   "text": "hỏi",
+   "startMs": 100660,
+   "endMs": 100880
+  },
+  {
+   "text": "ai",
+   "startMs": 100880,
+   "endMs": 101120
+  },
+  {
+   "text": "sẽ",
+   "startMs": 101120,
+   "endMs": 101220
+  },
+  {
+   "text": "là",
+   "startMs": 101220,
+   "endMs": 101390
+  },
+  {
+   "text": "khách",
+   "startMs": 101390,
+   "endMs": 101730
+  },
+  {
+   "text": "mua",
+   "startMs": 101730,
+   "endMs": 101890
+  },
+  {
+   "text": "cho",
+   "startMs": 101890,
+   "endMs": 102060
+  },
+  {
+   "text": "mình",
+   "startMs": 102060,
+   "endMs": 102400
+  },
+  {
+   "text": "Nhưng",
+   "startMs": 102400,
+   "endMs": 102900
+  },
+  {
+   "text": "đến",
+   "startMs": 102900,
+   "endMs": 102970
+  },
+  {
+   "text": "với",
+   "startMs": 102970,
+   "endMs": 103200
+  },
+  {
+   "text": "Vinhomes",
+   "startMs": 103200,
+   "endMs": 103530
+  },
+  {
+   "text": "Phố",
+   "startMs": 103530,
+   "endMs": 103760
+  },
+  {
+   "text": "Hiến",
+   "startMs": 103760,
+   "endMs": 104040
+  },
+  {
+   "text": "thì",
+   "startMs": 104040,
+   "endMs": 104230
+  },
+  {
+   "text": "anh",
+   "startMs": 104230,
+   "endMs": 104370
+  },
+  {
+   "text": "chị",
+   "startMs": 104370,
+   "endMs": 104670
+  },
+  {
+   "text": "khỏi",
+   "startMs": 104670,
+   "endMs": 104910
+  },
+  {
+   "text": "lo",
+   "startMs": 104910,
+   "endMs": 104980
+  },
+  {
+   "text": "vấn",
+   "startMs": 104980,
+   "endMs": 105210
+  },
+  {
+   "text": "đề",
+   "startMs": 105210,
+   "endMs": 105440
+  },
+  {
+   "text": "đấy",
+   "startMs": 105440,
+   "endMs": 105880
+  },
+  {
+   "text": "Bởi",
+   "startMs": 105880,
+   "endMs": 106360
+  },
+  {
+   "text": "vì",
+   "startMs": 106360,
+   "endMs": 106380
+  },
+  {
+   "text": "hiện",
+   "startMs": 106380,
+   "endMs": 106730
+  },
+  {
+   "text": "tại",
+   "startMs": 106730,
+   "endMs": 107030
+  },
+  {
+   "text": "là",
+   "startMs": 107030,
+   "endMs": 107210
+  },
+  {
+   "text": "với",
+   "startMs": 107210,
+   "endMs": 107520
+  },
+  {
+   "text": "4.400",
+   "startMs": 107520,
+   "endMs": 108420
+  },
+  {
+   "text": "căn",
+   "startMs": 108420,
+   "endMs": 108660
+  },
+  {
+   "text": "nhà",
+   "startMs": 108660,
+   "endMs": 108900
+  },
+  {
+   "text": "ở",
+   "startMs": 108900,
+   "endMs": 109080
+  },
+  {
+   "text": "xã",
+   "startMs": 109080,
+   "endMs": 109260
+  },
+  {
+   "text": "hội",
+   "startMs": 109260,
+   "endMs": 109700
+  },
+  {
+   "text": "đón",
+   "startMs": 109700,
+   "endMs": 109860
+  },
+  {
+   "text": "đầu",
+   "startMs": 109860,
+   "endMs": 110110
+  },
+  {
+   "text": "khoảng",
+   "startMs": 110110,
+   "endMs": 110430
+  },
+  {
+   "text": "hơn",
+   "startMs": 110430,
+   "endMs": 110590
+  },
+  {
+   "text": "10.000",
+   "startMs": 110590,
+   "endMs": 111330
+  },
+  {
+   "text": "cư",
+   "startMs": 111330,
+   "endMs": 111450
+  },
+  {
+   "text": "dân",
+   "startMs": 111450,
+   "endMs": 111660
+  },
+  {
+   "text": "Thì",
+   "startMs": 111660,
+   "endMs": 111960
+  },
+  {
+   "text": "đây",
+   "startMs": 111960,
+   "endMs": 112160
+  },
+  {
+   "text": "chính",
+   "startMs": 112160,
+   "endMs": 112440
+  },
+  {
+   "text": "là",
+   "startMs": 112440,
+   "endMs": 112650
+  },
+  {
+   "text": "nguồn",
+   "startMs": 112650,
+   "endMs": 112960
+  },
+  {
+   "text": "khách",
+   "startMs": 112960,
+   "endMs": 113320
+  },
+  {
+   "text": "dồi",
+   "startMs": 113320,
+   "endMs": 113590
+  },
+  {
+   "text": "dào",
+   "startMs": 113590,
+   "endMs": 113770
+  },
+  {
+   "text": "để",
+   "startMs": 113770,
+   "endMs": 114020
+  },
+  {
+   "text": "cho",
+   "startMs": 114020,
+   "endMs": 114170
+  },
+  {
+   "text": "anh",
+   "startMs": 114170,
+   "endMs": 114320
+  },
+  {
+   "text": "chị",
+   "startMs": 114320,
+   "endMs": 114570
+  },
+  {
+   "text": "kinh",
+   "startMs": 114570,
+   "endMs": 114770
+  },
+  {
+   "text": "doanh",
+   "startMs": 114770,
+   "endMs": 115020
+  },
+  {
+   "text": "về",
+   "startMs": 115020,
+   "endMs": 115220
+  },
+  {
+   "text": "sau",
+   "startMs": 115220,
+   "endMs": 115480
+  },
+  {
+   "text": "này",
+   "startMs": 115480,
+   "endMs": 115600
+  },
+  {
+   "text": "Khi",
+   "startMs": 115620,
+   "endMs": 115750
+  },
+  {
+   "text": "sống",
+   "startMs": 115750,
+   "endMs": 116100
+  },
+  {
+   "text": "tại",
+   "startMs": 116100,
+   "endMs": 116340
+  },
+  {
+   "text": "đây",
+   "startMs": 116340,
+   "endMs": 116650
+  },
+  {
+   "text": "thì",
+   "startMs": 116650,
+   "endMs": 116790
+  },
+  {
+   "text": "anh",
+   "startMs": 116790,
+   "endMs": 116900
+  },
+  {
+   "text": "chị",
+   "startMs": 116900,
+   "endMs": 117090
+  },
+  {
+   "text": "được",
+   "startMs": 117090,
+   "endMs": 117400
+  },
+  {
+   "text": "sở",
+   "startMs": 117400,
+   "endMs": 117540
+  },
+  {
+   "text": "hữu",
+   "startMs": 117540,
+   "endMs": 117710
+  },
+  {
+   "text": "chuẩn",
+   "startMs": 117710,
+   "endMs": 117960
+  },
+  {
+   "text": "sống",
+   "startMs": 117960,
+   "endMs": 118180
+  },
+  {
+   "text": "của",
+   "startMs": 118180,
+   "endMs": 118370
+  },
+  {
+   "text": "Vinhomes",
+   "startMs": 118370,
+   "endMs": 118780
+  },
+  {
+   "text": "lên",
+   "startMs": 118780,
+   "endMs": 119080
+  },
+  {
+   "text": "tới",
+   "startMs": 119080,
+   "endMs": 119460
+  },
+  {
+   "text": "30",
+   "startMs": 119460,
+   "endMs": 120010
+  },
+  {
+   "text": "tiện",
+   "startMs": 120010,
+   "endMs": 120360
+  },
+  {
+   "text": "ích",
+   "startMs": 120360,
+   "endMs": 120680
+  },
+  {
+   "text": "Như",
+   "startMs": 120680,
+   "endMs": 120880
+  },
+  {
+   "text": "trường",
+   "startMs": 120880,
+   "endMs": 121340
+  },
+  {
+   "text": "học,",
+   "startMs": 121340,
+   "endMs": 121730
+  },
+  {
+   "text": "bệnh",
+   "startMs": 121730,
+   "endMs": 122000
+  },
+  {
+   "text": "viện,",
+   "startMs": 122000,
+   "endMs": 122400
+  },
+  {
+   "text": "sân",
+   "startMs": 122400,
+   "endMs": 122610
+  },
+  {
+   "text": "chơi,",
+   "startMs": 122610,
+   "endMs": 122950
+  },
+  {
+   "text": "bể",
+   "startMs": 122950,
+   "endMs": 123190
+  },
+  {
+   "text": "bơi,",
+   "startMs": 123190,
+   "endMs": 123450
+  },
+  {
+   "text": "sân",
+   "startMs": 123450,
+   "endMs": 123650
+  },
+  {
+   "text": "pickleball",
+   "startMs": 123650,
+   "endMs": 124160
+  },
+  {
+   "text": "đầy",
+   "startMs": 124160,
+   "endMs": 124500
+  },
+  {
+   "text": "đủ",
+   "startMs": 124500,
+   "endMs": 124710
+  },
+  {
+   "text": "luôn",
+   "startMs": 124710,
+   "endMs": 125140
+  },
+  {
+   "text": "Một",
+   "startMs": 125140,
+   "endMs": 125400
+  },
+  {
+   "text": "lần",
+   "startMs": 125400,
+   "endMs": 125660
+  },
+  {
+   "text": "nữa",
+   "startMs": 125660,
+   "endMs": 125920
+  },
+  {
+   "text": "thì",
+   "startMs": 125920,
+   "endMs": 126190
+  },
+  {
+   "text": "em",
+   "startMs": 126190,
+   "endMs": 126230
+  },
+  {
+   "text": "Sơn",
+   "startMs": 126230,
+   "endMs": 126430
+  },
+  {
+   "text": "xin",
+   "startMs": 126430,
+   "endMs": 126580
+  },
+  {
+   "text": "nhắc",
+   "startMs": 126580,
+   "endMs": 126890
+  },
+  {
+   "text": "lại",
+   "startMs": 126890,
+   "endMs": 127150
+  },
+  {
+   "text": "cho",
+   "startMs": 127150,
+   "endMs": 127300
+  },
+  {
+   "text": "quý",
+   "startMs": 127300,
+   "endMs": 127500
+  },
+  {
+   "text": "vị",
+   "startMs": 127500,
+   "endMs": 127710
+  },
+  {
+   "text": "anh",
+   "startMs": 127710,
+   "endMs": 127860
+  },
+  {
+   "text": "chị",
+   "startMs": 127860,
+   "endMs": 128220
+  },
+  {
+   "text": "đang",
+   "startMs": 128220,
+   "endMs": 128520
+  },
+  {
+   "text": "sở",
+   "startMs": 128520,
+   "endMs": 128760
+  },
+  {
+   "text": "hữu",
+   "startMs": 128760,
+   "endMs": 129060
+  },
+  {
+   "text": "voucher",
+   "startMs": 129060,
+   "endMs": 129520
+  },
+  {
+   "text": "Và",
+   "startMs": 129520,
+   "endMs": 129630
+  },
+  {
+   "text": "muốn",
+   "startMs": 129630,
+   "endMs": 129860
+  },
+  {
+   "text": "sở",
+   "startMs": 129860,
+   "endMs": 130020
+  },
+  {
+   "text": "hữu",
+   "startMs": 130020,
+   "endMs": 130170
+  },
+  {
+   "text": "nhà",
+   "startMs": 130170,
+   "endMs": 130320
+  },
+  {
+   "text": "liền",
+   "startMs": 130320,
+   "endMs": 130570
+  },
+  {
+   "text": "kề",
+   "startMs": 130570,
+   "endMs": 130680
+  },
+  {
+   "text": "với",
+   "startMs": 130680,
+   "endMs": 130870
+  },
+  {
+   "text": "tầm",
+   "startMs": 130870,
+   "endMs": 131070
+  },
+  {
+   "text": "tài",
+   "startMs": 131070,
+   "endMs": 131180
+  },
+  {
+   "text": "chính",
+   "startMs": 131180,
+   "endMs": 131450
+  },
+  {
+   "text": "từ",
+   "startMs": 131450,
+   "endMs": 131560
+  },
+  {
+   "text": "4,5",
+   "startMs": 131560,
+   "endMs": 132130
+  },
+  {
+   "text": "cho",
+   "startMs": 132130,
+   "endMs": 132240
+  },
+  {
+   "text": "đến",
+   "startMs": 132240,
+   "endMs": 132470
+  },
+  {
+   "text": "10",
+   "startMs": 132470,
+   "endMs": 133400
+  },
+  {
+   "text": "tỷ",
+   "startMs": 133400,
+   "endMs": 133460
+  },
+  {
+   "text": "Thì",
+   "startMs": 133460,
+   "endMs": 133660
+  },
+  {
+   "text": "có",
+   "startMs": 133660,
+   "endMs": 133960
+  },
+  {
+   "text": "thể",
+   "startMs": 133960,
+   "endMs": 134070
+  },
+  {
+   "text": "liên",
+   "startMs": 134070,
+   "endMs": 134370
+  },
+  {
+   "text": "hệ",
+   "startMs": 134370,
+   "endMs": 134520
+  },
+  {
+   "text": "trực",
+   "startMs": 134520,
+   "endMs": 134820
+  },
+  {
+   "text": "tiếp",
+   "startMs": 134820,
+   "endMs": 135130
+  },
+  {
+   "text": "cho",
+   "startMs": 135130,
+   "endMs": 135280
+  },
+  {
+   "text": "em",
+   "startMs": 135280,
+   "endMs": 135390
+  },
+  {
+   "text": "Sơn",
+   "startMs": 135390,
+   "endMs": 135580
+  },
+  {
+   "text": "ngay",
+   "startMs": 135580,
+   "endMs": 135860
+  }
+ ],
+ "wordsY": 1365,
+ "accentRe": "^(\\d|Happy|Home|Phố|Hiến|Vinhomes|Thịnh|Vượng|voucher|Hưng|Yên|tầng|căn|tiện|Sơn|tỷ)"
+}

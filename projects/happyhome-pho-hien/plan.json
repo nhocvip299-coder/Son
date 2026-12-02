@@ -1,0 +1,650 @@
+{
+ "source": "inputs/hh/goc.mp4",
+ "fps": 60,
+ "segments": [
+  {
+   "srcStartMs": 0,
+   "srcEndMs": 6200,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 6200,
+   "srcEndMs": 12680,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 12680,
+   "srcEndMs": 16120,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 16120,
+   "srcEndMs": 19360,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 19360,
+   "srcEndMs": 22620,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 22620,
+   "srcEndMs": 26540,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 26540,
+   "srcEndMs": 30140,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 30140,
+   "srcEndMs": 33520,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 33520,
+   "srcEndMs": 37120,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 37120,
+   "srcEndMs": 40740,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 40740,
+   "srcEndMs": 47000,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 47000,
+   "srcEndMs": 50680,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 50680,
+   "srcEndMs": 53720,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 53720,
+   "srcEndMs": 56820,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 56820,
+   "srcEndMs": 59520,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 59520,
+   "srcEndMs": 62240,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 62240,
+   "srcEndMs": 66960,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 66960,
+   "srcEndMs": 69320,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 69320,
+   "srcEndMs": 71800,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 71800,
+   "srcEndMs": 76300,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 76300,
+   "srcEndMs": 80340,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 80340,
+   "srcEndMs": 83740,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 83740,
+   "srcEndMs": 87280,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 87280,
+   "srcEndMs": 90520,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 90520,
+   "srcEndMs": 93120,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 93120,
+   "srcEndMs": 96660,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 96660,
+   "srcEndMs": 102340,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 102340,
+   "srcEndMs": 105820,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 105820,
+   "srcEndMs": 111600,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 111600,
+   "srcEndMs": 115560,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 115560,
+   "srcEndMs": 120620,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 120620,
+   "srcEndMs": 125080,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 125080,
+   "srcEndMs": 129460,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 129460,
+   "srcEndMs": 133400,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 133400,
+   "srcEndMs": 136600,
+   "zoom": 1
+  }
+ ],
+ "broll": [
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "videofit",
+   "startMs": 11400,
+   "durationMs": 3800,
+   "srcStartMs": 0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "flycam tieu de",
+   "cy": 840
+  },
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 15200,
+   "durationMs": 4200,
+   "srcStartMs": 24000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "flycam nha dieu hanh"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V3.jpg",
+   "kind": "pan",
+   "startMs": 19400,
+   "durationMs": 3300,
+   "from": 0.2,
+   "to": 0.6,
+   "note": "thanh toan 30%"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V4.jpg",
+   "kind": "pan",
+   "startMs": 22700,
+   "durationMs": 3800,
+   "from": 0.7,
+   "to": 0.3,
+   "note": "han thang 12"
+  },
+  {
+   "src": "inputs/hh/tong-the-V1.jpg",
+   "kind": "pan",
+   "startMs": 26500,
+   "durationMs": 3600,
+   "from": 0.3,
+   "to": 0.7,
+   "note": "303 can"
+  },
+  {
+   "src": "inputs/hh/sk-4.jpg",
+   "kind": "fit",
+   "startMs": 30100,
+   "durationMs": 3500,
+   "cy": 840,
+   "note": "dai du an"
+  },
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 33600,
+   "durationMs": 3500,
+   "srcStartMs": 33000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "khoi cong"
+  },
+  {
+   "src": "inputs/hh/sk-9.jpg",
+   "kind": "fit",
+   "startMs": 37100,
+   "durationMs": 3600,
+   "cy": 840,
+   "note": "bo suu tap"
+  },
+  {
+   "src": "inputs/hh/sk-2.jpg",
+   "kind": "fit",
+   "startMs": 40700,
+   "durationMs": 3500,
+   "cy": 840,
+   "note": "nhat kinh ky"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V5.jpg",
+   "kind": "pan",
+   "startMs": 44200,
+   "durationMs": 2800,
+   "from": 0.4,
+   "to": 0.6,
+   "note": "thuong cang"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V1.jpg",
+   "kind": "pan",
+   "startMs": 47000,
+   "durationMs": 3600,
+   "from": 0.2,
+   "to": 0.7,
+   "note": "giao thuong"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V2.jpg",
+   "kind": "pan",
+   "startMs": 50600,
+   "durationMs": 3100,
+   "from": 0.8,
+   "to": 0.3,
+   "note": "day pho"
+  },
+  {
+   "src": "inputs/hh/tong-the-V2.jpg",
+   "kind": "pan",
+   "startMs": 53700,
+   "durationMs": 3700,
+   "from": 0.3,
+   "to": 0.7,
+   "note": "31 ha"
+  },
+  {
+   "src": "inputs/hh/mat-bang.jpg",
+   "kind": "pan",
+   "startMs": 57400,
+   "durationMs": 2100,
+   "from": 0.55,
+   "to": 0.65,
+   "note": "noxh",
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "src": "inputs/hh/sk-17.jpg",
+   "kind": "fit",
+   "startMs": 62300,
+   "durationMs": 3000,
+   "cy": 840,
+   "note": "4 tang"
+  },
+  {
+   "src": "inputs/hh/sk-20.jpg",
+   "kind": "fit",
+   "startMs": 65300,
+   "durationMs": 4000,
+   "cy": 840,
+   "note": "233m2"
+  },
+  {
+   "src": "inputs/hh/tuyen-pho-V4.jpg",
+   "kind": "pan",
+   "startMs": 69300,
+   "durationMs": 4200,
+   "from": 0.0,
+   "to": 0.4,
+   "note": "tang tret kinh doanh",
+   "zoom": [
+    1.15,
+    1.25
+   ]
+  },
+  {
+   "src": "inputs/hh/sk-24.jpg",
+   "kind": "pan",
+   "startMs": 73500,
+   "durationMs": 2800,
+   "from": 0.4,
+   "to": 0.7,
+   "note": "khong gian song"
+  },
+  {
+   "src": "inputs/hh/sk-13.jpg",
+   "kind": "fit",
+   "startMs": 80300,
+   "durationMs": 6200,
+   "cy": 840,
+   "note": "ket noi"
+  },
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 86500,
+   "durationMs": 4000,
+   "srcStartMs": 6000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "giao thong"
+  },
+  {
+   "src": "inputs/hh/sk-14.jpg",
+   "kind": "fit",
+   "startMs": 105900,
+   "durationMs": 5700,
+   "cy": 840,
+   "note": "nguon cau"
+  },
+  {
+   "src": "inputs/hh/flycam.mp4",
+   "kind": "video",
+   "startMs": 111700,
+   "durationMs": 3800,
+   "srcStartMs": 40000,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "note": "nguon khach"
+  },
+  {
+   "src": "inputs/hh/sk-15.jpg",
+   "kind": "pan",
+   "startMs": 115600,
+   "durationMs": 5100,
+   "from": 0.0,
+   "to": 0.45,
+   "note": "30 tien ich"
+  },
+  {
+   "src": "inputs/hh/tien-ich-PC_KID.jpg",
+   "kind": "pan",
+   "startMs": 120700,
+   "durationMs": 1700,
+   "from": 0.3,
+   "to": 0.6,
+   "note": "truong hoc san choi"
+  },
+  {
+   "src": "inputs/hh/tien-ich-PC_1.jpg",
+   "kind": "pan",
+   "startMs": 122400,
+   "durationMs": 1100,
+   "from": 0.5,
+   "to": 0.7,
+   "note": "be boi"
+  },
+  {
+   "src": "inputs/hh/tien-ich-PC_SAN_TT.jpg",
+   "kind": "pan",
+   "startMs": 123500,
+   "durationMs": 1500,
+   "from": 0.3,
+   "to": 0.6,
+   "note": "pickleball"
+  }
+ ],
+ "bigNumbers": [
+  {
+   "text": "THANH TOÁN 30%",
+   "startMs": 20900,
+   "durationMs": 1700
+  },
+  {
+   "text": "CHỈ TRONG THÁNG 12",
+   "startMs": 24400,
+   "durationMs": 2000
+  },
+  {
+   "text": "KHỞI CÔNG 12/2025",
+   "startMs": 35200,
+   "durationMs": 1800
+  },
+  {
+   "text": "RA MẮT 18/11",
+   "startMs": 39300,
+   "durationMs": 1400
+  },
+  {
+   "text": "31 HA",
+   "startMs": 55800,
+   "durationMs": 1600
+  },
+  {
+   "text": "4.400 CĂN NOXH",
+   "startMs": 57500,
+   "durationMs": 2000
+  },
+  {
+   "text": "303 CĂN LIỀN KỀ",
+   "startMs": 60600,
+   "durationMs": 1700
+  },
+  {
+   "text": "4 TẦNG",
+   "startMs": 63600,
+   "durationMs": 1700
+  },
+  {
+   "text": "SÀN 233 M²",
+   "startMs": 65400,
+   "durationMs": 2000
+  },
+  {
+   "text": "ĐẤT 70 M²",
+   "startMs": 67700,
+   "durationMs": 1600
+  },
+  {
+   "text": "10.000+ CƯ DÂN",
+   "startMs": 110400,
+   "durationMs": 2000
+  },
+  {
+   "text": "4,5 – 10 TỶ",
+   "startMs": 131400,
+   "durationMs": 2000
+  }
+ ],
+ "items": [
+  {
+   "preset": "Kobe Text 09",
+   "startMs": 4400,
+   "durationMs": 2400,
+   "texts": {
+    "Tiết kiệm": "Voucher",
+    "50 TRIỆU": "30%",
+    "50 Triệu": "30%"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 800
+   },
+   "note": "voucher"
+  },
+  {
+   "preset": "Kobe Text 01",
+   "startMs": 9300,
+   "durationMs": 2100,
+   "texts": {
+    "Bất động sản": "Happy Home",
+    "Đáng sống": "Phố Hiến"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 800
+   },
+   "note": "ten du an"
+  },
+  {
+   "preset": "Kobe Text 25",
+   "startMs": 27600,
+   "durationMs": 2500,
+   "texts": {
+    "Phù Hợp": "303 căn",
+    "với mọi khách hàng": "nhà phố thương mại"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 800
+   },
+   "note": "303 can"
+  },
+  {
+   "preset": "Kobe Text 31",
+   "startMs": 41700,
+   "durationMs": 2500,
+   "texts": {
+    "Hãy nắm bắt": "Thứ nhất",
+    "Cơ hội": "Kinh Kỳ",
+    "Ngay bây giờ": "thứ nhì Phố Hiến"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 800
+   },
+   "note": "cau ca dao"
+  },
+  {
+   "preset": "Kobe Text 17",
+   "startMs": 77400,
+   "durationMs": 2800,
+   "texts": {
+    "Cơ hội": "1 căn nhà",
+    "Đầu Tư": "An cư",
+    "Sinh lời": "Kinh doanh"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 800
+   },
+   "note": "2 gia tri"
+  },
+  {
+   "preset": "Kobe Text 33",
+   "startMs": 82400,
+   "durationMs": 2700,
+   "texts": {
+    "Vị Trí": "10 phút",
+    "trung tâm đắc địa": "tới TP Hưng Yên"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 800
+   },
+   "note": "vi tri"
+  },
+  {
+   "preset": "Kobe Text 01",
+   "startMs": 94500,
+   "durationMs": 2300,
+   "texts": {
+    "Bất động sản": "Học viện An ninh",
+    "Đáng sống": "2 phân khu"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 800
+   },
+   "note": "hoc vien"
+  },
+  {
+   "preset": "Kobe Text 15",
+   "startMs": 100700,
+   "durationMs": 2200,
+   "texts": {
+    "Bí quyết": "Ai mua"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 640
+   },
+   "note": "cau hoi"
+  },
+  {
+   "preset": "Kobe Text 21",
+   "startMs": 119000,
+   "durationMs": 1700,
+   "texts": {
+    "Tiện ích": "30 tiện ích",
+    "Nổi Bật": "Chuẩn Vinhomes"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 800
+   },
+   "note": "tien ich"
+  },
+  {
+   "preset": "Kobe Text 12",
+   "startMs": 133500,
+   "durationMs": 3000,
+   "texts": {
+    "Đăng Ký": "Liên hệ",
+    "Ngay hôm nay": "Em Sơn ngay"
+   },
+   "fit": {
+    "cx": 540,
+    "cy": 1150,
+    "width": 800
+   },
+   "note": "CTA"
+  }
+ ]
+}

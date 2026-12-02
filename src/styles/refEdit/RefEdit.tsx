@@ -182,7 +182,7 @@ const Broll: React.FC<{ b: NonNullable<RefSegment["broll"]> }> = ({ b }) => {
 /** Khung nguoi noi khi o canh tram (px tren khung 1080x1920): goc duoi-trai, tranh cot nut TikTok ben phai */
 export const PIP = { x: 716, y: 236, w: 320, h: 420 } as const; // [SUA] goc TREN-PHAI: duoi thanh tab, tren cot nut; do hoa nam ben duoi
 
-const renderItem = (it: RefItem) => {
+export const renderItem = (it: RefItem) => {
   switch (it.type) {
     case "setupPunch":
       return <SetupPunch {...it} />;
@@ -239,7 +239,7 @@ const renderItem = (it: RefItem) => {
   }
 };
 
-const label = (it: RefItem) =>
+export const refLabel = (it: RefItem) =>
   `${it.type}: ${"punch" in it ? it.punch : "label" in it ? it.label : "title" in it ? it.title : "text" in it ? it.text : "head" in it ? it.head : "neg" in it ? it.neg : ""}`;
 
 export const RefEdit: React.FC<{ plan: RefPlan }> = ({ plan }) => {
@@ -267,7 +267,7 @@ export const RefEdit: React.FC<{ plan: RefPlan }> = ({ plan }) => {
         </Sequence>
       ))}
       {plan.items.map((it, i) => (
-        <Sequence key={i} from={toF(it.startMs)} durationInFrames={Math.max(1, toF(it.endMs) - toF(it.startMs))} name={label(it)}>
+        <Sequence key={i} from={toF(it.startMs)} durationInFrames={Math.max(1, toF(it.endMs) - toF(it.startMs))} name={refLabel(it)}>
           {renderItem(it)}
         </Sequence>
       ))}

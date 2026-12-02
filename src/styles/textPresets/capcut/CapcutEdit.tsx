@@ -4,6 +4,8 @@ import { Audio, Video } from "@remotion/media";
 import { HdBigNumber, HdKeywordReveal, HdQuestionCard, HdSpinIcon3D, HdWatermark } from "../../hongDang/components";
 import { CC_PRESETS, CapcutPreset, type CcFit } from "./CapcutPreset";
 import { WordByWord, type WbwWord } from "./WordByWord";
+import { renderItem, refLabel, type RefItem } from "../../refEdit/RefEdit";
+import { RevealCtx } from "../../refEdit/components";
 
 /** Dung video BDS: cat canh theo plan + chen preset CapCut tai cac moc loi noi. */
 export type CcEditPlan = {
@@ -12,7 +14,9 @@ export type CcEditPlan = {
   segments: Array<{ srcStartMs: number; srcEndMs: number; zoom: number }>;
   items: Array<{ preset: string; startMs: number; durationMs: number; texts?: Record<string, string>; fit: CcFit; note?: string; extraSfx?: string }>;
   watermark?: { line1: string; line2?: string };
-  broll?: CcBroll[]; // canh tram (theo moc thoi gian dau ra)
+  broll?: CcBroll[];
+  /** lop chu + SFX cua skill reference-video-edit-thinking ("chuyen gia"), giu nguyen canh tram kin */
+  refLayer?: { items: RefItem[]; sfx: Array<{ atMs: number; sfx: string; volume?: number }>; reveal: { mode: "orig" | "type"; cps: number; keyVolume: number; keyFiles?: string[] } }; // canh tram (theo moc thoi gian dau ra)
   hd?: Array<
     | { type: "keyword"; startMs: number; durationMs: number; lead?: string; keyword: string; y?: number; color?: "cyan" | "yellow"; icon?: { glyph: string; arrow: "up" | "down" | null } }
     | { type: "card"; startMs: number; durationMs: number; line1: string; line2?: string; y?: number }
@@ -187,6 +191,20 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
           </Sequence>
         );
       })}
+      {plan.refLayer ? (
+        <RevealCtx.Provider value={plan.refLayer.reveal}>
+          {plan.refLayer.items.map((it, i) => (
+            <Sequence key={`r${i}`} from={toF(it.startMs)} durationInFrames={Math.max(1, toF(it.endMs) - toF(it.startMs))} name={refLabel(it)}>
+              {renderItem(it)}
+            </Sequence>
+          ))}
+          {plan.refLayer.sfx.map((c, i) => (
+            <Sequence key={`rs${i}`} from={toF(c.atMs)} layout="none" name={`SFX ${c.sfx}`}>
+              <Audio src={staticFile(`sfx/${c.sfx}.wav`)} volume={c.volume ?? 1} />
+            </Sequence>
+          ))}
+        </RevealCtx.Provider>
+      ) : null}
       {plan.words ? <WordByWord words={plan.words} y={plan.wordsY} accentRe={plan.accentRe} /> : null}
       {plan.watermark ? <HdWatermark line1={plan.watermark.line1} line2={plan.watermark.line2} /> : null}
     </AbsoluteFill>

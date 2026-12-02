@@ -1,0 +1,421 @@
+{
+ "items": [
+  {
+   "type": "setupPunch",
+   "startMs": 4300,
+   "endMs": 7200,
+   "setup": "Dùng voucher",
+   "punch": "30%",
+   "setupAt": 0,
+   "punchAt": 0.45,
+   "why": "moc cau: uu dai"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 9200,
+   "endMs": 11400,
+   "setup": "Cùng em Sơn khám phá",
+   "punch": "HAPPY HOME PHỐ HIẾN",
+   "setupAt": 0,
+   "punchAt": 0.4,
+   "why": "ten du an"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 20300,
+   "endMs": 22700,
+   "setup": "Thanh toán tới",
+   "punch": "30% GIÁ TRỊ",
+   "setupAt": 0,
+   "punchAt": 0.9,
+   "why": "so lieu then chot cua voucher"
+  },
+  {
+   "type": "warning",
+   "startMs": 23600,
+   "endMs": 26500,
+   "head": "CHỈ TRONG THÁNG 12",
+   "color": "yellow",
+   "why": "han dung -> canh bao vang"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 26800,
+   "endMs": 30000,
+   "setup": "Bộ sưu tập",
+   "punch": "303 NHÀ PHỐ",
+   "setupAt": 0,
+   "punchAt": 0.8,
+   "why": "san pham"
+  },
+  {
+   "type": "list",
+   "startMs": 34400,
+   "endMs": 40700,
+   "title": "Mốc dự án",
+   "titleAt": 0,
+   "layout": "stack",
+   "y": 0.62,
+   "items": [
+    {
+     "text": "Khởi công 12/2025",
+     "at": 0.4
+    },
+    {
+     "text": "Ra mắt 18/11",
+     "at": 4.9
+    }
+   ],
+   "why": "2 moc thoi gian -> danh sach duoi anh"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 41500,
+   "endMs": 44200,
+   "setup": "Thứ nhất Kinh Kỳ",
+   "punch": "THỨ NHÌ PHỐ HIẾN",
+   "setupAt": 0,
+   "punchAt": 1.3,
+   "why": "cau ca dao = dinh cam xuc"
+  },
+  {
+   "type": "list",
+   "startMs": 55600,
+   "endMs": 62300,
+   "title": "Toàn dự án",
+   "titleAt": 0,
+   "layout": "stack",
+   "y": 0.6,
+   "items": [
+    {
+     "text": "31 ha",
+     "at": 0.4
+    },
+    {
+     "text": "4.400 căn NOXH",
+     "at": 1.9
+    },
+    {
+     "text": "Chỉ 303 căn liền kề",
+     "at": 5.3
+    }
+   ],
+   "why": "chuoi 3 so lieu -> danh sach"
+  },
+  {
+   "type": "list",
+   "startMs": 63400,
+   "endMs": 69300,
+   "title": "Mỗi căn liền kề",
+   "titleAt": 0,
+   "layout": "stack",
+   "y": 0.62,
+   "items": [
+    {
+     "text": "Cao 4 tầng",
+     "at": 0.2
+    },
+    {
+     "text": "Sàn 233 m²",
+     "at": 2
+    },
+    {
+     "text": "Đất 70 m²",
+     "at": 4.3
+    }
+   ],
+   "why": "thong so can -> danh sach duoi anh"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 76400,
+   "endMs": 80300,
+   "setup": "1 căn nhà, 2 giá trị",
+   "punch": "AN CƯ + KINH DOANH",
+   "setupAt": 0,
+   "punchAt": 2,
+   "why": "loi ich cot loi"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 82300,
+   "endMs": 86400,
+   "setup": "Kết nối TP Hưng Yên",
+   "punch": "CHỈ 10 PHÚT",
+   "setupAt": 0,
+   "punchAt": 2.1,
+   "why": "vi tri"
+  },
+  {
+   "type": "list",
+   "startMs": 87200,
+   "endMs": 90500,
+   "title": "Tiện ích lân cận",
+   "titleAt": 0,
+   "layout": "stack",
+   "y": 0.62,
+   "items": [
+    {
+     "text": "Bệnh viện",
+     "at": 0.5
+    },
+    {
+     "text": "Đại học",
+     "at": 1.6
+    },
+    {
+     "text": "Trung tâm hành chính",
+     "at": 2.4
+    }
+   ],
+   "why": "liet ke 3 tien ich"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 93000,
+   "endMs": 96600,
+   "setup": "Cạnh dự án",
+   "punch": "HỌC VIỆN AN NINH",
+   "setupAt": 0,
+   "punchAt": 1.6,
+   "why": "diem cong lon"
+  },
+  {
+   "type": "pills",
+   "startMs": 100500,
+   "endMs": 105800,
+   "pills": [
+    {
+     "text": "Ai sẽ là khách mua?",
+     "at": 0.2
+    },
+    {
+     "text": "Khỏi lo đầu ra!",
+     "at": 2.4
+    }
+   ],
+   "why": "cau hoi cua nha dau tu -> the kinh"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 109600,
+   "endMs": 112600,
+   "setup": "Nguồn khách dồi dào",
+   "punch": "10.000+ CƯ DÂN",
+   "setupAt": 0,
+   "punchAt": 1,
+   "why": "con so thuyet phuc"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 117300,
+   "endMs": 120600,
+   "setup": "Chuẩn sống Vinhomes",
+   "punch": "30 TIỆN ÍCH",
+   "setupAt": 0,
+   "punchAt": 2.1,
+   "why": "tien ich"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 131100,
+   "endMs": 133400,
+   "setup": "Tài chính từ",
+   "punch": "4,5 – 10 TỶ",
+   "setupAt": 0,
+   "punchAt": 0.5,
+   "why": "khung gia"
+  },
+  {
+   "type": "setupPunch",
+   "startMs": 133500,
+   "endMs": 136600,
+   "setup": "Liên hệ trực tiếp",
+   "punch": "EM SƠN",
+   "setupAt": 0,
+   "punchAt": 1.8,
+   "why": "CTA"
+  }
+ ],
+ "sfx": [
+  {
+   "atMs": 4993,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 10338,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 21200,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 23600,
+   "sfx": "pack/ui-error",
+   "volume": 1,
+   "why": "warnYellow"
+  },
+  {
+   "atMs": 27600,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 34800,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 39300,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 42800,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 56000,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 57500,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 60900,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 63600,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 65400,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 67700,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 78400,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 84400,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 87700,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 88800,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 89600,
+   "sfx": "pack/pop-bells-sang",
+   "volume": 0.85,
+   "why": "card"
+  },
+  {
+   "atMs": 94600,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 100700,
+   "sfx": "pack/ui-notification",
+   "volume": 1,
+   "why": "question"
+  },
+  {
+   "atMs": 102900,
+   "sfx": "pack/ui-notification",
+   "volume": 1,
+   "why": "question"
+  },
+  {
+   "atMs": 110665,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 119400,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 131820,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  },
+  {
+   "atMs": 135300,
+   "sfx": "pack/correct-jewel",
+   "volume": 1,
+   "why": "punch"
+  }
+ ],
+ "reveal": {
+  "mode": "type",
+  "cps": 22,
+  "keyVolume": 0.45,
+  "keyFiles": [
+   "pack/ty1",
+   "pack/ty2",
+   "pack/ty3",
+   "pack/ty4",
+   "pack/ty5",
+   "pack/ty6",
+   "pack/ty7",
+   "pack/ty8",
+   "pack/ty9",
+   "pack/ty10",
+   "pack/ty11",
+   "pack/ty12",
+   "pack/ty13",
+   "pack/ty14",
+   "pack/ty15",
+   "pack/ty16"
+  ]
+ }
+}

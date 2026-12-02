@@ -107,7 +107,12 @@ items += [
     it(12, 133500, 3000, {"Đăng Ký": "Liên hệ", "Ngay hôm nay": "Em Sơn ngay"}, "CTA"),
 ]
 
-plan = {"source": "inputs/hh/goc.mp4", "fps": 60, "segments": segments, "broll": broll, "bigNumbers": bigNumbers, "items": items}
+# Chu + SFX: skill reference-video-edit-thinking ("chuyen gia") thay Kobe + so lon (nguoi dung chot 12/2026)
+REF = json.load(open(os.path.join(HERE, "ref-layer.json")))
+items = []
+bigNumbers = []
+
+plan = {"source": "inputs/hh/goc.mp4", "fps": 60, "segments": segments, "broll": broll, "bigNumbers": bigNumbers, "items": items, "refLayer": REF}
 json.dump(plan, open(os.path.join(HERE, "plan.json"), "w"), ensure_ascii=False, indent=1)
 cc = copy.deepcopy(plan)
 for x in cc["items"]:

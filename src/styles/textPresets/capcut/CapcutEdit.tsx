@@ -60,16 +60,17 @@ const Backdrop: React.FC<{ fit: CcFit; dur: number }> = ({ fit, dur }) => {
   );
 };
 
-const BrollShot: React.FC<{ b: CcBroll; dur: number }> = ({ b, dur }) => {
+const BrollShot: React.FC<{ b: CcBroll; dur: number; joinPrev?: boolean; joinNext?: boolean }> = ({ b, dur, joinPrev, joinNext }) => {
   const f = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const t = interpolate(f, [0, dur], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.sin) });
   const nIn = Math.round(0.22 * fps);
   const inP = interpolate(f, [0, nIn], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
-  const outP = interpolate(f, [dur - Math.round(0.15 * fps), dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  // canh tram noi lien nhau -> cat thang (khong mo dan), tranh lo mat nguoi noi giua 2 canh
+  const outP = joinNext ? 1 : interpolate(f, [dur - Math.round(0.15 * fps), dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const [z0, z1] = b.zoom ?? (b.kind === "fit" ? [1, 1.05] : [1.04, 1.12]);
   const z = (z0 + (z1 - z0) * t) * (1 + 0.08 * (1 - inP));
-  const wrap: React.CSSProperties = { opacity: Math.min(inP * 1.6, 1) * outP };
+  const wrap: React.CSSProperties = { opacity: (joinPrev ? 1 : Math.min(inP * 1.6, 1)) * outP };
   if (b.kind === "video") {
     return (
       <AbsoluteFill style={wrap}>
@@ -132,11 +133,16 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
           </Sequence>
         );
       })}
-      {(plan.broll ?? []).map((b, i) => (
-        <Sequence key={`b${i}`} from={toF(b.startMs)} durationInFrames={toF(b.durationMs)} name={`Tram: ${b.note ?? b.src}`}>
-          <BrollShot b={b} dur={toF(b.durationMs)} />
-        </Sequence>
-      ))}
+      {(plan.broll ?? []).map((b, i, all) => {
+        const end = b.startMs + b.durationMs;
+        const joinPrev = all.some((o) => o !== b && Math.abs(o.startMs + o.durationMs - b.startMs) < 60);
+        const joinNext = all.some((o) => o !== b && Math.abs(o.startMs - end) < 60);
+        return (
+          <Sequence key={`b${i}`} from={toF(b.startMs)} durationInFrames={toF(b.durationMs)} name={`Tram: ${b.note ?? b.src}`}>
+            <BrollShot b={b} dur={toF(b.durationMs)} joinPrev={joinPrev} joinNext={joinNext} />
+          </Sequence>
+        );
+      })}
       {(plan.bigNumbers ?? []).map((n, i) => (
         <Sequence key={`n${i}`} from={toF(n.startMs)} durationInFrames={toF(n.durationMs)} name={`So: ${n.text}`}>
           <Audio src={staticFile("sfx/coin.wav")} volume={1} />

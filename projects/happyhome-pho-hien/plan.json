@@ -223,13 +223,17 @@
    "note": "han thang 12"
   },
   {
-   "src": "inputs/hh/tong-the-V1.jpg",
-   "kind": "pan",
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
    "startMs": 26500,
    "durationMs": 3600,
-   "from": 0.3,
-   "to": 0.7,
-   "note": "303 can"
+   "srcStartMs": 1000,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: 303 can phat sang"
   },
   {
    "src": "inputs/hh/360/dai-du-an.mp4",
@@ -272,31 +276,43 @@
    "note": "nhat kinh ky"
   },
   {
-   "src": "inputs/hh/tuyen-pho-V5.jpg",
-   "kind": "pan",
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
    "startMs": 44200,
    "durationMs": 2800,
-   "from": 0.4,
-   "to": 0.6,
-   "note": "thuong cang"
+   "srcStartMs": 60800,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: le hoi duong pho"
   },
   {
-   "src": "inputs/hh/tuyen-pho-V1.jpg",
-   "kind": "pan",
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
    "startMs": 47000,
    "durationMs": 3600,
-   "from": 0.2,
-   "to": 0.7,
-   "note": "giao thuong"
+   "srcStartMs": 77000,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: pho xe co"
   },
   {
-   "src": "inputs/hh/tuyen-pho-V2.jpg",
-   "kind": "pan",
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
    "startMs": 50600,
    "durationMs": 3300,
-   "from": 0.8,
-   "to": 0.3,
-   "note": "day pho"
+   "srcStartMs": 92500,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: day shophouse"
   },
   {
    "src": "inputs/hh/sk-17.jpg",
@@ -315,26 +331,43 @@
    "note": "233m2"
   },
   {
-   "src": "inputs/hh/tuyen-pho-V4.jpg",
-   "kind": "pan",
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
    "startMs": 69300,
-   "durationMs": 4200,
-   "from": 0.0,
-   "to": 0.4,
-   "note": "tang tret kinh doanh",
+   "durationMs": 1500,
+   "srcStartMs": 83000,
+   "cy": 680,
    "zoom": [
-    1.15,
-    1.25
-   ]
+    1.0,
+    1.04
+   ],
+   "note": "3D: cua hang tang tret"
   },
   {
-   "src": "inputs/hh/sk-24.jpg",
-   "kind": "pan",
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
+   "startMs": 70800,
+   "durationMs": 2700,
+   "srcStartMs": 86600,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: nha hang"
+  },
+  {
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
    "startMs": 73500,
    "durationMs": 2800,
-   "from": 0.4,
-   "to": 0.7,
-   "note": "khong gian song"
+   "srcStartMs": 24600,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: ban cong phong khach"
   },
   {
    "src": "inputs/hh/sk-16.jpg",
@@ -406,16 +439,30 @@
    "note": "nguon cau"
   },
   {
-   "src": "inputs/hh/flycam.mp4",
-   "kind": "video",
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
    "startMs": 111600,
-   "durationMs": 3900,
-   "srcStartMs": 40000,
+   "durationMs": 1400,
+   "srcStartMs": 53000,
+   "cy": 680,
    "zoom": [
     1.0,
-    1.08
+    1.04
    ],
-   "note": "nguon khach"
+   "note": "3D: mua sam"
+  },
+  {
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
+   "startMs": 113000,
+   "durationMs": 2500,
+   "srcStartMs": 54600,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: quan an gia dinh"
   },
   {
    "src": "inputs/hh/sk-15.jpg",
@@ -427,31 +474,43 @@
    "note": "30 tien ich"
   },
   {
-   "src": "inputs/hh/tien-ich-PC_KID.jpg",
-   "kind": "pan",
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
    "startMs": 120700,
-   "durationMs": 1700,
-   "from": 0.3,
-   "to": 0.6,
-   "note": "truong hoc san choi"
+   "durationMs": 1600,
+   "srcStartMs": 51400,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: truong hoc -> benh vien"
   },
   {
-   "src": "inputs/hh/tien-ich-PC_1.jpg",
-   "kind": "pan",
-   "startMs": 122400,
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
+   "startMs": 122300,
    "durationMs": 1100,
-   "from": 0.5,
-   "to": 0.7,
-   "note": "be boi"
+   "srcStartMs": 40000,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: san choi tre em"
   },
   {
-   "src": "inputs/hh/tien-ich-PC_SAN_TT.jpg",
-   "kind": "pan",
-   "startMs": 123500,
-   "durationMs": 1500,
-   "from": 0.3,
-   "to": 0.6,
-   "note": "pickleball"
+   "src": "inputs/hh/tt3d.mp4",
+   "kind": "videofit",
+   "startMs": 123400,
+   "durationMs": 1600,
+   "srcStartMs": 32000,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "note": "3D: san pickleball"
   }
  ],
  "bigNumbers": [

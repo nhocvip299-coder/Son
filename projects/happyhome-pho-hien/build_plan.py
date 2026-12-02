@@ -37,6 +37,8 @@ def fit(src, a, b, note=None):
     return {"src": f"inputs/hh/{src}.jpg", "kind": "fit", "startMs": a, "durationMs": b - a, "cy": 680, "note": note or src}
 def p360(name, a, b, note):  # clip dung tu anh 360 Kuula (scripts/style/pano360.py)
     return {"src": f"inputs/hh/360/{name}.mp4", "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": 0, "zoom": [1.0, 1.0], "note": note}
+def tt(a, b, s, note):  # phim 3D dien hoa (TikTok, 854x480 ngang) -> khung ngang tren nen mo
+    return {"src": "inputs/hh/tt3d.mp4", "kind": "videofit", "startMs": a, "durationMs": b - a, "srcStartMs": s, "cy": 680, "zoom": [1.0, 1.04], "note": note}
 def fly(a, b, s, note):
     return {"src": FLY, "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": s, "zoom": [1.0, 1.08], "note": note}
 
@@ -45,19 +47,20 @@ broll = [
     dict(fly(15200, 19400, 0, "flycam tieu de"), kind="videofit", cy=680, zoom=[1.0, 1.04]),
     pan("tuyen-pho-V3", 19400, 22700, 0.2, 0.6, "thanh toan 30%"),
     pan("tuyen-pho-V4", 22700, 26500, 0.7, 0.3, "han thang 12"),
-    pan("tong-the-V1", 26500, 30100, 0.3, 0.7, "303 can"),       # doan hong 2: khung lech
+    tt(26500, 30100, 1000, "3D: 303 can phat sang"),       # doan hong 2: khung lech
     p360("dai-du-an", 30100, 33600, "360 ranh gioi du an"),
     fly(33600, 37100, 33000, "khoi cong"),
     fit("sk-9", 37100, 40700, "bo suu tap"),
     fit("sk-2", 40700, 44200, "nhat kinh ky"),
-    pan("tuyen-pho-V5", 44200, 47000, 0.4, 0.6, "thuong cang"),
-    pan("tuyen-pho-V1", 47000, 50600, 0.2, 0.7, "giao thuong"),
-    pan("tuyen-pho-V2", 50600, 53900, 0.8, 0.3, "day pho"),
+    tt(44200, 47000, 60800, "3D: le hoi duong pho"),
+    tt(47000, 50600, 77000, "3D: pho xe co"),
+    tt(50600, 53900, 92500, "3D: day shophouse"),
     # 53.9-62.3s: LO MAT nguoi noi (yeu cau: canh dep)
     fit("sk-17", 62300, 65300, "4 tang"),
     fit("sk-20", 65300, 69300, "233m2"),
-    pan("tuyen-pho-V4", 69300, 73500, 0.0, 0.4, "tang tret kinh doanh", [1.15, 1.25]),
-    pan("sk-24", 73500, 76300, 0.4, 0.7, "khong gian song"),
+    tt(69300, 70800, 83000, "3D: cua hang tang tret"),
+    tt(70800, 73500, 86600, "3D: nha hang"),
+    tt(73500, 76300, 24600, "3D: ban cong phong khach"),
     fit("sk-16", 76300, 80300, "an cu + kinh doanh"),
     p360("ket-noi", 80300, 86500, "360 truc duong ket noi"),
     fit("sk-13", 86500, 90500, "ban do ket noi"),
@@ -65,11 +68,12 @@ broll = [
     fit("sk-6", 96600, 102300, "ai la khach mua"),
     pan("tuyen-pho-V3", 102300, 105900, 0.6, 0.95, "khoi lo dau ra", [1.1, 1.2]),
     fit("sk-14", 105900, 111600, "nguon cau"),
-    fly(111600, 115500, 40000, "nguon khach"),
+    tt(111600, 113000, 53000, "3D: mua sam"),
+    tt(113000, 115500, 54600, "3D: quan an gia dinh"),
     pan("sk-15", 115600, 120700, 0.0, 0.45, "30 tien ich"),
-    pan("tien-ich-PC_KID", 120700, 122400, 0.3, 0.6, "truong hoc san choi"),
-    pan("tien-ich-PC_1", 122400, 123500, 0.5, 0.7, "be boi"),
-    pan("tien-ich-PC_SAN_TT", 123500, 125000, 0.3, 0.6, "pickleball"),
+    tt(120700, 122300, 51400, "3D: truong hoc -> benh vien"),
+    tt(122300, 123400, 40000, "3D: san choi tre em"),
+    tt(123400, 125000, 32000, "3D: san pickleball"),
 ]
 
 def big(t, a, b):

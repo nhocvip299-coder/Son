@@ -16,3 +16,6 @@ Thông tin nhận cọc (tài khoản công ty): có trong tin nhắn gốc, kh�
 - Thư mục: https://drive.google.com/drive/folders/1nw8P35OKQ3pmZxtXa-VOhee1OooivW-2
 - File: copy_7CE12A94-8BAB-4CE5-A743-0D7EDB006537.mov (id 1yBrODnIoNFTZSbg0-SoyKP17Ik2S-2Ja), HEVC 1080x1920, 59.94fps, 2:17
 - Bản tải về (không lên Git): `inputs/happyhome-pho-hien/goc.mov`, proxy H.264: `inputs/happyhome-pho-hien/proxy.mp4`
+
+## Tiếng gõ phím (thay pack/ty1..16 của gói zip)
+- Cắt 16 phím từ Mixkit "Keyboard typing" (id 2531, giấy phép Mixkit Free – dùng thương mại được) → `public/sfx/pack/ty1..16.wav` (không lên Git).

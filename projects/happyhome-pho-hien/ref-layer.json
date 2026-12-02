@@ -55,30 +55,6 @@
    "why": "thong so -> danh sach"
   },
   {
-   "type": "list",
-   "startMs": 87200,
-   "endMs": 91200,
-   "title": "Tiện ích lân cận",
-   "titleAt": 0,
-   "layout": "stack",
-   "y": 0.62,
-   "items": [
-    {
-     "text": "Bệnh viện",
-     "at": 0.5
-    },
-    {
-     "text": "Đại học",
-     "at": 1.6
-    },
-    {
-     "text": "Trung tâm hành chính",
-     "at": 2.4
-    }
-   ],
-   "why": "liet ke"
-  },
-  {
    "type": "setupPunch",
    "startMs": 109600,
    "endMs": 112600,
@@ -97,34 +73,6 @@
    "setupAt": 0,
    "punchAt": 2.1,
    "why": "so chot"
-  },
-  {
-   "type": "list",
-   "startMs": 120700,
-   "endMs": 125000,
-   "title": "Tiện ích nội khu",
-   "titleAt": 0,
-   "layout": "stack",
-   "y": 0.62,
-   "items": [
-    {
-     "text": "Trường học",
-     "at": 0.2
-    },
-    {
-     "text": "Bệnh viện",
-     "at": 1
-    },
-    {
-     "text": "Sân chơi · Bể bơi",
-     "at": 1.7
-    },
-    {
-     "text": "Sân pickleball",
-     "at": 2.8
-    }
-   ],
-   "why": "liet ke tien ich"
   },
   {
    "type": "setupPunch",
@@ -475,22 +423,28 @@
    "why": "chu phoi"
   },
   {
-   "atMs": 87700,
-   "sfx": "pack/tt-select",
-   "volume": 0.85,
-   "why": "card"
+   "atMs": 87200,
+   "sfx": "pack/tt-cyber",
+   "volume": 0.9,
+   "why": "chu phoi"
   },
   {
-   "atMs": 88800,
+   "atMs": 87800,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
-   "why": "card"
+   "volume": 0.9,
+   "why": "chu phoi"
   },
   {
-   "atMs": 89600,
+   "atMs": 88900,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
-   "why": "card"
+   "volume": 0.9,
+   "why": "chu phoi"
+  },
+  {
+   "atMs": 89700,
+   "sfx": "pack/tt-select",
+   "volume": 0.9,
+   "why": "chu phoi"
   },
   {
    "atMs": 93000,
@@ -619,28 +573,40 @@
    "why": "punch"
   },
   {
-   "atMs": 120900,
-   "sfx": "pack/tt-select",
-   "volume": 0.85,
-   "why": "card"
+   "atMs": 120700,
+   "sfx": "pack/tt-cyber",
+   "volume": 0.9,
+   "why": "chu phoi"
   },
   {
-   "atMs": 121700,
+   "atMs": 121000,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
-   "why": "card"
+   "volume": 0.9,
+   "why": "chu phoi"
   },
   {
-   "atMs": 122400,
+   "atMs": 121800,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
-   "why": "card"
+   "volume": 0.9,
+   "why": "chu phoi"
   },
   {
-   "atMs": 123500,
+   "atMs": 122500,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
-   "why": "card"
+   "volume": 0.9,
+   "why": "chu phoi"
+  },
+  {
+   "atMs": 123100,
+   "sfx": "pack/tt-select",
+   "volume": 0.9,
+   "why": "chu phoi"
+  },
+  {
+   "atMs": 123600,
+   "sfx": "pack/tt-select",
+   "volume": 0.9,
+   "why": "chu phoi"
   },
   {
    "atMs": 125900,
@@ -880,6 +846,58 @@
    "width": 1000
   },
   {
+   "type": "mind",
+   "startMs": 87200,
+   "endMs": 91200,
+   "center": "Tiện ích lân cận",
+   "y": 1350,
+   "why": "lien ket tien ich -> so do",
+   "nodes": [
+    {
+     "text": "Bệnh viện",
+     "at": 0.5
+    },
+    {
+     "text": "Đại học",
+     "at": 1.6
+    },
+    {
+     "text": "TT hành chính",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "type": "mind",
+   "startMs": 120700,
+   "endMs": 125000,
+   "center": "30 tiện ích",
+   "y": 1400,
+   "why": "tien ich noi khu -> so do",
+   "nodes": [
+    {
+     "text": "Trường học",
+     "at": 0.2
+    },
+    {
+     "text": "Bệnh viện",
+     "at": 1
+    },
+    {
+     "text": "Sân chơi",
+     "at": 1.7
+    },
+    {
+     "text": "Bể bơi",
+     "at": 2.3
+    },
+    {
+     "text": "Pickleball",
+     "at": 2.8
+    }
+   ]
+  },
+  {
    "type": "huy",
    "startMs": 400,
    "endMs": 4200,
@@ -949,10 +967,11 @@
    "endMs": 33500,
    "main": "VINHOMES",
    "script": "chủ đầu tư",
-   "y": 1130,
+   "y": 1110,
    "mainAt": 2.1,
    "scriptAt": 0.6,
-   "why": "chu dau tu"
+   "why": "chu dau tu",
+   "font": "wide"
   },
   {
    "type": "cond",
@@ -960,10 +979,12 @@
    "endMs": 73400,
    "main": "TẦNG TRỆT",
    "script": "kinh doanh",
-   "y": 1130,
+   "y": 1110,
    "mainAt": 0,
    "scriptAt": 1.7,
-   "why": "cong nang tang 1"
+   "why": "cong nang tang 1",
+   "font": "slant",
+   "scriptPos": "above"
   },
   {
    "type": "cond",
@@ -971,10 +992,11 @@
    "endMs": 76300,
    "main": "3 TẦNG TRÊN",
    "script": "không gian sống",
-   "y": 1130,
+   "y": 1110,
    "mainAt": 0.1,
    "scriptAt": 0.9,
-   "why": "cong nang tang tren"
+   "why": "cong nang tang tren",
+   "font": "tall"
   },
   {
    "type": "huy",
@@ -1171,10 +1193,11 @@
    "endMs": 30000,
    "main": "303 CĂN",
    "script": "Bộ sưu tập",
-   "y": 1130,
+   "y": 1110,
    "mainAt": 0.8,
    "scriptAt": 0.2,
-   "why": "cau dat tren canh tram"
+   "why": "cau dat tren canh tram",
+   "font": "tall"
   },
   {
    "type": "huy",
@@ -1253,10 +1276,11 @@
    "endMs": 80300,
    "main": "AN CƯ + KINH DOANH",
    "script": "1 căn nhà, 2 giá trị",
-   "y": 1130,
+   "y": 1110,
    "mainAt": 2,
    "scriptAt": 0.1,
-   "why": "loi ich cot loi"
+   "why": "loi ich cot loi",
+   "font": "impact"
   },
   {
    "type": "huy",

@@ -14,17 +14,17 @@ const items = [
   sp(4.3, 7.2, "Dùng voucher", "30%", 4.75, { why: "so chot -> chuyen gia" }),
   it("list", 34.4, 40.7, { title: "Mốc dự án", titleAt: 0, layout: "stack", y: 0.62, items: [{ text: "Khởi công 12/2025", at: 0.4 }, { text: "Ra mắt 18/11", at: 4.9 }], why: "thong so -> danh sach" }),
   it("list", 63.4, 69.3, { title: "Mỗi căn liền kề", titleAt: 0, layout: "stack", y: 0.62, items: [{ text: "Cao 4 tầng", at: 0.2 }, { text: "Sàn 233 m²", at: 2.0 }, { text: "Đất 70 m²", at: 4.3 }], why: "thong so -> danh sach" }),
-  it("list", 87.2, 91.2, { title: "Tiện ích lân cận", titleAt: 0, layout: "stack", y: 0.62, items: [{ text: "Bệnh viện", at: 0.5 }, { text: "Đại học", at: 1.6 }, { text: "Trung tâm hành chính", at: 2.4 }], why: "liet ke" }),
   sp(109.6, 112.6, "Nguồn khách dồi dào", "10.000+ CƯ DÂN", 110.6, { why: "so chot" }),
   sp(117.3, 120.6, "Chuẩn sống Vinhomes", "30 TIỆN ÍCH", 119.4, { why: "so chot" }),
-  it("list", 120.7, 125.0, { title: "Tiện ích nội khu", titleAt: 0, layout: "stack", y: 0.62, items: [{ text: "Trường học", at: 0.2 }, { text: "Bệnh viện", at: 1.0 }, { text: "Sân chơi · Bể bơi", at: 1.7 }, { text: "Sân pickleball", at: 2.8 }], why: "liet ke tien ich" }),
   sp(131.1, 133.4, "Tài chính từ", "4,5 – 10 TỶ", 131.6, { why: "so chot" }),
 ];
 
 // khoi huyvid: w(chu, kieu, mau, xuong dong, giay noi tuyet doi) -> at tuong doi
 const W = (text, kind, color, br, t, size) => ({ text, kind, color, br, t, ...(size ? { size } : {}) });
 const huy = (a, b, x, y, align, ws, why, o = {}) => ({ type: "huy", startMs: ms(a), endMs: ms(b), x, y, align, why, words: ws.map(({ t, ...r }) => ({ ...r, at: +Math.max(0, t - a).toFixed(2), ...(o.soft ? { dur: 0.5 } : {}) })), ...o });
-const cond = (a, b, main, script, mainT, scriptT, why) => ({ type: "cond", startMs: ms(a), endMs: ms(b), main, script, y: 1130, mainAt: +(mainT - a).toFixed(2), scriptAt: +(scriptT - a).toFixed(2), why });
+const cond = (a, b, main, script, mainT, scriptT, why, o = {}) => ({ type: "cond", startMs: ms(a), endMs: ms(b), main, script, y: 1110, mainAt: +(mainT - a).toFixed(2), scriptAt: +(scriptT - a).toFixed(2), why, ...o });
+// so do tu duy (tien ich): o trung tam + cac nhanh hien theo loi noi
+const mind = (a, b, center, nodes, y, why) => ({ type: "mind", startMs: ms(a), endMs: ms(b), center, y, why, nodes: nodes.map(([text, t]) => ({ text, at: +(t - a).toFixed(2) })) });
 // DOAN KE VE PHO HIEN (0:40-0:54): 4 khoi chu, tung tu troi len nhe nhang (dur 0.5s), dat duoi khung anh
 const soft = { soft: true, width: 1000 };
 const phoHien = [
@@ -35,20 +35,22 @@ const phoHien = [
 ];
 const mix = [
   ...phoHien,
+  mind(87.2, 91.2, "Tiện ích lân cận", [["Bệnh viện", 87.7], ["Đại học", 88.8], ["TT hành chính", 89.6]], 1350, "lien ket tien ich -> so do"),
+  mind(120.7, 125.0, "30 tiện ích", [["Trường học", 120.9], ["Bệnh viện", 121.7], ["Sân chơi", 122.4], ["Bể bơi", 123.0], ["Pickleball", 123.5]], 1400, "tien ich noi khu -> so do"),
   huy(0.4, 4.2, 540, 60, "center", [W("đây là dự án", "lead", "white", false, 0.4), W("cuối cùng", "serif", "orange", true, 0.9), W("của chủ đầu tư Vinhomes", "small", "white", true, 1.7)], "hook, mat can - chu tren tran"),
   huy(6.3, 9.2, 540, 90, "center", [W("đón đầu hơn", "lead", "white", false, 6.3), W("10 vạn", "serif", "orange", true, 7.3), W("cư dân", "bold", "white", true, 7.8)], "quy mo"),
-  cond(30.1, 33.5, "VINHOMES", "chủ đầu tư", 32.2, 30.7, "chu dau tu"),
-  cond(69.4, 73.4, "TẦNG TRỆT", "kinh doanh", 69.4, 71.1, "cong nang tang 1"),
-  cond(73.5, 76.3, "3 TẦNG TRÊN", "không gian sống", 73.6, 74.4, "cong nang tang tren"),
+  cond(30.1, 33.5, "VINHOMES", "chủ đầu tư", 32.2, 30.7, "chu dau tu", { font: "wide" }),
+  cond(69.4, 73.4, "TẦNG TRỆT", "kinh doanh", 69.4, 71.1, "cong nang tang 1", { font: "slant", scriptPos: "above" }),
+  cond(73.5, 76.3, "3 TẦNG TRÊN", "không gian sống", 73.6, 74.4, "cong nang tang tren", { font: "tall" }),
   huy(96.7, 100.4, 540, 70, "center", [W("bình thường", "small", "white", false, 96.7), W("khách mua", "lead", "white", true, 97.9), W("liền kề", "serif", "orange", true, 98.3), W("luôn hỏi", "small", "white", true, 100.3)], "dan cau hoi"),
   huy(107.2, 109.5, 540, 70, "center", [W("với", "small", "white", false, 107.2), W("4.400", "serif", "orange", true, 107.5), W("căn nhà ở xã hội", "bold", "white", true, 108.4)], "nguon cau"),
   huy(112.7, 115.5, 540, 70, "center", [W("nguồn khách", "lead", "white", false, 112.7), W("dồi dào", "serif", "orange", true, 113.3), W("cho anh chị kinh doanh", "small", "white", true, 114.0)], "loi ich"),
   huy(125.1, 131.0, 540, 120, "center", [W("em Sơn nhắc lại", "small", "white", false, 125.9), W("anh chị đang có", "lead", "white", true, 128.2), W("voucher", "serif", "orange", true, 129.1, 195), W("30%", "bold", "orange", false, 129.1)], "goi dung doi tuong"),
   huy(9.4, 11.4, 70, 110, "left", [W("đến với", "lead", "white", false, 9.4), W("Happy Home", "bold", "white", true, 9.6), W("Phố Hiến", "bold", "orange", false, 9.85), W("cùng em Sơn", "small", "white", true, 10.3), W("khám phá", "serif", "orange", true, 10.9)], "ten du an, co mat"),
-  cond(26.8, 30.0, "303 CĂN", "Bộ sưu tập", 27.6, 27.0, "cau dat tren canh tram"),
+  cond(26.8, 30.0, "303 CĂN", "Bộ sưu tập", 27.6, 27.0, "cau dat tren canh tram", { font: "tall" }),
   huy(55.6, 59.5, 540, 120, "center", [W("toàn bộ dự án", "lead", "white", false, 55.6), W("31 hecta", "serif", "orange", true, 56.0), W("trong đó", "small", "white", true, 56.9), W("4.400 căn NOXH", "bold", "white", false, 57.5)], "so lieu, co mat"),
   huy(59.6, 62.3, 540, 120, "center", [W("nhưng đặc biệt chỉ có", "lead", "white", false, 59.6), W("303 căn", "serif", "orange", true, 61.0), W("liền kề", "bold", "white", true, 61.7)], "khan hiem"),
-  cond(76.4, 80.3, "AN CƯ + KINH DOANH", "1 căn nhà, 2 giá trị", 78.4, 76.5, "loi ich cot loi"),
+  cond(76.4, 80.3, "AN CƯ + KINH DOANH", "1 căn nhà, 2 giá trị", 78.4, 76.5, "loi ich cot loi", { font: "impact" }),
   huy(82.3, 86.4, 540, 130, "center", [W("kết nối", "lead", "white", false, 82.4), W("TP Hưng Yên", "bold", "white", false, 83.0), W("chỉ", "small", "white", true, 83.8), W("10 phút", "serif", "orange", false, 84.5)], "vi tri"),
   huy(93.0, 96.6, 540, 130, "center", [W("cạnh dự án", "lead", "white", false, 93.0), W("sẽ có 2 phân khu", "small", "white", true, 93.4), W("Học viện", "serif", "orange", true, 94.6), W("An Ninh", "bold", "white", true, 95.2)], "diem cong"),
   huy(100.5, 103.9, 540, 70, "center", [W("ai sẽ là", "lead", "white", false, 100.9), W("khách mua?", "serif", "orange", true, 101.4)], "cau hoi"),
@@ -59,6 +61,7 @@ const mix = [
 const subs = { y: 0, items: [] }; // [12/2026] bo phu de go phim -> khoi chu nhe nhang (pho)
 const mixSfx = mix.filter((m) => !m.soft).flatMap((m) => {
   const a = m.startMs / 1000;
+  if (m.type === "mind") return [[a, "pack/tt-cyber"], ...m.nodes.map((nd) => [a + nd.at + 0.1, "pack/tt-select"])];
   if (m.type === "cond") return [[a + m.scriptAt, "pack/tt-bubble"], [a + m.mainAt, "pack/tt-cyber"]]; // SFX bo TikTok tongkronganclipper
   const key = m.words.find((w) => w.kind === "serif");
   return [[a + m.words[0].at, "pack/tt-select"], ...(key ? [[a + key.at, "pack/tt-cyber"]] : [])];

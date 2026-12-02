@@ -37,6 +37,9 @@ import "@fontsource/be-vietnam-pro/600.css";
 import "@fontsource/barlow-condensed/900-italic.css";
 import "@fontsource/barlow-condensed/900.css";
 import "@fontsource/dancing-script/700.css";
+import "@fontsource/ms-madi/400.css";
+import "@fontsource/oswald/600.css";
+import "@fontsource/playfair-display/400.css";
 import "@fontsource/phudu/900.css";
 
 export const FONTS = {
@@ -91,6 +94,9 @@ const SPECS: Array<[number, string, string?]> = [
   [900, "Barlow Condensed", "italic"],
   [900, "Barlow Condensed"],
   [700, "Dancing Script"],
+  [400, "Ms Madi"],
+  [600, "Oswald"],
+  [400, "Playfair Display"],
   [700, "Playfair Display", "italic"],
   [800, "Playfair Display", "italic"],
   [400, "Be Vietnam Pro"],

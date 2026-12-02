@@ -15,3 +15,6 @@ styles/text-presets/source-zip/
 public/fonts/1FTV-*
 # bo SFX trich tu video TikTok nguoi dung gui (ban quyen cua tac gia bo SFX) - khong dua len Git
 public/sfx/pack/
+
+# bo tieng phim Mixkit du phong (khong len Git, giong public/sfx/pack/)
+public/sfx/pack-mixkit/

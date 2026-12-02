@@ -5,6 +5,7 @@ Người dùng điều khiển từ iPhone/iPad bằng tiếng Việt. Trả l�
 ## Yêu cầu cố định của người dùng (bắt buộc áp dụng)
 - **Không xuất bản "chạy chữ từng chữ"** (`WordByWord`) trừ khi người dùng yêu cầu; chỉ xuất bản thường.
 - Chữ hiệu ứng phải giống mẫu CapCut: đủ độ bóng/phát sáng, chuyển động mượt (có vào + thoát), **sound effect phải nghe rõ** trên giọng nói (kiểm bằng đo năng lượng cao tần quanh mốc SFX).
+- **Khi nhân vật đang nói trong khung: chữ/hiệu ứng không được đè lên mặt.** Đặt chữ ở vùng ngực/dưới hoặc vùng trời trống; kiểm bằng ảnh tĩnh tại mọi mốc chữ có mặt người (tính cả punch-in phóng to).
 - Gửi bản xem nhanh (~60 MB) qua SendUserFile; bản đầy đủ để trong `out/`.
 - Không sửa/xóa file gốc; video gốc/mẫu không đưa lên Git.
 

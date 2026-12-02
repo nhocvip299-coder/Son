@@ -76,6 +76,9 @@ const REMAP = { "pack/correct-jewel": "pack/tt-cyber", "pack/pop-bells-sang": "p
 // canh giai thich voucher (b-roll "hhVoucher" 15.2s): SFX theo nhip
 const sceneSfx = [[16.2, "pack/tt-select"], [19.85, "pack/tt-cyber"], [21.8, "pack/tt-select"], [22.8, "pack/tt-clock"], [25.1, "pack/tt-select"]].map(([t, n]) => ({ atMs: ms(t), sfx: n, volume: 1, why: "canh voucher" }));
 const sfx = [...autoSfx({ items, segments: [] }).map((c) => ({ ...c, sfx: REMAP[c.sfx] ?? c.sfx })), ...sceneSfx, ...mixSfx].sort((a, b) => a.atMs - b.atMs);
+// [NGUOI DUNG 12/2026] SFX hoi to -> giam ~6 dB toan bo (x0.5), tieng phim go 0.45 -> 0.3
+for (const c of sfx) c.volume = +((c.volume ?? 1) * 0.5).toFixed(2);
+REVEAL.keyVolume = 0.3;
 fs.writeFileSync(new URL("./ref-layer.json", import.meta.url), JSON.stringify({ items, sfx, reveal: REVEAL, mix, subs }, null, 1));
 const missing = [...new Set([...sfx.map((c) => c.sfx), ...REVEAL.keyFiles])].filter((n) => !fs.existsSync(`public/sfx/${n}.wav`));
 console.log(`ref-layer: ${items.length} khoi chu, ${sfx.length} SFX${missing.length ? ` | THIEU ${missing.length} file SFX pack` : ""}`);

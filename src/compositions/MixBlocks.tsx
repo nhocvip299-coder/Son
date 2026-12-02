@@ -75,39 +75,45 @@ const Cond: React.FC<{ b: Extract<MixBlock, { type: "cond" }> }> = ({ b }) => {
   );
 };
 
-/** So do tu duy: o trung tam + nhanh ve dan ra tung o (tien ich) theo loi noi */
+/** So do tu duy SANG: nen lam mo toan khung + o kinh vien vang manh, duong noi vang ve dan */
+const GOLD = "#D9B66A";
 const Mind: React.FC<{ b: Extract<MixBlock, { type: "mind" }> }> = ({ b }) => {
   const f = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const t = f / fps;
-  const cy = b.y;
-  const c = interpolate(t, [0, 0.35], [0, 1], { ...C, easing: Easing.out(Easing.back(1.6)) });
+  const { fps, durationInFrames } = useVideoConfig();
+  const t = f / fps, D = durationInFrames / fps;
+  const bg = interpolate(t, [0, 0.4, D - 0.3, D], [0, 1, 1, 0], C);
+  const cy = 960;
+  const c = interpolate(t, [0.15, 0.55], [0, 1], { ...C, easing: Easing.out(Easing.cubic) });
   const n = b.nodes.length;
   const pos = (i: number) => {
-    const ang = (-150 + (i * 300) / Math.max(1, n - 1)) * (Math.PI / 180); // quat tron quanh tam
-    const rx = 360, ry = 210;
-    return [540 + Math.cos(ang + Math.PI / 2) * rx * (i % 2 ? 1 : 0.95), cy + Math.sin(ang + Math.PI / 2) * ry] as const;
+    const ang = (-90 + (i * 360) / n) * (Math.PI / 180);
+    return [540 + Math.cos(ang) * 330, cy + Math.sin(ang) * 380] as const;
   };
   return (
     <AbsoluteFill>
-      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+      {/* nen mo: lam mo toan bo video phia sau + lop toi am */}
+      <AbsoluteFill style={{ opacity: bg, backdropFilter: `blur(${bg * 22}px) saturate(0.8)`, WebkitBackdropFilter: `blur(${bg * 22}px)`, background: "radial-gradient(ellipse at center, rgba(14,18,26,0.45) 0%, rgba(8,10,16,0.72) 75%)" }} />
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: bg }}>
+        <circle cx={540} cy={cy} r={260 + c * 30} fill="none" stroke="rgba(217,182,106,0.18)" strokeWidth={1.5} />
         {b.nodes.map((nd, i) => {
           const [x, y] = pos(i);
-          const d = interpolate(t, [nd.at - 0.15, nd.at + 0.25], [0, 1], { ...C, easing: Easing.out(Easing.cubic) });
-          return <line key={i} x1={540} y1={cy} x2={540 + (x - 540) * d} y2={cy + (y - cy) * d} stroke="rgba(255,255,255,0.85)" strokeWidth={4} strokeDasharray="10 8" style={{ filter: "drop-shadow(0 0 6px rgba(43,200,255,0.8))" }} />;
+          const d = interpolate(t, [nd.at - 0.2, nd.at + 0.3], [0, 1], { ...C, easing: Easing.inOut(Easing.cubic) });
+          return <line key={i} x1={540} y1={cy} x2={540 + (x - 540) * d} y2={cy + (y - cy) * d} stroke={GOLD} strokeWidth={2.5} strokeLinecap="round" style={{ filter: "drop-shadow(0 0 6px rgba(217,182,106,0.7))" }} />;
         })}
       </svg>
       {b.nodes.map((nd, i) => {
         const [x, y] = pos(i);
-        const p = interpolate(t, [nd.at + 0.1, nd.at + 0.4], [0, 1], { ...C, easing: Easing.out(Easing.back(1.8)) });
+        const p = interpolate(t, [nd.at + 0.15, nd.at + 0.55], [0, 1], { ...C, easing: Easing.out(Easing.cubic) });
         return (
-          <div key={i} style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", scale: String(p), opacity: Math.min(1, p * 1.5), padding: "14px 26px", borderRadius: 22, background: "rgba(12,28,48,0.62)", border: "2px solid rgba(120,220,255,0.75)", boxShadow: "0 0 18px rgba(43,200,255,0.45), 0 8px 18px rgba(0,0,0,0.4)", backdropFilter: "blur(6px)", fontFamily: "'Phudu'", fontWeight: 800, fontSize: 44, color: "#fff", whiteSpace: "nowrap" }}>
-            {nd.text}
+          <div key={i} style={{ position: "absolute", left: x, top: y, translate: `-50% calc(-50% + ${(1 - p) * 24}px)`, opacity: p, filter: `blur(${(1 - p) * 6}px)`, padding: "18px 30px", borderRadius: 18, background: "rgba(255,255,255,0.08)", border: `1.5px solid rgba(217,182,106,0.8)`, boxShadow: "0 10px 30px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.15)", backdropFilter: "blur(8px)", textAlign: "center", whiteSpace: "nowrap" }}>
+            <div style={{ fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 700, fontSize: 30, color: GOLD, lineHeight: 1 }}>{String(i + 1).padStart(2, "0")}</div>
+            <div style={{ fontFamily: "'Be Vietnam Pro'", fontWeight: 600, fontSize: 46, color: "#F5F1E8", marginTop: 6 }}>{nd.text}</div>
           </div>
         );
       })}
-      <div style={{ position: "absolute", left: 540, top: cy, translate: "-50% -50%", scale: String(c), padding: "18px 34px", borderRadius: 999, backgroundImage: BLUE, boxShadow: "0 0 30px rgba(43,200,255,0.7), 0 10px 22px rgba(0,0,0,0.45)", fontFamily: "'Phudu'", fontWeight: 900, fontSize: 52, color: "#fff", whiteSpace: "nowrap", textShadow: "0 2px 6px rgba(0,0,0,0.45)" }}>
-        {b.center}
+      <div style={{ position: "absolute", left: 540, top: cy, translate: "-50% -50%", opacity: c, scale: String(0.9 + 0.1 * c), width: 360, height: 360, borderRadius: "50%", border: `2px solid ${GOLD}`, background: "radial-gradient(circle, rgba(217,182,106,0.22) 0%, rgba(20,24,32,0.75) 70%)", boxShadow: "0 0 40px rgba(217,182,106,0.35)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center" }}>
+        <div style={{ fontFamily: "'Be Vietnam Pro'", fontWeight: 400, fontSize: 30, letterSpacing: 6, color: "rgba(245,241,232,0.8)" }}>HAPPY HOME</div>
+        <div style={{ fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 800, fontSize: 66, color: GOLD, lineHeight: 1.1, padding: "0 20px" }}>{b.center}</div>
       </div>
     </AbsoluteFill>
   );

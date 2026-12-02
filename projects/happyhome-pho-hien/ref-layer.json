@@ -89,578 +89,578 @@
   {
    "atMs": 400,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 900,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 1700,
    "sfx": "pack/ty1",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 4993,
    "sfx": "pack/tt-cyber",
-   "volume": 1,
+   "volume": 0.5,
    "why": "punch"
   },
   {
    "atMs": 6300,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 7300,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 7800,
    "sfx": "pack/ty6",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 9400,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 9600,
    "sfx": "pack/ty15",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 9850,
    "sfx": "pack/ty16",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 10300,
    "sfx": "pack/ty1",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 10900,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 16200,
    "sfx": "pack/tt-select",
-   "volume": 1,
+   "volume": 0.5,
    "why": "canh voucher"
   },
   {
    "atMs": 19850,
    "sfx": "pack/tt-cyber",
-   "volume": 1,
+   "volume": 0.5,
    "why": "canh voucher"
   },
   {
    "atMs": 21800,
    "sfx": "pack/tt-select",
-   "volume": 1,
+   "volume": 0.5,
    "why": "canh voucher"
   },
   {
    "atMs": 22800,
    "sfx": "pack/tt-clock",
-   "volume": 1,
+   "volume": 0.5,
    "why": "canh voucher"
   },
   {
    "atMs": 25100,
    "sfx": "pack/tt-select",
-   "volume": 1,
+   "volume": 0.5,
    "why": "canh voucher"
   },
   {
    "atMs": 27000,
    "sfx": "pack/tt-bubble",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 27600,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 30700,
    "sfx": "pack/tt-bubble",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 32200,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 34800,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
+   "volume": 0.42,
    "why": "card"
   },
   {
    "atMs": 39300,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
+   "volume": 0.42,
    "why": "card"
   },
   {
    "atMs": 40800,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 41850,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 42830,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 43960,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 44940,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 45910,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 47060,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 47760,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 48420,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 49260,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 50740,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 51950,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 52800,
    "sfx": "pack/tt-select",
-   "volume": 0.55,
+   "volume": 0.28,
    "why": "pho hien nhe"
   },
   {
    "atMs": 55600,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 56000,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 56900,
    "sfx": "pack/ty4",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 57500,
    "sfx": "pack/ty5",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 59600,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 61000,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 61700,
    "sfx": "pack/ty9",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 63600,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
+   "volume": 0.42,
    "why": "card"
   },
   {
    "atMs": 65400,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
+   "volume": 0.42,
    "why": "card"
   },
   {
    "atMs": 67700,
    "sfx": "pack/tt-select",
-   "volume": 0.85,
+   "volume": 0.42,
    "why": "card"
   },
   {
    "atMs": 69400,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 71100,
    "sfx": "pack/tt-bubble",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 73600,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 74400,
    "sfx": "pack/tt-bubble",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 76500,
    "sfx": "pack/tt-bubble",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 78400,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 82400,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 83000,
    "sfx": "pack/ty14",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 83800,
    "sfx": "pack/ty15",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 84500,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 87200,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 87800,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 88900,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 89700,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 93000,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 93400,
    "sfx": "pack/ty3",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 94600,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 95200,
    "sfx": "pack/ty4",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 96700,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 97900,
    "sfx": "pack/ty11",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 98300,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 100300,
    "sfx": "pack/ty12",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 100900,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 101400,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 104200,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 104700,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 105000,
    "sfx": "pack/ty13",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 107200,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 107500,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 108400,
    "sfx": "pack/ty16",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 110665,
    "sfx": "pack/tt-cyber",
-   "volume": 1,
+   "volume": 0.5,
    "why": "punch"
   },
   {
    "atMs": 112700,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 113300,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 114000,
    "sfx": "pack/ty5",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 119400,
    "sfx": "pack/tt-cyber",
-   "volume": 1,
+   "volume": 0.5,
    "why": "punch"
   },
   {
    "atMs": 120700,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 121000,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 121800,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 122500,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 123100,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 123600,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 125900,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 128200,
    "sfx": "pack/ty10",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 129100,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 129100,
    "sfx": "pack/ty11",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 131820,
    "sfx": "pack/tt-cyber",
-   "volume": 1,
+   "volume": 0.5,
    "why": "punch"
   },
   {
    "atMs": 134100,
    "sfx": "pack/tt-select",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 135300,
    "sfx": "pack/tt-cyber",
-   "volume": 0.9,
+   "volume": 0.45,
    "why": "chu phoi"
   },
   {
    "atMs": 135600,
    "sfx": "pack/ty2",
-   "volume": 0.6,
+   "volume": 0.3,
    "why": "phim moi tu"
   }
  ],
  "reveal": {
   "mode": "type",
   "cps": 22,
-  "keyVolume": 0.45,
+  "keyVolume": 0.3,
   "keyFiles": [
    "pack/ty1",
    "pack/ty2",

@@ -14,8 +14,6 @@ const items = [
   sp(4.3, 7.2, "Dùng voucher", "30%", 4.75, { why: "moc cau: uu dai" }),
   sp(9.2, 11.4, "Cùng em Sơn khám phá", "HAPPY HOME PHỐ HIẾN", 9.6, { why: "ten du an" }),
   // --- canh tram kin
-  sp(20.3, 22.7, "Thanh toán tới", "30% GIÁ TRỊ", 21.2, { why: "so lieu then chot cua voucher" }),
-  it("warning", 23.6, 26.5, { head: "CHỈ TRONG THÁNG 12", color: "yellow", why: "han dung -> canh bao vang" }),
   sp(26.8, 30.0, "Bộ sưu tập", "303 NHÀ PHỐ", 27.6, { why: "san pham" }),
   it("list", 34.4, 40.7, { title: "Mốc dự án", titleAt: 0, layout: "stack", y: 0.62, items: [{ text: "Khởi công 12/2025", at: 0.4 }, { text: "Ra mắt 18/11", at: 4.9 }], why: "2 moc thoi gian -> danh sach duoi anh" }),
   sp(41.5, 44.2, "Thứ nhất Kinh Kỳ", "THỨ NHÌ PHỐ HIẾN", 42.8, { why: "cau ca dao = dinh cam xuc" }),
@@ -36,7 +34,9 @@ const items = [
 
 // [NGUOI DUNG 12/2026] SFX lay tu video TikTok @tongkronganclipper.br (bo SFX sach): Cyber/Select/Keyboard/Text bubble/Clock
 const REMAP = { "pack/correct-jewel": "pack/tt-cyber", "pack/pop-bells-sang": "pack/tt-select", "pack/ui-notification": "pack/tt-bubble", "pack/ui-error": "pack/tt-clock" };
-const sfx = autoSfx({ items, segments: [] }).map((c) => ({ ...c, sfx: REMAP[c.sfx] ?? c.sfx }));
+// canh giai thich voucher (b-roll "hhVoucher" 15.2s): SFX theo nhip
+const sceneSfx = [[16.2, "pack/tt-select"], [19.85, "pack/tt-cyber"], [21.8, "pack/tt-select"], [22.8, "pack/tt-clock"], [25.1, "pack/tt-select"]].map(([t, n]) => ({ atMs: ms(t), sfx: n, volume: 1, why: "canh voucher" }));
+const sfx = [...autoSfx({ items, segments: [] }).map((c) => ({ ...c, sfx: REMAP[c.sfx] ?? c.sfx })), ...sceneSfx].sort((a, b) => a.atMs - b.atMs);
 fs.writeFileSync(new URL("./ref-layer.json", import.meta.url), JSON.stringify({ items, sfx, reveal: REVEAL }, null, 1));
 const missing = [...new Set([...sfx.map((c) => c.sfx), ...REVEAL.keyFiles])].filter((n) => !fs.existsSync(`public/sfx/${n}.wav`));
 console.log(`ref-layer: ${items.length} khoi chu, ${sfx.length} SFX${missing.length ? ` | THIEU ${missing.length} file SFX pack` : ""}`);

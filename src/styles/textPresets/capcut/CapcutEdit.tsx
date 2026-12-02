@@ -6,6 +6,7 @@ import { CC_PRESETS, CapcutPreset, type CcFit } from "./CapcutPreset";
 import { WordByWord, type WbwWord } from "./WordByWord";
 import { renderItem, refLabel, type RefItem } from "../../refEdit/RefEdit";
 import { RevealCtx } from "../../refEdit/components";
+import { IllustratedScene } from "../../refEdit/scenes";
 
 /** Dung video BDS: cat canh theo plan + chen preset CapCut tai cac moc loi noi. */
 export type CcEditPlan = {
@@ -32,7 +33,9 @@ export type CcEditPlan = {
  */
 export type CcBroll = {
   src: string;
-  kind: "pan" | "fit" | "video" | "videofit";
+  kind: "pan" | "fit" | "video" | "videofit" | "scene";
+  name?: string; // canh minh hoa (scenes.tsx) khi kind = "scene"
+  cues?: Record<string, number>;
   startMs: number;
   durationMs: number;
   from?: number;
@@ -81,6 +84,13 @@ const BrollShot: React.FC<{ b: CcBroll; dur: number; joinPrev?: boolean; joinNex
         <AbsoluteFill style={{ scale: z }}>
           <Video src={staticFile(b.src)} trimBefore={Math.round(((b.srcStartMs ?? 0) / 1000) * fps)} muted objectFit="cover" style={{ width: "100%", height: "100%" }} />
         </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
+  if (b.kind === "scene") {
+    return (
+      <AbsoluteFill style={{ opacity: joinPrev ? 1 : Math.min(inP * 1.6, 1) }}>
+        <IllustratedScene name={b.name ?? ""} cues={b.cues} />
       </AbsoluteFill>
     );
   }

@@ -1467,3 +1467,78 @@ export const IllustratedScene: React.FC<{ name: string; cues?: Cues }> = ({ name
     </AbsoluteFill>
   );
 };
+
+// ================= [AI] Happy Home Pho Hien: GIAI THICH VOUCHER 30% (3 nhip theo loi noi) =================
+// cues: what (voucher dac quyen), pay (thanh toan toi 30%), rest (phan con lai 70%), deadline (han thang 12), stamp
+const HhVoucher: React.FC<{ c: Cues }> = ({ c }) => {
+  const { t } = useSec();
+  const pop = usePop();
+  const v = pop(c.what);
+  const sweep = interpolate(t, [c.what + 0.3, c.what + 1.1], [-0.3, 1.3], C);
+  // nhip 2: thanh gia tri can nha + voucher phu 30%
+  const bar = lin(t, c.pay - 0.2, 0.5);
+  const fill = lin(t, c.pay + 0.35, 0.7);
+  const rest = pop(c.rest);
+  // nhip 3: lich + dong ho
+  const cal = pop(c.deadline);
+  const ang = Math.max(0, t - c.deadline) * 260;
+  const phase2 = interpolate(t, [c.pay - 0.4, c.pay], [0, 1], C);
+  const phase3 = interpolate(t, [c.deadline - 0.4, c.deadline], [0, 1], C);
+  const vy = interpolate(phase2, [0, 1], [700, 470]) - phase3 * 40;
+  const vs = interpolate(phase2, [0, 1], [1, 0.62]);
+  const BX = 120, BW = 840, BY = 800;
+  return (
+    <>
+      {/* the voucher */}
+      <div style={{ position: "absolute", left: interpolate(phase3, [0, 1], [540, 330]), top: vy, translate: "-50% -50%", scale: String(v * vs), rotate: `${interpolate(v, [0, 1], [-14, -4])}deg`, width: 640, height: 330, borderRadius: 30, overflow: "hidden", background: "linear-gradient(135deg,#B4533A 0%,#8E3B28 60%,#6E2C1E 100%)", border: "5px dashed #E9E2D6", boxShadow: "0 24px 50px rgba(0,0,0,0.35)", textAlign: "center", color: "#fff", fontFamily: RT.font.punch }}>
+        <div style={{ marginTop: 34, fontSize: 40, fontWeight: 800, letterSpacing: 6, color: "#F3DDB0" }}>VOUCHER ĐẶC QUYỀN</div>
+        <div style={{ fontSize: 150, fontWeight: 900, lineHeight: 1 }}>30%</div>
+        <div style={{ fontSize: 34, fontWeight: 700, color: "#F3DDB0" }}>Sở hữu nhà Vinhomes</div>
+        <div style={{ position: "absolute", top: 0, bottom: 0, width: 140, left: `${sweep * 100}%`, translate: "-50% 0", background: "linear-gradient(90deg,transparent,rgba(255,255,255,0.55),transparent)", rotate: "15deg", scale: "1 1.6" }} />
+      </div>
+      {/* thanh gia tri can nha 100% -> voucher tra toi 30% */}
+      <div style={{ opacity: bar * (1 - phase3) }}>
+        <div style={{ position: "absolute", left: 540, top: BY - 70, translate: "-50% -50%", fontFamily: RT.font.punch, fontWeight: 800, fontSize: 44, color: "#2F3B47" }}>Giá trị căn nhà = 100%</div>
+        <div style={{ position: "absolute", left: BX, top: BY, width: BW * bar, height: 110, borderRadius: 22, background: "#8FA3A6", overflow: "hidden", boxShadow: "inset 0 -6px 0 rgba(0,0,0,0.12)" }}>
+          <div style={{ width: BW * 0.3 * fill, height: "100%", background: "linear-gradient(180deg,#D9B45E,#B88A2E)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: RT.font.punch, fontWeight: 900, fontSize: 58, color: "#fff" }}>{fill > 0.6 ? "30%" : ""}</div>
+        </div>
+        <div style={{ position: "absolute", left: BX + BW * 0.15, top: BY + 160, translate: "-50% -50%", opacity: fill, fontFamily: RT.font.punch, fontWeight: 800, fontSize: 36, color: "#8E3B28", textAlign: "center", lineHeight: 1.1 }}>Voucher<br />trả tới</div>
+        <div style={{ position: "absolute", left: BX + BW * 0.65, top: BY + 55, translate: "-50% -50%", scale: String(rest), fontFamily: RT.font.punch, fontWeight: 900, fontSize: 58, color: "#fff" }}>70%</div>
+        <div style={{ position: "absolute", left: BX + BW * 0.65, top: BY + 160, translate: "-50% -50%", opacity: rest, fontFamily: RT.font.punch, fontWeight: 800, fontSize: 36, color: "#2F3B47" }}>anh chị thanh toán</div>
+      </div>
+      {/* nhip 3: lich thang 12 + dong ho */}
+      <div style={{ position: "absolute", left: 760, top: 800, translate: "-50% -50%", scale: String(cal), width: 380, height: 400, borderRadius: 28, background: "#fff", border: "5px solid #2F3B47", boxShadow: "0 20px 40px rgba(0,0,0,0.3)", overflow: "hidden", textAlign: "center", fontFamily: RT.font.punch }}>
+        <div style={{ height: 100, background: "#A9503C", color: "#fff", fontWeight: 800, fontSize: 46, lineHeight: "100px" }}>THÁNG</div>
+        <div style={{ fontWeight: 900, fontSize: 210, color: "#2F3B47", lineHeight: 1.25 }}>12</div>
+      </div>
+      <div style={{ position: "absolute", left: 300, top: 860, translate: "-50% -50%", scale: String(cal), width: 230, height: 230, borderRadius: "50%", background: "#EFE8DC", border: "8px solid #2F3B47", boxShadow: "0 14px 30px rgba(0,0,0,0.3)" }}>
+        <div style={{ position: "absolute", left: "50%", top: "50%", width: 8, height: 80, background: "#2F3B47", borderRadius: 4, transformOrigin: "50% 100%", translate: "-50% -100%", rotate: `${ang / 12}deg` }} />
+        <div style={{ position: "absolute", left: "50%", top: "50%", width: 5, height: 100, background: "#B23A2A", borderRadius: 3, transformOrigin: "50% 100%", translate: "-50% -100%", rotate: `${ang}deg` }} />
+        <div style={{ position: "absolute", left: "50%", top: "50%", width: 22, height: 22, borderRadius: "50%", background: "#2F3B47", translate: "-50% -50%" }} />
+      </div>
+      <Stamp x={760} y={1010} text="HẠN CUỐI" at={c.stamp} size={70} />
+    </>
+  );
+};
+
+const HhVoucherSteps: React.FC<{ c: Cues }> = ({ c }) => {
+  const { t } = useSec();
+  const steps: Array<[string, number]> = [["Có voucher", c.what], ["Trừ tới 30%", c.pay], ["Dùng trong tháng 12", c.deadline]];
+  const cur = steps.reduce((a, s, i) => (t >= s[1] ? i : a), -1);
+  return (
+    <Panel title="Voucher 30% hoạt động thế nào?">
+      {steps.map(([txt, at], i) => {
+        const p = lin(t, at, 0.4);
+        const on = i === cur;
+        return (
+          <div key={i} style={{ position: "absolute", left: 210 + i * 330, top: LY + 175, translate: "-50% -50%", opacity: 0.35 + p * 0.65, scale: String(on ? 1.08 : 1), textAlign: "center" }}>
+            <div style={{ width: 74, height: 74, margin: "0 auto 14px", borderRadius: "50%", background: on ? GOLD : "rgba(233,226,214,0.25)", color: on ? "#1E2830" : INK, fontFamily: RT.font.punch, fontWeight: 900, fontSize: 42, lineHeight: "74px" }}>{i + 1}</div>
+            <div style={{ fontFamily: RT.font.punch, fontWeight: 800, fontSize: 34, color: on ? GOLD : INK, whiteSpace: "nowrap" }}>{txt}</div>
+          </div>
+        );
+      })}
+    </Panel>
+  );
+};
+Object.assign(SCENES, { hhVoucher: HhVoucher });
+Object.assign(LOWER, { hhVoucher: HhVoucherSteps });

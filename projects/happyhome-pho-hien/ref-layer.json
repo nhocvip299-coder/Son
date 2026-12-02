@@ -22,24 +22,6 @@
   },
   {
    "type": "setupPunch",
-   "startMs": 20300,
-   "endMs": 22700,
-   "setup": "Thanh toán tới",
-   "punch": "30% GIÁ TRỊ",
-   "setupAt": 0,
-   "punchAt": 0.9,
-   "why": "so lieu then chot cua voucher"
-  },
-  {
-   "type": "warning",
-   "startMs": 23600,
-   "endMs": 26500,
-   "head": "CHỈ TRONG THÁNG 12",
-   "color": "yellow",
-   "why": "han dung -> canh bao vang"
-  },
-  {
-   "type": "setupPunch",
    "startMs": 26800,
    "endMs": 30000,
    "setup": "Bộ sưu tập",
@@ -251,16 +233,34 @@
    "why": "punch"
   },
   {
-   "atMs": 21200,
-   "sfx": "pack/tt-cyber",
+   "atMs": 16200,
+   "sfx": "pack/tt-select",
    "volume": 1,
-   "why": "punch"
+   "why": "canh voucher"
   },
   {
-   "atMs": 23600,
+   "atMs": 19850,
+   "sfx": "pack/tt-cyber",
+   "volume": 1,
+   "why": "canh voucher"
+  },
+  {
+   "atMs": 21800,
+   "sfx": "pack/tt-select",
+   "volume": 1,
+   "why": "canh voucher"
+  },
+  {
+   "atMs": 22800,
    "sfx": "pack/tt-clock",
    "volume": 1,
-   "why": "warnYellow"
+   "why": "canh voucher"
+  },
+  {
+   "atMs": 25100,
+   "sfx": "pack/tt-select",
+   "volume": 1,
+   "why": "canh voucher"
   },
   {
    "atMs": 27600,

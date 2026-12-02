@@ -192,35 +192,19 @@
    "note": "360 hanh tinh nho mo ra"
   },
   {
-   "src": "inputs/hh/flycam.mp4",
-   "kind": "videofit",
+   "src": "",
+   "kind": "scene",
+   "name": "hhVoucher",
    "startMs": 15200,
-   "durationMs": 4200,
-   "srcStartMs": 0,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "note": "flycam tieu de",
-   "cy": 680
-  },
-  {
-   "src": "inputs/hh/tuyen-pho-V3.jpg",
-   "kind": "pan",
-   "startMs": 19400,
-   "durationMs": 3300,
-   "from": 0.2,
-   "to": 0.6,
-   "note": "thanh toan 30%"
-  },
-  {
-   "src": "inputs/hh/tuyen-pho-V4.jpg",
-   "kind": "pan",
-   "startMs": 22700,
-   "durationMs": 3800,
-   "from": 0.7,
-   "to": 0.3,
-   "note": "han thang 12"
+   "durationMs": 11300,
+   "cues": {
+    "what": 1.0,
+    "pay": 4.3,
+    "rest": 6.6,
+    "deadline": 7.6,
+    "stamp": 9.9
+   },
+   "note": "giai thich voucher 30% (3 nhip)"
   },
   {
    "src": "inputs/hh/tt3d.mp4",
@@ -354,7 +338,7 @@
     1.0,
     1.04
    ],
-   "note": "3D: nha hang"
+   "note": "3D: van phong"
   },
   {
    "src": "inputs/hh/tt3d.mp4",
@@ -376,141 +360,6 @@
    "durationMs": 4000,
    "cy": 680,
    "note": "an cu + kinh doanh"
-  },
-  {
-   "src": "inputs/hh/360/ket-noi.mp4",
-   "kind": "video",
-   "startMs": 80300,
-   "durationMs": 6200,
-   "srcStartMs": 0,
-   "zoom": [
-    1.0,
-    1.0
-   ],
-   "note": "360 truc duong ket noi"
-  },
-  {
-   "src": "inputs/hh/sk-13.jpg",
-   "kind": "fit",
-   "startMs": 86500,
-   "durationMs": 4000,
-   "cy": 680,
-   "note": "ban do ket noi"
-  },
-  {
-   "src": "inputs/hh/360/hoc-vien.mp4",
-   "kind": "video",
-   "startMs": 90500,
-   "durationMs": 6100,
-   "srcStartMs": 0,
-   "zoom": [
-    1.0,
-    1.0
-   ],
-   "note": "360 xung quanh du an"
-  },
-  {
-   "src": "inputs/hh/sk-6.jpg",
-   "kind": "fit",
-   "startMs": 96600,
-   "durationMs": 5700,
-   "cy": 680,
-   "note": "ai la khach mua"
-  },
-  {
-   "src": "inputs/hh/tuyen-pho-V3.jpg",
-   "kind": "pan",
-   "startMs": 102300,
-   "durationMs": 3600,
-   "from": 0.6,
-   "to": 0.95,
-   "note": "khoi lo dau ra",
-   "zoom": [
-    1.1,
-    1.2
-   ]
-  },
-  {
-   "src": "inputs/hh/sk-14.jpg",
-   "kind": "fit",
-   "startMs": 105900,
-   "durationMs": 5700,
-   "cy": 680,
-   "note": "nguon cau"
-  },
-  {
-   "src": "inputs/hh/tt3d.mp4",
-   "kind": "videofit",
-   "startMs": 111600,
-   "durationMs": 1400,
-   "srcStartMs": 53000,
-   "cy": 680,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "note": "3D: mua sam"
-  },
-  {
-   "src": "inputs/hh/tt3d.mp4",
-   "kind": "videofit",
-   "startMs": 113000,
-   "durationMs": 2500,
-   "srcStartMs": 54600,
-   "cy": 680,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "note": "3D: quan an gia dinh"
-  },
-  {
-   "src": "inputs/hh/sk-15.jpg",
-   "kind": "pan",
-   "startMs": 115600,
-   "durationMs": 5100,
-   "from": 0.0,
-   "to": 0.45,
-   "note": "30 tien ich"
-  },
-  {
-   "src": "inputs/hh/tt3d.mp4",
-   "kind": "videofit",
-   "startMs": 120700,
-   "durationMs": 1600,
-   "srcStartMs": 51400,
-   "cy": 680,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "note": "3D: truong hoc -> benh vien"
-  },
-  {
-   "src": "inputs/hh/tt3d.mp4",
-   "kind": "videofit",
-   "startMs": 122300,
-   "durationMs": 1100,
-   "srcStartMs": 40000,
-   "cy": 680,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "note": "3D: san choi tre em"
-  },
-  {
-   "src": "inputs/hh/tt3d.mp4",
-   "kind": "videofit",
-   "startMs": 123400,
-   "durationMs": 1600,
-   "srcStartMs": 32000,
-   "cy": 680,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "note": "3D: san pickleball"
   }
  ],
  "bigNumbers": [],
@@ -536,24 +385,6 @@
     "setupAt": 0,
     "punchAt": 0.4,
     "why": "ten du an"
-   },
-   {
-    "type": "setupPunch",
-    "startMs": 20300,
-    "endMs": 22700,
-    "setup": "Thanh toán tới",
-    "punch": "30% GIÁ TRỊ",
-    "setupAt": 0,
-    "punchAt": 0.9,
-    "why": "so lieu then chot cua voucher"
-   },
-   {
-    "type": "warning",
-    "startMs": 23600,
-    "endMs": 26500,
-    "head": "CHỈ TRONG THÁNG 12",
-    "color": "yellow",
-    "why": "han dung -> canh bao vang"
    },
    {
     "type": "setupPunch",
@@ -768,16 +599,34 @@
     "why": "punch"
    },
    {
-    "atMs": 21200,
-    "sfx": "pack/tt-cyber",
+    "atMs": 16200,
+    "sfx": "pack/tt-select",
     "volume": 1,
-    "why": "punch"
+    "why": "canh voucher"
    },
    {
-    "atMs": 23600,
+    "atMs": 19850,
+    "sfx": "pack/tt-cyber",
+    "volume": 1,
+    "why": "canh voucher"
+   },
+   {
+    "atMs": 21800,
+    "sfx": "pack/tt-select",
+    "volume": 1,
+    "why": "canh voucher"
+   },
+   {
+    "atMs": 22800,
     "sfx": "pack/tt-clock",
     "volume": 1,
-    "why": "warnYellow"
+    "why": "canh voucher"
+   },
+   {
+    "atMs": 25100,
+    "sfx": "pack/tt-select",
+    "volume": 1,
+    "why": "canh voucher"
    },
    {
     "atMs": 27600,

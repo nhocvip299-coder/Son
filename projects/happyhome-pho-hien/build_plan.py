@@ -43,11 +43,12 @@ def fly(a, b, s, note):
     return {"src": FLY, "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": s, "zoom": [1.0, 1.08], "note": note}
 
 broll = [
-    p360("mo-dau", 11400, 15200, "360 hanh tinh nho mo ra"),     # doan hong 1: camera chia xuong duong
-    dict(fly(15200, 19400, 0, "flycam tieu de"), kind="videofit", cy=680, zoom=[1.0, 1.04]),
-    pan("tuyen-pho-V3", 19400, 22700, 0.2, 0.6, "thanh toan 30%"),
-    pan("tuyen-pho-V4", 22700, 26500, 0.7, 0.3, "han thang 12"),
-    tt(26500, 30100, 1000, "3D: 303 can phat sang"),       # doan hong 2: khung lech
+    # [NGUOI DUNG 12/2026] CHI tram khi: khong co hinh nguoi (camera chia xuong duong / khung lech) hoac dang doc kich ban (gaze.json).
+    # Doan nguoi noi tu nhien (1:20 tro di) giu mat.
+    p360("mo-dau", 11400, 15200, "360 hanh tinh nho mo ra"),                       # 0:11-0:28 khong co nguoi
+    {"src": "", "kind": "scene", "name": "hhVoucher", "startMs": 15200, "durationMs": 11300,
+     "cues": {"what": 1.0, "pay": 4.3, "rest": 6.6, "deadline": 7.6, "stamp": 9.9}, "note": "giai thich voucher 30% (3 nhip)"},
+    tt(26500, 30100, 1000, "3D: 303 can phat sang"),                             # 0:26-0:54 khung lech / mat khuat
     p360("dai-du-an", 30100, 33600, "360 ranh gioi du an"),
     fly(33600, 37100, 33000, "khoi cong"),
     fit("sk-9", 37100, 40700, "bo suu tap"),
@@ -55,25 +56,13 @@ broll = [
     tt(44200, 47000, 60800, "3D: le hoi duong pho"),
     tt(47000, 50600, 77000, "3D: pho xe co"),
     tt(50600, 53900, 92500, "3D: day shophouse"),
-    # 53.9-62.3s: LO MAT nguoi noi (yeu cau: canh dep)
-    fit("sk-17", 62300, 65300, "4 tang"),
+    # 53.9-62.3 lo mat (canh dep)
+    fit("sk-17", 62300, 65300, "4 tang"),                                          # 1:02-1:20 doc kich ban (mat nhin xuong, khung cat nua mat)
     fit("sk-20", 65300, 69300, "233m2"),
     tt(69300, 70800, 83000, "3D: cua hang tang tret"),
-    tt(70800, 73500, 86600, "3D: nha hang"),
+    tt(70800, 73500, 86600, "3D: van phong"),
     tt(73500, 76300, 24600, "3D: ban cong phong khach"),
     fit("sk-16", 76300, 80300, "an cu + kinh doanh"),
-    p360("ket-noi", 80300, 86500, "360 truc duong ket noi"),
-    fit("sk-13", 86500, 90500, "ban do ket noi"),
-    p360("hoc-vien", 90500, 96600, "360 xung quanh du an"),
-    fit("sk-6", 96600, 102300, "ai la khach mua"),
-    pan("tuyen-pho-V3", 102300, 105900, 0.6, 0.95, "khoi lo dau ra", [1.1, 1.2]),
-    fit("sk-14", 105900, 111600, "nguon cau"),
-    tt(111600, 113000, 53000, "3D: mua sam"),
-    tt(113000, 115500, 54600, "3D: quan an gia dinh"),
-    pan("sk-15", 115600, 120700, 0.0, 0.45, "30 tien ich"),
-    tt(120700, 122300, 51400, "3D: truong hoc -> benh vien"),
-    tt(122300, 123400, 40000, "3D: san choi tre em"),
-    tt(123400, 125000, 32000, "3D: san pickleball"),
 ]
 
 def big(t, a, b):

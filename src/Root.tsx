@@ -11,12 +11,43 @@ import { CapcutSamples } from "./styles/textPresets/capcut/CapcutSamples";
 import { ChuyenGiaSample, CG_SCENE_S } from "./compositions/ChuyenGiaSample";
 import { CapcutEdit, ccPlanDurationMs, type CcEditPlan } from "./styles/textPresets/capcut/CapcutEdit";
 import { HongDangEdit, hdPlanDurationMs, type HdPlan } from "./styles/hongDang/HongDangEdit";
+import { RefEdit, refPlanDurationMs, type RefPlan } from "./styles/refEdit/RefEdit";
+import { RefThumbnail } from "./styles/refEdit/Thumbnail";
+import { RefPoster } from "./styles/refEdit/Poster";
 import { EMPTY_PLAN, planDurationMs, type EditPlan } from "./compositions/plan";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition id="ChuyenGiaSample" component={ChuyenGiaSample} durationInFrames={Math.round(4 * CG_SCENE_S * 30)} fps={30} width={1080} height={1920} />
+      <Composition
+        id="RefPoster"
+        component={RefPoster}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1350}
+        defaultProps={{ photo: "inputs/posters/vid4-nha.jpg", kicker: "Shophouse", title: "Ocean Park 2" }}
+      />
+      <Composition
+        id="RefThumbnail"
+        component={RefThumbnail}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ face: "inputs/vid2-thumb-face.png", topLabel: "Đất đấu giá", topBig: "146 triệu/m²", bottomLabel: "Liền kề Vinhomes", bottomBig: "Chỉ hơn 4 tỷ", question: "Chọn bên nào?" }}
+      />
+      <Composition
+        id="RefEdit"
+        component={RefEdit}
+        durationInFrames={60}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{ plan: { source: "demo/bg.mp4", fps: 60, segments: [{ srcStartMs: 0, srcEndMs: 1000, kind: "bg" }], items: [], sfx: [] } as RefPlan }}
+        calculateMetadata={({ props }) => ({ fps: props.plan.fps, durationInFrames: Math.max(1, Math.round((refPlanDurationMs(props.plan) / 1000) * props.plan.fps)) })}
+      />
       <Composition id="Demo" component={Demo} durationInFrames={450} fps={30} width={1080} height={1920} />
       <Composition id="Demo60" component={Demo} durationInFrames={900} fps={60} width={1080} height={1920} />
       <Composition

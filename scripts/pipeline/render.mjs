@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import fs from "node:fs";
 // Buoc 7 — Render bang Remotion (that su dung React/Remotion de dung hieu ung, khong thay bang FFmpeg).
 import path from "node:path";
 import os from "node:os";
@@ -11,6 +12,8 @@ const getBundle = async () => {
   if (!bundled) {
     log("render", "Dong goi du an Remotion...");
     bundled = await bundle({ entryPoint: path.join(ROOT, "src/index.ts"), publicDir: path.join(ROOT, "public") });
+    const dir = bundled;
+    process.on("exit", () => { try { fs.rmSync(dir, { recursive: true, force: true }); } catch {} }); // xoa ban dong goi tam
   }
   return bundled;
 };
@@ -36,12 +39,12 @@ export const renderComposition = async ({ id, inputProps = {}, output, crf = 17 
     crf,
     pixelFormat: "yuv420p",
     colorSpace: "bt709",
-    imageFormat: "jpeg",
-    jpegQuality: 95,
+    imageFormat: "png", // [SUA "text net cang"] chup khung PNG (khong vet nen JPEG quanh canh chu)
+    x264Preset: "slow",
     audioBitrate: "320k",
     // tran bitrate: giu chat luong cao nhung khong phinh file vo ly (TikTok/Reels se ma hoa lai)
-    encodingMaxRate: "30M",
-    encodingBufferSize: "60M",
+    encodingMaxRate: "40M",
+    encodingBufferSize: "80M",
     concurrency: Math.max(1, os.cpus().length),
     overwrite: true,
     onProgress: ({ progress }) => {

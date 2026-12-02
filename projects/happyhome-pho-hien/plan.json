@@ -527,7 +527,8 @@
     "cy": 1400,
     "width": 800
    },
-   "note": "voucher"
+   "note": "voucher",
+   "extraSfx": "shine"
   },
   {
    "preset": "Kobe Text 01",

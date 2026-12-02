@@ -87,7 +87,8 @@ def it(p, a, d, texts, note, fitw=800):
 items = [
     it(9, 4400, 2400, {"Tiết kiệm": "Voucher", "50 TRIỆU": "30%", "50 Triệu": "30%"}, "voucher"),
 ]
-items[0]["fit"]["cy"] = 1400  # ha xuong vung nguc: khong de chu de len mat nguoi noi (canh can mat 0-7s)
+items[0]["fit"]["cy"] = 1400
+items[0]["extraSfx"] = "shine"  # SFX goc bi giong noi lan -> them lop sang  # ha xuong vung nguc: khong de chu de len mat nguoi noi (canh can mat 0-7s)
 items += [
     it(1, 9300, 2100, {"Bất động sản": "Happy Home", "Đáng sống": "Phố Hiến"}, "ten du an"),
     it(25, 27600, 2500, {"Phù Hợp": "303 căn", "với mọi khách hàng": "nhà phố thương mại"}, "303 can"),

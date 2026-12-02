@@ -10,7 +10,7 @@ export type CcEditPlan = {
   source: string;
   fps: number;
   segments: Array<{ srcStartMs: number; srcEndMs: number; zoom: number }>;
-  items: Array<{ preset: string; startMs: number; durationMs: number; texts?: Record<string, string>; fit: CcFit; note?: string }>;
+  items: Array<{ preset: string; startMs: number; durationMs: number; texts?: Record<string, string>; fit: CcFit; note?: string; extraSfx?: string }>;
   watermark?: { line1: string; line2?: string };
   broll?: CcBroll[]; // canh tram (theo moc thoi gian dau ra)
   hd?: Array<
@@ -139,7 +139,7 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
       ))}
       {(plan.bigNumbers ?? []).map((n, i) => (
         <Sequence key={`n${i}`} from={toF(n.startMs)} durationInFrames={toF(n.durationMs)} name={`So: ${n.text}`}>
-          <Audio src={staticFile("sfx/coin.wav")} volume={0.75} />
+          <Audio src={staticFile("sfx/coin.wav")} volume={1} />
           <HdBigNumber text={n.text} y={n.y ?? 0.1} duration={Math.round((n.durationMs / 1000) * 30)} />
         </Sequence>
       ))}
@@ -173,6 +173,7 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
         if (!p) return null;
         return (
           <Sequence key={i} from={toF(it.startMs)} durationInFrames={toF(it.durationMs)} name={`${it.preset}: ${it.note ?? ""}`}>
+            {it.extraSfx ? <Audio src={staticFile(`sfx/${it.extraSfx}.wav`)} volume={1} /> : null}
             <Backdrop fit={it.fit} dur={toF(it.durationMs)} />
             <ExitFade dur={toF(it.durationMs)}>
               <CapcutPreset preset={p} texts={it.texts} fit={it.fit} />

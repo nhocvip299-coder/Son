@@ -465,6 +465,34 @@
     "why": "so chot"
    },
    {
+    "type": "list",
+    "startMs": 120700,
+    "endMs": 125000,
+    "title": "Tiện ích nội khu",
+    "titleAt": 0,
+    "layout": "stack",
+    "y": 0.62,
+    "items": [
+     {
+      "text": "Trường học",
+      "at": 0.2
+     },
+     {
+      "text": "Bệnh viện",
+      "at": 1
+     },
+     {
+      "text": "Sân chơi · Bể bơi",
+      "at": 1.7
+     },
+     {
+      "text": "Sân pickleball",
+      "at": 2.8
+     }
+    ],
+    "why": "liet ke tien ich"
+   },
+   {
     "type": "setupPunch",
     "startMs": 131100,
     "endMs": 133400,
@@ -477,10 +505,46 @@
   ],
   "sfx": [
    {
+    "atMs": 400,
+    "sfx": "pack/tt-select",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 900,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 1700,
+    "sfx": "pack/ty1",
+    "volume": 0.6,
+    "why": "phim moi tu"
+   },
+   {
     "atMs": 4993,
     "sfx": "pack/tt-cyber",
     "volume": 1,
     "why": "punch"
+   },
+   {
+    "atMs": 6300,
+    "sfx": "pack/tt-select",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 7300,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 7800,
+    "sfx": "pack/ty6",
+    "volume": 0.6,
+    "why": "phim moi tu"
    },
    {
     "atMs": 9400,
@@ -490,19 +554,19 @@
    },
    {
     "atMs": 9600,
-    "sfx": "pack/ty1",
+    "sfx": "pack/ty15",
     "volume": 0.6,
     "why": "phim moi tu"
    },
    {
     "atMs": 9850,
-    "sfx": "pack/ty2",
+    "sfx": "pack/ty16",
     "volume": 0.6,
     "why": "phim moi tu"
    },
    {
     "atMs": 10300,
-    "sfx": "pack/ty3",
+    "sfx": "pack/ty1",
     "volume": 0.6,
     "why": "phim moi tu"
    },
@@ -555,6 +619,18 @@
     "why": "chu phoi"
    },
    {
+    "atMs": 30700,
+    "sfx": "pack/tt-bubble",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 32200,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
     "atMs": 34800,
     "sfx": "pack/tt-select",
     "volume": 0.85,
@@ -565,18 +641,6 @@
     "sfx": "pack/tt-select",
     "volume": 0.85,
     "why": "card"
-   },
-   {
-    "atMs": 41900,
-    "sfx": "pack/tt-bubble",
-    "volume": 0.9,
-    "why": "chu phoi"
-   },
-   {
-    "atMs": 42800,
-    "sfx": "pack/tt-cyber",
-    "volume": 0.9,
-    "why": "chu phoi"
    },
    {
     "atMs": 55600,
@@ -592,13 +656,13 @@
    },
    {
     "atMs": 56900,
-    "sfx": "pack/ty6",
+    "sfx": "pack/ty4",
     "volume": 0.6,
     "why": "phim moi tu"
    },
    {
     "atMs": 57500,
-    "sfx": "pack/ty7",
+    "sfx": "pack/ty5",
     "volume": 0.6,
     "why": "phim moi tu"
    },
@@ -616,7 +680,7 @@
    },
    {
     "atMs": 61700,
-    "sfx": "pack/ty11",
+    "sfx": "pack/ty9",
     "volume": 0.6,
     "why": "phim moi tu"
    },
@@ -639,6 +703,30 @@
     "why": "card"
    },
    {
+    "atMs": 69400,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 71100,
+    "sfx": "pack/tt-bubble",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 73600,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 74400,
+    "sfx": "pack/tt-bubble",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
     "atMs": 76500,
     "sfx": "pack/tt-bubble",
     "volume": 0.9,
@@ -658,13 +746,13 @@
    },
    {
     "atMs": 83000,
-    "sfx": "pack/ty16",
+    "sfx": "pack/ty14",
     "volume": 0.6,
     "why": "phim moi tu"
    },
    {
     "atMs": 83800,
-    "sfx": "pack/ty1",
+    "sfx": "pack/ty15",
     "volume": 0.6,
     "why": "phim moi tu"
    },
@@ -700,7 +788,7 @@
    },
    {
     "atMs": 93400,
-    "sfx": "pack/ty5",
+    "sfx": "pack/ty3",
     "volume": 0.6,
     "why": "phim moi tu"
    },
@@ -712,7 +800,31 @@
    },
    {
     "atMs": 95200,
-    "sfx": "pack/ty6",
+    "sfx": "pack/ty4",
+    "volume": 0.6,
+    "why": "phim moi tu"
+   },
+   {
+    "atMs": 96700,
+    "sfx": "pack/tt-select",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 97900,
+    "sfx": "pack/ty11",
+    "volume": 0.6,
+    "why": "phim moi tu"
+   },
+   {
+    "atMs": 98300,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 100300,
+    "sfx": "pack/ty12",
     "volume": 0.6,
     "why": "phim moi tu"
    },
@@ -742,7 +854,25 @@
    },
    {
     "atMs": 105000,
-    "sfx": "pack/ty15",
+    "sfx": "pack/ty13",
+    "volume": 0.6,
+    "why": "phim moi tu"
+   },
+   {
+    "atMs": 107200,
+    "sfx": "pack/tt-select",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 107500,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 108400,
+    "sfx": "pack/ty16",
     "volume": 0.6,
     "why": "phim moi tu"
    },
@@ -753,10 +883,76 @@
     "why": "punch"
    },
    {
+    "atMs": 112700,
+    "sfx": "pack/tt-select",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 113300,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 114000,
+    "sfx": "pack/ty5",
+    "volume": 0.6,
+    "why": "phim moi tu"
+   },
+   {
     "atMs": 119400,
     "sfx": "pack/tt-cyber",
     "volume": 1,
     "why": "punch"
+   },
+   {
+    "atMs": 120900,
+    "sfx": "pack/tt-select",
+    "volume": 0.85,
+    "why": "card"
+   },
+   {
+    "atMs": 121700,
+    "sfx": "pack/tt-select",
+    "volume": 0.85,
+    "why": "card"
+   },
+   {
+    "atMs": 122400,
+    "sfx": "pack/tt-select",
+    "volume": 0.85,
+    "why": "card"
+   },
+   {
+    "atMs": 123500,
+    "sfx": "pack/tt-select",
+    "volume": 0.85,
+    "why": "card"
+   },
+   {
+    "atMs": 125900,
+    "sfx": "pack/tt-select",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 128200,
+    "sfx": "pack/ty10",
+    "volume": 0.6,
+    "why": "phim moi tu"
+   },
+   {
+    "atMs": 129100,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.9,
+    "why": "chu phoi"
+   },
+   {
+    "atMs": 129100,
+    "sfx": "pack/ty11",
+    "volume": 0.6,
+    "why": "phim moi tu"
    },
    {
     "atMs": 131820,
@@ -778,7 +974,7 @@
    },
    {
     "atMs": 135600,
-    "sfx": "pack/ty4",
+    "sfx": "pack/ty2",
     "volume": 0.6,
     "why": "phim moi tu"
    }
@@ -808,6 +1004,245 @@
   }
  },
  "mix": [
+  {
+   "type": "huy",
+   "startMs": 400,
+   "endMs": 4200,
+   "x": 540,
+   "y": 60,
+   "align": "center",
+   "why": "hook, mat can - chu tren tran",
+   "words": [
+    {
+     "text": "đây là dự án",
+     "kind": "lead",
+     "color": "white",
+     "br": false,
+     "at": 0
+    },
+    {
+     "text": "cuối cùng",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "at": 0.5
+    },
+    {
+     "text": "của chủ đầu tư Vinhomes",
+     "kind": "small",
+     "color": "white",
+     "br": true,
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 6300,
+   "endMs": 9200,
+   "x": 540,
+   "y": 90,
+   "align": "center",
+   "why": "quy mo",
+   "words": [
+    {
+     "text": "đón đầu hơn",
+     "kind": "lead",
+     "color": "white",
+     "br": false,
+     "at": 0
+    },
+    {
+     "text": "10 vạn",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "at": 1
+    },
+    {
+     "text": "cư dân",
+     "kind": "bold",
+     "color": "white",
+     "br": true,
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "type": "cond",
+   "startMs": 30100,
+   "endMs": 33500,
+   "main": "VINHOMES",
+   "script": "chủ đầu tư",
+   "y": 1130,
+   "mainAt": 2.1,
+   "scriptAt": 0.6,
+   "why": "chu dau tu"
+  },
+  {
+   "type": "cond",
+   "startMs": 69400,
+   "endMs": 73400,
+   "main": "TẦNG TRỆT",
+   "script": "kinh doanh",
+   "y": 1130,
+   "mainAt": 0,
+   "scriptAt": 1.7,
+   "why": "cong nang tang 1"
+  },
+  {
+   "type": "cond",
+   "startMs": 73500,
+   "endMs": 76300,
+   "main": "3 TẦNG TRÊN",
+   "script": "không gian sống",
+   "y": 1130,
+   "mainAt": 0.1,
+   "scriptAt": 0.9,
+   "why": "cong nang tang tren"
+  },
+  {
+   "type": "huy",
+   "startMs": 96700,
+   "endMs": 100400,
+   "x": 540,
+   "y": 70,
+   "align": "center",
+   "why": "dan cau hoi",
+   "words": [
+    {
+     "text": "bình thường",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0
+    },
+    {
+     "text": "khách mua",
+     "kind": "lead",
+     "color": "white",
+     "br": true,
+     "at": 1.2
+    },
+    {
+     "text": "liền kề",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "at": 1.6
+    },
+    {
+     "text": "luôn hỏi",
+     "kind": "small",
+     "color": "white",
+     "br": true,
+     "at": 3.6
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 107200,
+   "endMs": 109500,
+   "x": 540,
+   "y": 70,
+   "align": "center",
+   "why": "nguon cau",
+   "words": [
+    {
+     "text": "với",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0
+    },
+    {
+     "text": "4.400",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "at": 0.3
+    },
+    {
+     "text": "căn nhà ở xã hội",
+     "kind": "bold",
+     "color": "white",
+     "br": true,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 112700,
+   "endMs": 115500,
+   "x": 540,
+   "y": 70,
+   "align": "center",
+   "why": "loi ich",
+   "words": [
+    {
+     "text": "nguồn khách",
+     "kind": "lead",
+     "color": "white",
+     "br": false,
+     "at": 0
+    },
+    {
+     "text": "dồi dào",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "at": 0.6
+    },
+    {
+     "text": "cho anh chị kinh doanh",
+     "kind": "small",
+     "color": "white",
+     "br": true,
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 125100,
+   "endMs": 131000,
+   "x": 540,
+   "y": 120,
+   "align": "center",
+   "why": "goi dung doi tuong",
+   "words": [
+    {
+     "text": "em Sơn nhắc lại",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0.8
+    },
+    {
+     "text": "anh chị đang có",
+     "kind": "lead",
+     "color": "white",
+     "br": true,
+     "at": 3.1
+    },
+    {
+     "text": "voucher",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "at": 4
+    },
+    {
+     "text": "30%",
+     "kind": "bold",
+     "color": "orange",
+     "br": false,
+     "at": 4
+    }
+   ]
+  },
   {
    "type": "huy",
    "startMs": 9400,
@@ -864,17 +1299,6 @@
    "mainAt": 0.8,
    "scriptAt": 0.2,
    "why": "cau dat tren canh tram"
-  },
-  {
-   "type": "cond",
-   "startMs": 41700,
-   "endMs": 44200,
-   "main": "THỨ NHÌ PHỐ HIẾN",
-   "script": "Thứ nhất Kinh Kỳ",
-   "y": 1130,
-   "mainAt": 1.1,
-   "scriptAt": 0.2,
-   "why": "ca dao"
   },
   {
    "type": "huy",
@@ -1125,5 +1549,76 @@
     }
    ]
   }
- ]
+ ],
+ "subs": {
+  "y": 1150,
+  "size": 76,
+  "items": [
+   {
+    "text": "Người xưa có câu",
+    "startMs": 40750,
+    "endMs": 41800
+   },
+   {
+    "text": "thứ nhất Kinh Kỳ",
+    "startMs": 41800,
+    "endMs": 42780
+   },
+   {
+    "text": "thứ nhì Phố Hiến",
+    "startMs": 42780,
+    "endMs": 43910
+   },
+   {
+    "text": "Phố Hiến từng là",
+    "startMs": 43910,
+    "endMs": 44890
+   },
+   {
+    "text": "thương cảng sầm uất",
+    "startMs": 44890,
+    "endMs": 45860
+   },
+   {
+    "text": "bậc nhất Đàng Ngoài",
+    "startMs": 45860,
+    "endMs": 47000
+   },
+   {
+    "text": "Hôm nay tinh thần",
+    "startMs": 47000,
+    "endMs": 47700
+   },
+   {
+    "text": "giao thương ấy",
+    "startMs": 47700,
+    "endMs": 48370
+   },
+   {
+    "text": "được đánh thức",
+    "startMs": 48370,
+    "endMs": 49200
+   },
+   {
+    "text": "trên chính mảnh đất này",
+    "startMs": 49200,
+    "endMs": 50690
+   },
+   {
+    "text": "Với những dãy phố",
+    "startMs": 50690,
+    "endMs": 51740
+   },
+   {
+    "text": "mang tên Thương Cảng",
+    "startMs": 51740,
+    "endMs": 52630
+   },
+   {
+    "text": "và Thịnh Vượng",
+    "startMs": 52630,
+    "endMs": 53850
+   }
+  ]
+ }
 }

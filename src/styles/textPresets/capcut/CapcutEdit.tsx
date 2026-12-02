@@ -5,7 +5,7 @@ import { HdBigNumber, HdKeywordReveal, HdQuestionCard, HdSpinIcon3D, HdWatermark
 import { CC_PRESETS, CapcutPreset, type CcFit } from "./CapcutPreset";
 import { WordByWord, type WbwWord } from "./WordByWord";
 import { renderItem, refLabel, type RefItem } from "../../refEdit/RefEdit";
-import { RevealCtx } from "../../refEdit/components";
+import { RevealCtx, Typed, whiteText } from "../../refEdit/components";
 import { IllustratedScene } from "../../refEdit/scenes";
 import { MixLayer, type MixBlock } from "../../../compositions/MixBlocks";
 
@@ -19,6 +19,8 @@ export type CcEditPlan = {
   broll?: CcBroll[];
   /** lop chu + SFX cua skill reference-video-edit-thinking ("chuyen gia"), giu nguyen canh tram kin */
   mix?: MixBlock[];
+  /** phu de chay chu (go tung ky tu + tieng phim) theo cum loi noi */
+  subs?: { y: number; size?: number; items: Array<{ text: string; startMs: number; endMs: number }> };
   refLayer?: { items: RefItem[]; sfx: Array<{ atMs: number; sfx: string; volume?: number }>; reveal: { mode: "orig" | "type"; cps: number; keyVolume: number; keyFiles?: string[] } }; // canh tram (theo moc thoi gian dau ra)
   hd?: Array<
     | { type: "keyword"; startMs: number; durationMs: number; lead?: string; keyword: string; y?: number; color?: "cyan" | "yellow"; icon?: { glyph: string; arrow: "up" | "down" | null } }
@@ -215,6 +217,17 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
               <Audio src={staticFile(`sfx/${c.sfx}.wav`)} volume={c.volume ?? 1} />
             </Sequence>
           ))}
+          {plan.subs?.items.map((c, i) => {
+            const dur = (c.endMs - c.startMs) / 1000;
+            const cps = Math.max(18, Array.from(c.text).length / Math.max(0.25, dur * 0.7));
+            return (
+              <Sequence key={`sub${i}`} from={toF(c.startMs)} durationInFrames={Math.max(1, toF(c.endMs) - toF(c.startMs))} layout="none" name={`Phu de: ${c.text}`}>
+                <div style={{ position: "absolute", left: 0, right: 0, top: plan.subs!.y, textAlign: "center", translate: "0 -50%" }}>
+                  <Typed text={c.text} cps={cps} style={{ ...whiteText(plan.subs!.size ?? 64) }} />
+                </div>
+              </Sequence>
+            );
+          })}
         </RevealCtx.Provider>
       ) : null}
       {plan.mix ? <MixLayer blocks={plan.mix} /> : null}

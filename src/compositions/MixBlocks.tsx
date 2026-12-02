@@ -69,7 +69,7 @@ export const MixLayer: React.FC<{ blocks: MixBlock[] }> = ({ blocks }) => {
             {b.type === "huy" ? (
               <>
                 {/* nen toi mem sau khoi chu: doc duoc tren nen ruoi (bien hieu, cay) */}
-                <div style={{ position: "absolute", left: b.align === "left" ? b.x - 80 : b.align === "right" ? b.x - 840 : b.x - 460, top: b.y - 90, width: 920, height: 560, background: "radial-gradient(ellipse at center, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.25) 45%, rgba(0,0,0,0) 72%)" }} />
+                <div style={{ position: "absolute", left: b.align === "left" ? b.x - 80 : b.align === "right" ? b.x - 840 : b.x - 460, top: b.y - 90, width: 920, height: 560, background: "radial-gradient(ellipse at center, rgba(0,0,0,0.32) 0%, rgba(0,0,0,0.16) 45%, rgba(0,0,0,0) 72%)" }} />
                 <HuyBlock words={b.words} x={b.x} y={b.y} align={b.align} />
               </>
             ) : (

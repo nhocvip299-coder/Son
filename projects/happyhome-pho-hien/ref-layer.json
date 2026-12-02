@@ -123,6 +123,24 @@
    "why": "chu phoi"
   },
   {
+   "atMs": 9600,
+   "sfx": "pack/ty1",
+   "volume": 0.6,
+   "why": "phim moi tu"
+  },
+  {
+   "atMs": 9850,
+   "sfx": "pack/ty2",
+   "volume": 0.6,
+   "why": "phim moi tu"
+  },
+  {
+   "atMs": 10300,
+   "sfx": "pack/ty3",
+   "volume": 0.6,
+   "why": "phim moi tu"
+  },
+  {
    "atMs": 10900,
    "sfx": "pack/tt-cyber",
    "volume": 0.9,
@@ -160,7 +178,7 @@
   },
   {
    "atMs": 27000,
-   "sfx": "pack/tt-select",
+   "sfx": "pack/tt-bubble",
    "volume": 0.9,
    "why": "chu phoi"
   },
@@ -184,7 +202,7 @@
   },
   {
    "atMs": 41900,
-   "sfx": "pack/tt-select",
+   "sfx": "pack/tt-bubble",
    "volume": 0.9,
    "why": "chu phoi"
   },
@@ -207,6 +225,18 @@
    "why": "chu phoi"
   },
   {
+   "atMs": 56900,
+   "sfx": "pack/ty6",
+   "volume": 0.6,
+   "why": "phim moi tu"
+  },
+  {
+   "atMs": 57500,
+   "sfx": "pack/ty7",
+   "volume": 0.6,
+   "why": "phim moi tu"
+  },
+  {
    "atMs": 59600,
    "sfx": "pack/tt-select",
    "volume": 0.9,
@@ -217,6 +247,12 @@
    "sfx": "pack/tt-cyber",
    "volume": 0.9,
    "why": "chu phoi"
+  },
+  {
+   "atMs": 61700,
+   "sfx": "pack/ty11",
+   "volume": 0.6,
+   "why": "phim moi tu"
   },
   {
    "atMs": 63600,
@@ -238,7 +274,7 @@
   },
   {
    "atMs": 76500,
-   "sfx": "pack/tt-select",
+   "sfx": "pack/tt-bubble",
    "volume": 0.9,
    "why": "chu phoi"
   },
@@ -253,6 +289,18 @@
    "sfx": "pack/tt-select",
    "volume": 0.9,
    "why": "chu phoi"
+  },
+  {
+   "atMs": 83000,
+   "sfx": "pack/ty16",
+   "volume": 0.6,
+   "why": "phim moi tu"
+  },
+  {
+   "atMs": 83800,
+   "sfx": "pack/ty1",
+   "volume": 0.6,
+   "why": "phim moi tu"
   },
   {
    "atMs": 84500,
@@ -285,10 +333,22 @@
    "why": "chu phoi"
   },
   {
+   "atMs": 93400,
+   "sfx": "pack/ty5",
+   "volume": 0.6,
+   "why": "phim moi tu"
+  },
+  {
    "atMs": 94600,
    "sfx": "pack/tt-cyber",
    "volume": 0.9,
    "why": "chu phoi"
+  },
+  {
+   "atMs": 95200,
+   "sfx": "pack/ty6",
+   "volume": 0.6,
+   "why": "phim moi tu"
   },
   {
    "atMs": 100900,
@@ -313,6 +373,12 @@
    "sfx": "pack/tt-cyber",
    "volume": 0.9,
    "why": "chu phoi"
+  },
+  {
+   "atMs": 105000,
+   "sfx": "pack/ty15",
+   "volume": 0.6,
+   "why": "phim moi tu"
   },
   {
    "atMs": 110665,
@@ -343,6 +409,12 @@
    "sfx": "pack/tt-cyber",
    "volume": 0.9,
    "why": "chu phoi"
+  },
+  {
+   "atMs": 135600,
+   "sfx": "pack/ty4",
+   "volume": 0.6,
+   "why": "phim moi tu"
   }
  ],
  "reveal": {

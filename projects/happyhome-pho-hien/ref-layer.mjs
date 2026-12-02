@@ -39,10 +39,13 @@ const mix = [
 ];
 const mixSfx = mix.flatMap((m) => {
   const a = m.startMs / 1000;
-  if (m.type === "cond") return [[a + m.scriptAt, "pack/tt-select"], [a + m.mainAt, "pack/tt-cyber"]];
+  if (m.type === "cond") return [[a + m.scriptAt, "pack/tt-bubble"], [a + m.mainAt, "pack/tt-cyber"]]; // SFX bo TikTok tongkronganclipper
   const key = m.words.find((w) => w.kind === "serif");
   return [[a + m.words[0].at, "pack/tt-select"], ...(key ? [[a + key.at, "pack/tt-cyber"]] : [])];
 }).map(([t, n]) => ({ atMs: ms(t), sfx: n, volume: 0.9, why: "chu phoi" }));
+// moi tu cua khoi huyvid hien ra = 1 tieng phim (Keyboard typing, bo tongkronganclipper)
+const keySfx = mix.filter((m) => m.type === "huy").flatMap((m, j) => m.words.slice(1).filter((w) => w.kind !== "serif").map((w, i) => ({ atMs: m.startMs + ms(w.at), sfx: `pack/ty${((j * 5 + i) % 16) + 1}`, volume: 0.6, why: "phim moi tu" })));
+mixSfx.push(...keySfx);
 
 // [NGUOI DUNG 12/2026] SFX lay tu video TikTok @tongkronganclipper.br (bo SFX sach): Cyber/Select/Keyboard/Text bubble/Clock
 const REMAP = { "pack/correct-jewel": "pack/tt-cyber", "pack/pop-bells-sang": "pack/tt-select", "pack/ui-notification": "pack/tt-bubble", "pack/ui-error": "pack/tt-clock" };

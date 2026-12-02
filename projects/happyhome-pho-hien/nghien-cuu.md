@@ -18,7 +18,7 @@ Video gốc: 2:17, talking-head (anh Sơn), quay dọc 60fps. Lời thoại: `wo
 | Thời điểm | Vấn đề | Trám bằng |
 |---|---|---|
 | 0:10 – 0:26 | Camera chĩa xuống đường, không thấy người | Flycam tổng thể (`video/epic.mp4` 0:00–0:15, có chữ HAPPY HOME PHỐ HIẾN) + phối cảnh tổng thể |
-| 0:26 – 0:44 | Khung hình lệch, chỉ thấy tay/áo | Phối cảnh tuyến phố V1–V4 + salekit trang "Nhất Kinh Kỳ" |
+| 0:26 – 0:44 | Khung hình lệch, chỉ thấy tay/áo | Tổng thể, mặt bằng, tuyến phố (theo bảng dưới) |
 
 ## Bản đồ cảnh trám theo lời thoại
 | Thời điểm | Lời nói | Cảnh trám |

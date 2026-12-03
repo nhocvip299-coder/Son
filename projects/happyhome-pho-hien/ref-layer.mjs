@@ -37,7 +37,11 @@ const mix = [
   ...phoHien,
   mind(87.2, 91.2, "Tiện ích lân cận", [["Bệnh viện", 87.7], ["Đại học", 88.8], ["TT hành chính", 89.6]], 1350, "lien ket tien ich -> so do"),
   mind(120.7, 125.0, "30 tiện ích", [["Trường học", 120.9], ["Bệnh viện", 121.7], ["Sân chơi", 122.4], ["Bể bơi", 123.0], ["Pickleball", 123.5]], 1400, "tien ich noi khu -> so do"),
-  huy(0.4, 4.2, 540, 60, "center", [W("đây là dự án", "lead", "white", false, 0.4), W("cuối cùng", "serif", "orange", true, 0.9), W("của chủ đầu tư Vinhomes", "small", "white", true, 1.7)], "hook, mat can - chu tren tran"),
+  { type: "hook", startMs: ms(0.3), endMs: ms(4.25), y: 1130, why: "HOOK bat mat", lines: [
+    { text: "Đây là dự án", at: 0.1, size: 70, style: "small" },
+    { text: "CUỐI CÙNG", at: 0.6, size: 158, style: "big" },
+    { text: "CỦA VINHOMES", at: 2.2, size: 76, style: "mid" },
+  ] },
   huy(6.3, 9.2, 540, 90, "center", [W("đón đầu hơn", "lead", "white", false, 6.3), W("10 vạn", "serif", "orange", true, 7.3), W("cư dân", "bold", "white", true, 7.8)], "quy mo"),
   cond(30.1, 33.5, "VINHOMES", "chủ đầu tư", 32.2, 30.7, "chu dau tu", { font: "wide" }),
   cond(69.4, 73.4, "TẦNG TRỆT", "kinh doanh", 69.4, 71.1, "cong nang tang 1", { font: "slant", scriptPos: "above", y: 1330 }),
@@ -62,6 +66,7 @@ const mix = [
 const subs = { y: 0, items: [] }; // [12/2026] bo phu de go phim -> khoi chu nhe nhang (pho)
 const mixSfx = mix.filter((m) => !m.soft).flatMap((m) => {
   const a = m.startMs / 1000;
+  if (m.type === "hook") return m.lines.map((l) => [a + l.at, l.style === "big" ? "pack/tt-cyber" : "pack/tt-select"]);
   if (m.type === "mind") return [[a, "pack/tt-cyber"], ...m.nodes.map((nd) => [a + nd.at + 0.1, "pack/tt-select"])];
   if (m.type === "cond") return [[a + m.scriptAt, "pack/tt-bubble"], [a + m.mainAt, "pack/tt-cyber"]]; // SFX bo TikTok tongkronganclipper
   const key = m.words.find((w) => w.kind === "serif");

@@ -75,10 +75,10 @@
    "why": "chu phoi"
   },
   {
-   "atMs": 1700,
-   "sfx": "pack/ty6",
-   "volume": 0.3,
-   "why": "phim moi tu"
+   "atMs": 2500,
+   "sfx": "pack/tt-select",
+   "volume": 0.45,
+   "why": "chu phoi"
   },
   {
    "atMs": 4993,
@@ -100,7 +100,7 @@
   },
   {
    "atMs": 7800,
-   "sfx": "pack/ty11",
+   "sfx": "pack/ty6",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -112,19 +112,19 @@
   },
   {
    "atMs": 9600,
-   "sfx": "pack/ty4",
+   "sfx": "pack/ty15",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 9850,
-   "sfx": "pack/ty5",
+   "sfx": "pack/ty16",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 10300,
-   "sfx": "pack/ty6",
+   "sfx": "pack/ty1",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -214,13 +214,13 @@
   },
   {
    "atMs": 56900,
-   "sfx": "pack/ty9",
+   "sfx": "pack/ty4",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 57500,
-   "sfx": "pack/ty10",
+   "sfx": "pack/ty5",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -238,7 +238,7 @@
   },
   {
    "atMs": 61700,
-   "sfx": "pack/ty14",
+   "sfx": "pack/ty9",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -286,19 +286,19 @@
   },
   {
    "atMs": 83000,
-   "sfx": "pack/ty3",
+   "sfx": "pack/ty14",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 83800,
-   "sfx": "pack/ty4",
+   "sfx": "pack/ty15",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 84400,
-   "sfx": "pack/ty5",
+   "sfx": "pack/ty16",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -358,7 +358,7 @@
   },
   {
    "atMs": 95200,
-   "sfx": "pack/ty13",
+   "sfx": "pack/ty8",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -370,7 +370,7 @@
   },
   {
    "atMs": 97900,
-   "sfx": "pack/ty16",
+   "sfx": "pack/ty11",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -382,7 +382,7 @@
   },
   {
    "atMs": 99900,
-   "sfx": "pack/ty1",
+   "sfx": "pack/ty12",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -406,7 +406,7 @@
   },
   {
    "atMs": 104200,
-   "sfx": "pack/ty7",
+   "sfx": "pack/ty2",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -418,7 +418,7 @@
   },
   {
    "atMs": 105000,
-   "sfx": "pack/ty8",
+   "sfx": "pack/ty3",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -436,7 +436,7 @@
   },
   {
    "atMs": 108400,
-   "sfx": "pack/ty5",
+   "sfx": "pack/ty16",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -460,7 +460,7 @@
   },
   {
    "atMs": 114000,
-   "sfx": "pack/ty10",
+   "sfx": "pack/ty5",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -526,7 +526,7 @@
   },
   {
    "atMs": 128200,
-   "sfx": "pack/ty15",
+   "sfx": "pack/ty10",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -538,7 +538,7 @@
   },
   {
    "atMs": 129100,
-   "sfx": "pack/ty16",
+   "sfx": "pack/ty11",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -562,7 +562,7 @@
   },
   {
    "atMs": 135600,
-   "sfx": "pack/ty12",
+   "sfx": "pack/ty7",
    "volume": 0.3,
    "why": "phim moi tu"
   }
@@ -833,34 +833,29 @@
    ]
   },
   {
-   "type": "huy",
-   "startMs": 400,
-   "endMs": 4200,
-   "x": 540,
-   "y": 60,
-   "align": "center",
-   "why": "hook, mat can - chu tren tran",
-   "words": [
+   "type": "hook",
+   "startMs": 300,
+   "endMs": 4250,
+   "y": 1130,
+   "why": "HOOK bat mat",
+   "lines": [
     {
-     "text": "đây là dự án",
-     "kind": "lead",
-     "color": "white",
-     "br": false,
-     "at": 0
+     "text": "Đây là dự án",
+     "at": 0.1,
+     "size": 70,
+     "style": "small"
     },
     {
-     "text": "cuối cùng",
-     "kind": "serif",
-     "color": "orange",
-     "br": true,
-     "at": 0.5
+     "text": "CUỐI CÙNG",
+     "at": 0.6,
+     "size": 158,
+     "style": "big"
     },
     {
-     "text": "của chủ đầu tư Vinhomes",
-     "kind": "small",
-     "color": "white",
-     "br": true,
-     "at": 1.3
+     "text": "CỦA VINHOMES",
+     "at": 2.2,
+     "size": 76,
+     "style": "mid"
     }
    ]
   },

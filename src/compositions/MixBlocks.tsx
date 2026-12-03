@@ -11,6 +11,7 @@ import { HuyBlock, type HuyWord } from "./HuyText";
 export type MixBlock =
   | { type: "huy"; startMs: number; endMs: number; words: HuyWord[]; x: number; y: number; align: "left" | "right" | "center"; width?: number; soft?: boolean; why?: string }
   | { type: "cond"; startMs: number; endMs: number; main: string; script: string; y: number; size?: number; grad?: [string, string, string]; glow?: string; scriptAt?: number; mainAt?: number; font?: CondFont; scriptPos?: "below" | "above"; why?: string }
+  | { type: "hook"; startMs: number; endMs: number; y: number; lines: Array<{ text: string; at: number; size: number; style: "small" | "big" | "mid" }>; why?: string }
   | { type: "mind"; startMs: number; endMs: number; center: string; nodes: Array<{ text: string; at: number }>; y: number; why?: string };
 
 /** Cap font hoc tu video lopphovlog (ban thay the co dau tieng Viet) */
@@ -120,13 +121,47 @@ const Mind: React.FC<{ b: Extract<MixBlock, { type: "mind" }> }> = ({ b }) => {
   );
 };
 
+/** HOOK mo dau: tung dong DAP vao (phong to -> dung, loe trang, rung khung), dong chinh rat to gradient vang-cam phat sang */
+const Hook: React.FC<{ b: Extract<MixBlock, { type: "hook" }> }> = ({ b }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  const slam = (at: number) => interpolate(t, [at, at + 0.16], [0, 1], { ...C, easing: Easing.out(Easing.back(2.2)) });
+  const big = b.lines.find((l) => l.style === "big");
+  const since = big ? t - big.at : -1;
+  const shake = since > 0 && since < 0.35 ? Math.sin(since * 90) * 14 * (1 - since / 0.35) : 0;
+  const flash = since > 0 && since < 0.25 ? 0.55 * (1 - since / 0.25) : 0;
+  return (
+    <AbsoluteFill style={{ translate: `${shake}px ${shake * 0.5}px` }}>
+      <AbsoluteFill style={{ background: "#fff", opacity: flash, mixBlendMode: "screen" }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: b.y - 140, height: 640, background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.45) 30%, rgba(0,0,0,0.45) 75%, rgba(0,0,0,0) 100%)", opacity: interpolate(t, [0, 0.3], [0, 1], C) }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: b.y, textAlign: "center" }}>
+        {b.lines.map((l, i) => {
+          const k = slam(l.at);
+          const st: React.CSSProperties =
+            l.style === "big"
+              ? { fontFamily: "'Montserrat'", fontWeight: 900, letterSpacing: "-0.01em", color: "transparent", backgroundImage: "linear-gradient(180deg,#FFF3C4 0%,#FFC93C 45%,#FF7A1A 100%)", WebkitBackgroundClip: "text", backgroundClip: "text", filter: "drop-shadow(0 0 2px rgba(0,0,0,0.9)) drop-shadow(0 0 26px rgba(255,140,30,0.75)) drop-shadow(0 8px 10px rgba(0,0,0,0.6))", lineHeight: 1.15, paddingTop: l.size * 0.1 }
+              : l.style === "mid"
+                ? { fontFamily: "'Montserrat'", fontWeight: 800, color: "#fff", textShadow: "0 0 3px #000, 0 4px 14px rgba(0,0,0,0.7)", letterSpacing: "0.04em", lineHeight: 1.2 }
+                : { fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 700, color: "#fff", textShadow: "0 0 3px #000, 0 4px 14px rgba(0,0,0,0.7)", lineHeight: 1.2 };
+          return (
+            <div key={i} style={{ ...st, fontSize: l.size, whiteSpace: "nowrap", opacity: Math.min(1, k * 1.5), scale: String(interpolate(k, [0, 1], [l.style === "big" ? 2.4 : 1.6, 1])), filter: `${st.filter ?? ""} blur(${(1 - Math.min(1, k)) * 10}px)` }}>
+              {l.text}
+            </div>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const MixLayer: React.FC<{ blocks: MixBlock[] }> = ({ blocks }) => {
   const { fps } = useVideoConfig();
   const toF = (ms: number) => Math.round((ms / 1000) * fps);
   return (
     <>
       {blocks.map((b, i) => (
-        <Sequence key={i} from={toF(b.startMs)} durationInFrames={Math.max(1, toF(b.endMs) - toF(b.startMs))} name={`${b.type}: ${b.type === "cond" ? b.main : b.type === "mind" ? b.center : b.words.map((w) => w.text).join(" ")}`}>
+        <Sequence key={i} from={toF(b.startMs)} durationInFrames={Math.max(1, toF(b.endMs) - toF(b.startMs))} name={`${b.type}: ${b.type === "cond" ? b.main : b.type === "mind" ? b.center : b.type === "hook" ? b.lines.map((l) => l.text).join(" ") : b.words.map((w) => w.text).join(" ")}`}>
           <Exit>
             {b.type === "huy" ? (
               <>
@@ -134,6 +169,8 @@ export const MixLayer: React.FC<{ blocks: MixBlock[] }> = ({ blocks }) => {
                 <div style={{ position: "absolute", left: b.align === "left" ? b.x - 80 : b.align === "right" ? b.x - 840 : b.x - 460, top: b.y - 90, width: 920, height: 560, background: "radial-gradient(ellipse at center, rgba(0,0,0,0.32) 0%, rgba(0,0,0,0.16) 45%, rgba(0,0,0,0) 72%)" }} />
                 <HuyBlock words={b.words} x={b.x} y={b.y} align={b.align} width={b.width} />
               </>
+            ) : b.type === "hook" ? (
+              <Hook b={b} />
             ) : b.type === "mind" ? (
               <Mind b={b} />
             ) : (

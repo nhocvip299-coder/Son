@@ -9,7 +9,8 @@ from scipy.signal import butter, sosfilt
 W = sys.argv[1]
 clips = [os.path.basename(p) for p in sorted(glob.glob(f"{W}/asr/*")) if os.path.exists(f"{p}/captions.json")]
 def pcm(n):
-    return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f"{W}/raw/{n}.mp4", "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
+    src = (glob.glob(f"{W}/raw/{n}.*") or [f"{W}/proxy/{n}.mp4"])[0]
+    return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
 def env(x, lo, hi, hop):
     y = sosfilt(butter(4, [lo, hi], "bp", fs=16000, output="sos"), x)
     return 20 * np.log10(np.array([np.sqrt((y[i:i + hop] ** 2).mean()) for i in range(0, len(y) - hop, hop)]) + 1e-9)

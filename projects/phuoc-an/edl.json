@@ -1,0 +1,123 @@
+{
+ "_note": "Review Quan Phuoc An (chuyen long lon) - 6 clip iPhone. Chi IMG_0124 co loi ro; cac clip khac Whisper ao giac ('subscribe Ghien Mi Go') -> tua x2, khong phu de.",
+ "source": "inputs/phuoc-an/source.mp4",
+ "clips": {
+  "IMG_0124": 0,
+  "IMG_0125": 32.467,
+  "IMG_0126": 39.417,
+  "IMG_0127": 51.95,
+  "IMG_0129": 54.45,
+  "IMG_0130": 65.233
+ },
+ "segments": [
+  {
+   "clip": "IMG_0124",
+   "a": 6.3,
+   "b": 25.2,
+   "speed": 1,
+   "note": "HOOK + kể: người giàu tham việc, thất nghiệp tham ăn; 8h sáng cháo+phở, 11h đi đá cháo lòng"
+  },
+  {
+   "clip": "IMG_0126",
+   "a": 0.0,
+   "b": 12.5,
+   "speed": 2,
+   "note": "Biển Quán Phước An (không thoại)"
+  },
+  {
+   "clip": "IMG_0124",
+   "a": 25.2,
+   "b": 32.4,
+   "speed": 2,
+   "note": "Đi vào quán (không thoại)"
+  },
+  {
+   "clip": "IMG_0125",
+   "a": 0.0,
+   "b": 6.9,
+   "speed": 2,
+   "note": "Bàn ăn, chè xanh, rau (không thoại)"
+  },
+  {
+   "clip": "IMG_0129",
+   "a": 0.0,
+   "b": 10.7,
+   "speed": 2,
+   "note": "Bàn ăn, đĩa lòng (lời không rõ)"
+  },
+  {
+   "clip": "IMG_0127",
+   "a": 0.0,
+   "b": 2.5,
+   "speed": 1,
+   "note": "Cận đĩa lòng"
+  },
+  {
+   "clip": "IMG_0130",
+   "a": 0.0,
+   "b": 22.6,
+   "speed": 2,
+   "note": "Bát lòng lớn, cả bàn ăn (không thoại)"
+  }
+ ],
+ "dropped": [
+  {
+   "clip": "IMG_0124",
+   "a": 0,
+   "b": 6.3,
+   "why": "canh duong + 'chi em nha minh nhe' nho, khoang lang"
+  }
+ ],
+ "noCaption": [
+  {
+   "clip": "IMG_0127",
+   "a": 0,
+   "b": 2.5,
+   "why": "Whisper bịa 'Cảm ơn các bạn đã theo dõi'"
+  }
+ ],
+ "titles": [
+  {
+   "clip": "IMG_0124",
+   "at": 6.5,
+   "dur": 3.2,
+   "effect": "zoomPunch",
+   "text": "NGƯỜI GIÀU THAM VIỆC | THẤT NGHIỆP THAM ĂN"
+  },
+  {
+   "clip": "IMG_0124",
+   "at": 12.6,
+   "dur": 2.6,
+   "effect": "popBounce",
+   "text": "*8H SÁNG* | CHÁO + PHỞ"
+  },
+  {
+   "clip": "IMG_0124",
+   "at": 22.6,
+   "dur": 2.4,
+   "effect": "slideMask",
+   "text": "11H ĐI ĐÁ *CHÁO LÒNG*"
+  },
+  {
+   "clip": "IMG_0126",
+   "at": 0.6,
+   "dur": 3.0,
+   "effect": "zoomPunch",
+   "text": "QUÁN PHƯỚC AN | CHUYÊN LÒNG LỢN"
+  },
+  {
+   "clip": "IMG_0129",
+   "at": 1.0,
+   "dur": 2.4,
+   "effect": "typewriter",
+   "text": "LÒNG LỢN *ĐẦY MÂM*"
+  },
+  {
+   "clip": "IMG_0130",
+   "at": 12.0,
+   "dur": 2.6,
+   "effect": "popBounce",
+   "text": "ĂN NO *CĂNG BỤNG*"
+  }
+ ]
+}

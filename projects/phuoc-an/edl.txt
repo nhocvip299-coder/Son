@@ -1,0 +1,19 @@
+Tổng: 0:51.4 (quay gốc 5:48)
+ 1. 0:00.0–0:18.9  1x     clip IMG_0124 6.3–25.2s  HOOK + kể: người giàu tham việc, thất nghiệp tham ăn; 8h sáng cháo+phở, 11h đi đá cháo lòng
+ 2. 0:18.9–0:25.1  x2 ▶▶  clip IMG_0126 0.0–12.5s  Biển Quán Phước An (không thoại)
+ 3. 0:25.1–0:28.8  x2 ▶▶  clip IMG_0124 25.2–32.4s  Đi vào quán (không thoại)
+ 4. 0:28.8–0:32.2  x2 ▶▶  clip IMG_0125 0.0–6.9s  Bàn ăn, chè xanh, rau (không thoại)
+ 5. 0:32.2–0:37.6  x2 ▶▶  clip IMG_0129 0.0–10.7s  Bàn ăn, đĩa lòng (lời không rõ)
+ 6. 0:37.6–0:40.1  1x     clip IMG_0127 0.0–2.5s  Cận đĩa lòng
+ 7. 0:40.1–0:51.4  x2 ▶▶  clip IMG_0130 0.0–22.6s  Bát lòng lớn, cả bàn ăn (không thoại)
+
+Bỏ phụ đề (nghe không rõ):
+  clip IMG_0127 0.0–2.5s: Whisper bịa 'Cảm ơn các bạn đã theo dõi'
+
+Chữ hiệu ứng:
+  0:00.2  zoomPunch  NGƯỜI GIÀU THAM VIỆC | THẤT NGHIỆP THAM ĂN  (y=980)
+  0:06.3  popBounce  *8H SÁNG* | CHÁO + PHỞ  (y=980)
+  0:16.3  slideMask  11H ĐI ĐÁ *CHÁO LÒNG*  (y=400)
+  0:19.2  zoomPunch  QUÁN PHƯỚC AN | CHUYÊN LÒNG LỢN  (y=466)
+  0:32.7  typewriter LÒNG LỢN *ĐẦY MÂM*  (y=520)
+  0:46.0  popBounce  ĂN NO *CĂNG BỤNG*  (y=980)

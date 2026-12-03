@@ -8,15 +8,38 @@ import { Video } from "@remotion/media";
  *  - 3 cap chu trong 1 khoi: dan nho (sans thuong) / tu khoa RAT TO serif nghieng cam / cum IN HOA dam vua.
  *  - Mau trang + cam, bong mem; tung tu hien theo loi noi (at = giay).
  */
-export type HuyWord = { text: string; kind: "lead" | "serif" | "bold" | "small"; color?: "white" | "orange"; at: number; size?: number; br?: boolean; dur?: number };
+export type HuyWord = { text: string; kind: "lead" | "serif" | "bold" | "small" | "clock"; color?: "white" | "orange"; at: number; size?: number; br?: boolean; dur?: number };
 const ORANGE = "linear-gradient(180deg,#FFB14A 0%,#F28C28 55%,#D9650F 100%)";
 const base: Record<HuyWord["kind"], React.CSSProperties> = {
   lead: { fontFamily: "'Montserrat'", fontWeight: 600, fontSize: 48 },
   small: { fontFamily: "'Montserrat'", fontWeight: 500, fontSize: 38 },
   serif: { fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 800, fontSize: 150, lineHeight: 1.12, letterSpacing: "-0.01em" },
+  clock: {},
   bold: { fontFamily: "'Montserrat'", fontWeight: 800, fontSize: 60, textTransform: "uppercase", letterSpacing: "0.03em" },
 };
+/** [tu duy text: chu minh hoa nghia] dong ho bam gio quet tu 0 -> 10 phut (1/6 vong) quanh tu "10 phut" */
+const Clock: React.FC<{ w: HuyWord }> = ({ w }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps - w.at;
+  const k = interpolate(t, [0, 0.25], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const sweep = interpolate(t, [0.2, 1.1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+  const R = 52, C2 = 2 * Math.PI * R;
+  const ang = -90 + sweep * 60; // 10 phut = 60 do
+  return (
+    <span style={{ display: "inline-block", verticalAlign: "middle", marginRight: "0.25em", opacity: k, scale: String(0.7 + 0.3 * k) }}>
+      <svg width={190} height={190} viewBox="-65 -65 130 130" style={{ filter: "drop-shadow(0 4px 10px rgba(0,0,0,0.45))" }}>
+        <circle r={R} fill="rgba(0,0,0,0.25)" stroke="rgba(255,255,255,0.85)" strokeWidth={5} />
+        <circle r={R} fill="none" stroke="#F28C28" strokeWidth={9} strokeDasharray={`${C2 * sweep / 6} ${C2}`} transform="rotate(-90)" strokeLinecap="round" />
+        <rect x={-8} y={-R - 16} width={16} height={10} rx={3} fill="#fff" />
+        <line x1={0} y1={0} x2={Math.cos((ang * Math.PI) / 180) * (R - 12)} y2={Math.sin((ang * Math.PI) / 180) * (R - 12)} stroke="#fff" strokeWidth={5} strokeLinecap="round" />
+        <circle r={6} fill="#F28C28" />
+      </svg>
+    </span>
+  );
+};
 const Word: React.FC<{ w: HuyWord }> = ({ w }) => {
+  if (w.kind === "clock") return <Clock w={w} />;
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const k = interpolate(f / fps, [w.at, w.at + (w.dur ?? 0.22)], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });

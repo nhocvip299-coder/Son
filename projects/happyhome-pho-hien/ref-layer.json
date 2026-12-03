@@ -100,7 +100,7 @@
   },
   {
    "atMs": 1700,
-   "sfx": "pack/ty1",
+   "sfx": "pack/ty6",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -124,7 +124,7 @@
   },
   {
    "atMs": 7800,
-   "sfx": "pack/ty6",
+   "sfx": "pack/ty11",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -136,19 +136,19 @@
   },
   {
    "atMs": 9600,
-   "sfx": "pack/ty15",
+   "sfx": "pack/ty4",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 9850,
-   "sfx": "pack/ty16",
+   "sfx": "pack/ty5",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 10300,
-   "sfx": "pack/ty1",
+   "sfx": "pack/ty6",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -316,13 +316,13 @@
   },
   {
    "atMs": 56900,
-   "sfx": "pack/ty4",
+   "sfx": "pack/ty9",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 57500,
-   "sfx": "pack/ty5",
+   "sfx": "pack/ty10",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -340,7 +340,7 @@
   },
   {
    "atMs": 61700,
-   "sfx": "pack/ty9",
+   "sfx": "pack/ty14",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -406,13 +406,19 @@
   },
   {
    "atMs": 83000,
-   "sfx": "pack/ty14",
+   "sfx": "pack/ty3",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
    "atMs": 83800,
-   "sfx": "pack/ty15",
+   "sfx": "pack/ty4",
+   "volume": 0.3,
+   "why": "phim moi tu"
+  },
+  {
+   "atMs": 84400,
+   "sfx": "pack/ty5",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -447,16 +453,22 @@
    "why": "chu phoi"
   },
   {
-   "atMs": 93000,
+   "atMs": 91250,
    "sfx": "pack/tt-select",
    "volume": 0.45,
    "why": "chu phoi"
   },
   {
+   "atMs": 91700,
+   "sfx": "pack/tt-cyber",
+   "volume": 0.45,
+   "why": "chu phoi"
+  },
+  {
    "atMs": 93400,
-   "sfx": "pack/ty3",
-   "volume": 0.3,
-   "why": "phim moi tu"
+   "sfx": "pack/tt-select",
+   "volume": 0.45,
+   "why": "chu phoi"
   },
   {
    "atMs": 94600,
@@ -466,7 +478,7 @@
   },
   {
    "atMs": 95200,
-   "sfx": "pack/ty4",
+   "sfx": "pack/ty13",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -478,7 +490,7 @@
   },
   {
    "atMs": 97900,
-   "sfx": "pack/ty11",
+   "sfx": "pack/ty16",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -489,13 +501,13 @@
    "why": "chu phoi"
   },
   {
-   "atMs": 100300,
-   "sfx": "pack/ty12",
+   "atMs": 99900,
+   "sfx": "pack/ty1",
    "volume": 0.3,
    "why": "phim moi tu"
   },
   {
-   "atMs": 100900,
+   "atMs": 101150,
    "sfx": "pack/tt-select",
    "volume": 0.45,
    "why": "chu phoi"
@@ -507,10 +519,16 @@
    "why": "chu phoi"
   },
   {
-   "atMs": 104200,
+   "atMs": 102400,
    "sfx": "pack/tt-select",
    "volume": 0.45,
    "why": "chu phoi"
+  },
+  {
+   "atMs": 104200,
+   "sfx": "pack/ty7",
+   "volume": 0.3,
+   "why": "phim moi tu"
   },
   {
    "atMs": 104700,
@@ -520,7 +538,7 @@
   },
   {
    "atMs": 105000,
-   "sfx": "pack/ty13",
+   "sfx": "pack/ty8",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -538,7 +556,7 @@
   },
   {
    "atMs": 108400,
-   "sfx": "pack/ty16",
+   "sfx": "pack/ty5",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -562,7 +580,19 @@
   },
   {
    "atMs": 114000,
-   "sfx": "pack/ty5",
+   "sfx": "pack/ty10",
+   "volume": 0.3,
+   "why": "phim moi tu"
+  },
+  {
+   "atMs": 115600,
+   "sfx": "pack/tt-select",
+   "volume": 0.45,
+   "why": "chu phoi"
+  },
+  {
+   "atMs": 116800,
+   "sfx": "pack/ty1",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -616,7 +646,7 @@
   },
   {
    "atMs": 128200,
-   "sfx": "pack/ty10",
+   "sfx": "pack/ty15",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -628,7 +658,7 @@
   },
   {
    "atMs": 129100,
-   "sfx": "pack/ty11",
+   "sfx": "pack/ty16",
    "volume": 0.3,
    "why": "phim moi tu"
   },
@@ -652,7 +682,7 @@
   },
   {
    "atMs": 135600,
-   "sfx": "pack/ty2",
+   "sfx": "pack/ty12",
    "volume": 0.3,
    "why": "phim moi tu"
   }
@@ -681,6 +711,31 @@
   ]
  },
  "mix": [
+  {
+   "type": "huy",
+   "startMs": 115600,
+   "endMs": 117250,
+   "x": 540,
+   "y": 70,
+   "align": "center",
+   "why": "mat do: dan vao 30 tien ich",
+   "words": [
+    {
+     "text": "khi sống tại đây",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0
+    },
+    {
+     "text": "anh chị được",
+     "kind": "lead",
+     "color": "white",
+     "br": true,
+     "at": 1.2
+    }
+   ]
+  },
   {
    "type": "huy",
    "startMs": 40750,
@@ -1001,11 +1056,11 @@
   {
    "type": "huy",
    "startMs": 96700,
-   "endMs": 100400,
+   "endMs": 101100,
    "x": 540,
    "y": 70,
    "align": "center",
-   "why": "dan cau hoi",
+   "why": "doi lap: LUON HOI <-> khoi lo",
    "words": [
     {
      "text": "bình thường",
@@ -1030,10 +1085,10 @@
     },
     {
      "text": "luôn hỏi",
-     "kind": "small",
-     "color": "white",
+     "kind": "bold",
+     "color": "orange",
      "br": true,
-     "at": 3.6
+     "at": 3.2
     }
    ]
   },
@@ -1289,7 +1344,7 @@
    "x": 540,
    "y": 130,
    "align": "center",
-   "why": "vi tri",
+   "why": "vi tri + dong ho minh hoa nghia",
    "words": [
     {
      "text": "kết nối",
@@ -1313,6 +1368,13 @@
      "at": 1.5
     },
     {
+     "text": "",
+     "kind": "clock",
+     "color": "white",
+     "br": false,
+     "at": 2.1
+    },
+    {
      "text": "10 phút",
      "kind": "serif",
      "color": "orange",
@@ -1323,7 +1385,33 @@
   },
   {
    "type": "huy",
-   "startMs": 93000,
+   "startMs": 91250,
+   "endMs": 93300,
+   "x": 540,
+   "y": 130,
+   "align": "center",
+   "why": "mat do: lap quang trong",
+   "words": [
+    {
+     "text": "đặc biệt hơn nữa",
+     "kind": "lead",
+     "color": "white",
+     "br": false,
+     "at": 0
+    },
+    {
+     "text": "cạnh dự án",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "size": 120,
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 93350,
    "endMs": 96600,
    "x": 540,
    "y": 130,
@@ -1331,39 +1419,32 @@
    "why": "diem cong",
    "words": [
     {
-     "text": "cạnh dự án",
-     "kind": "lead",
-     "color": "white",
-     "br": false,
-     "at": 0
-    },
-    {
      "text": "sẽ có 2 phân khu",
      "kind": "small",
      "color": "white",
-     "br": true,
-     "at": 0.4
+     "br": false,
+     "at": 0.05
     },
     {
      "text": "Học viện",
      "kind": "serif",
      "color": "orange",
      "br": true,
-     "at": 1.6
+     "at": 1.25
     },
     {
      "text": "An Ninh",
      "kind": "bold",
      "color": "white",
      "br": true,
-     "at": 2.2
+     "at": 1.85
     }
    ]
   },
   {
    "type": "huy",
-   "startMs": 100500,
-   "endMs": 103900,
+   "startMs": 101150,
+   "endMs": 102350,
    "x": 540,
    "y": 70,
    "align": "center",
@@ -1374,20 +1455,20 @@
      "kind": "lead",
      "color": "white",
      "br": false,
-     "at": 0.4
+     "at": 0
     },
     {
      "text": "khách mua?",
      "kind": "serif",
      "color": "orange",
      "br": true,
-     "at": 0.9
+     "at": 0.25
     }
    ]
   },
   {
    "type": "huy",
-   "startMs": 104000,
+   "startMs": 102400,
    "endMs": 107000,
    "x": 540,
    "y": 70,
@@ -1395,25 +1476,32 @@
    "why": "tra loi",
    "words": [
     {
+     "text": "nhưng đến với Phố Hiến",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0
+    },
+    {
      "text": "anh chị",
      "kind": "lead",
      "color": "white",
-     "br": false,
-     "at": 0.2
+     "br": true,
+     "at": 1.8
     },
     {
      "text": "khỏi lo",
      "kind": "serif",
      "color": "orange",
      "br": true,
-     "at": 0.7
+     "at": 2.3
     },
     {
      "text": "vấn đề đấy",
      "kind": "small",
      "color": "white",
      "br": true,
-     "at": 1
+     "at": 2.6
     }
    ]
   },

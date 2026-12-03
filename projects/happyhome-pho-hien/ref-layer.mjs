@@ -34,6 +34,7 @@ const phoHien = [
   huy(50.7, 53.85, 540, 1040, "center", [W("với những dãy phố mang tên", "small", "white", false, 50.74), W("Thương Cảng", "serif", "orange", true, 51.95, 104), W("& Thịnh Vượng", "serif", "white", true, 52.8, 104)], "ten pho", soft),
 ];
 const mix = [
+  huy(115.6, 117.25, 540, 70, "center", [W("khi sống tại đây", "small", "white", false, 115.6), W("anh chị được", "lead", "white", true, 116.8)], "mat do: dan vao 30 tien ich"),
   ...phoHien,
   mind(87.2, 91.2, "Tiện ích lân cận", [["Bệnh viện", 87.7], ["Đại học", 88.8], ["TT hành chính", 89.6]], 1350, "lien ket tien ich -> so do"),
   mind(120.7, 125.0, "30 tiện ích", [["Trường học", 120.9], ["Bệnh viện", 121.7], ["Sân chơi", 122.4], ["Bể bơi", 123.0], ["Pickleball", 123.5]], 1400, "tien ich noi khu -> so do"),
@@ -42,7 +43,7 @@ const mix = [
   cond(30.1, 33.5, "VINHOMES", "chủ đầu tư", 32.2, 30.7, "chu dau tu", { font: "wide" }),
   cond(69.4, 73.4, "TẦNG TRỆT", "kinh doanh", 69.4, 71.1, "cong nang tang 1", { font: "slant", scriptPos: "above" }),
   cond(73.5, 76.3, "3 TẦNG TRÊN", "không gian sống", 73.6, 74.4, "cong nang tang tren", { font: "bebas" }),
-  huy(96.7, 100.4, 540, 70, "center", [W("bình thường", "small", "white", false, 96.7), W("khách mua", "lead", "white", true, 97.9), W("liền kề", "serif", "orange", true, 98.3), W("luôn hỏi", "small", "white", true, 100.3)], "dan cau hoi"),
+  huy(96.7, 101.1, 540, 70, "center", [W("bình thường", "small", "white", false, 96.7), W("khách mua", "lead", "white", true, 97.9), W("liền kề", "serif", "orange", true, 98.3), W("luôn hỏi", "bold", "orange", true, 99.9)], "doi lap: LUON HOI <-> khoi lo"),
   huy(107.2, 109.5, 540, 70, "center", [W("với", "small", "white", false, 107.2), W("4.400", "serif", "orange", true, 107.5), W("căn nhà ở xã hội", "bold", "white", true, 108.4)], "nguon cau"),
   huy(112.7, 115.5, 540, 70, "center", [W("nguồn khách", "lead", "white", false, 112.7), W("dồi dào", "serif", "orange", true, 113.3), W("cho anh chị kinh doanh", "small", "white", true, 114.0)], "loi ich"),
   huy(125.1, 131.0, 540, 120, "center", [W("em Sơn nhắc lại", "small", "white", false, 125.9), W("anh chị đang có", "lead", "white", true, 128.2), W("voucher", "serif", "orange", true, 129.1, 195), W("30%", "bold", "orange", false, 129.1)], "goi dung doi tuong"),
@@ -51,10 +52,11 @@ const mix = [
   huy(55.6, 59.5, 540, 120, "center", [W("toàn bộ dự án", "lead", "white", false, 55.6), W("31 hecta", "serif", "orange", true, 56.0), W("trong đó", "small", "white", true, 56.9), W("4.400 căn NOXH", "bold", "white", false, 57.5)], "so lieu, co mat"),
   huy(59.6, 62.3, 540, 120, "center", [W("nhưng đặc biệt chỉ có", "lead", "white", false, 59.6), W("303 căn", "serif", "orange", true, 61.0), W("liền kề", "bold", "white", true, 61.7)], "khan hiem"),
   cond(76.4, 80.3, "AN CƯ + KINH DOANH", "1 căn nhà, 2 giá trị", 78.4, 76.5, "loi ich cot loi", { font: "impact" }),
-  huy(82.3, 86.4, 540, 130, "center", [W("kết nối", "lead", "white", false, 82.4), W("TP Hưng Yên", "bold", "white", false, 83.0), W("chỉ", "small", "white", true, 83.8), W("10 phút", "serif", "orange", false, 84.5)], "vi tri"),
-  huy(93.0, 96.6, 540, 130, "center", [W("cạnh dự án", "lead", "white", false, 93.0), W("sẽ có 2 phân khu", "small", "white", true, 93.4), W("Học viện", "serif", "orange", true, 94.6), W("An Ninh", "bold", "white", true, 95.2)], "diem cong"),
-  huy(100.5, 103.9, 540, 70, "center", [W("ai sẽ là", "lead", "white", false, 100.9), W("khách mua?", "serif", "orange", true, 101.4)], "cau hoi"),
-  huy(104.0, 107.0, 540, 70, "center", [W("anh chị", "lead", "white", false, 104.2), W("khỏi lo", "serif", "orange", true, 104.7), W("vấn đề đấy", "small", "white", true, 105.0)], "tra loi"),
+  huy(82.3, 86.4, 540, 130, "center", [W("kết nối", "lead", "white", false, 82.4), W("TP Hưng Yên", "bold", "white", false, 83.0), W("chỉ", "small", "white", true, 83.8), W("", "clock", "white", false, 84.4), W("10 phút", "serif", "orange", false, 84.5)], "vi tri + dong ho minh hoa nghia"),
+  huy(91.25, 93.3, 540, 130, "center", [W("đặc biệt hơn nữa", "lead", "white", false, 91.25), W("cạnh dự án", "serif", "orange", true, 91.7, 120)], "mat do: lap quang trong"),
+  huy(93.35, 96.6, 540, 130, "center", [W("sẽ có 2 phân khu", "small", "white", false, 93.4), W("Học viện", "serif", "orange", true, 94.6), W("An Ninh", "bold", "white", true, 95.2)], "diem cong"),
+  huy(101.15, 102.35, 540, 70, "center", [W("ai sẽ là", "lead", "white", false, 100.9), W("khách mua?", "serif", "orange", true, 101.4)], "cau hoi"),
+  huy(102.4, 107.0, 540, 70, "center", [W("nhưng đến với Phố Hiến", "small", "white", false, 102.4), W("anh chị", "lead", "white", true, 104.2), W("khỏi lo", "serif", "orange", true, 104.7), W("vấn đề đấy", "small", "white", true, 105.0)], "tra loi"),
   huy(133.5, 136.6, 540, 130, "center", [W("liên hệ trực tiếp", "lead", "white", false, 134.1), W("em Sơn", "serif", "orange", true, 135.3), W("ngay", "small", "white", false, 135.6)], "CTA"),
 ];
 // PHU DE CHAY CHU doan ke ve Pho Hien (0:40-0:54) - go tung ky tu + tieng phim

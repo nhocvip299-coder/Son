@@ -1,0 +1,77 @@
+{
+ "_note": "Quan Phuoc An - ban long tieng giong nu (ElevenLabs). Hinh: ban khong mat khong tua, cat lai khop giong (xem projects/phuoc-an/khongmat.txt).",
+ "source": "inputs/phuoc-an-vo/source.mp4",
+ "clips": {
+  "VO": 0
+ },
+ "shots": "IMG_0124 0-2.6 (duong) | IMG_0124 26.2-32.4 (duong->bien->vao quan) | IMG_0127 0-2.5 (bien quan) | IMG_0125 0-6.9 (ban dong nguoi) | IMG_0126 0-12.5 (bat che xanh, ban an) | IMG_0129 0-6.5 (ban an tu tren) | IMG_0130 0-20.4 (dia oc/long, bat long to, ca ban an)",
+ "segments": [
+  {
+   "clip": "VO",
+   "a": 0,
+   "b": 57.6,
+   "speed": 1,
+   "note": "Toan bo giong long tieng"
+  }
+ ],
+ "dropped": [],
+ "noCaption": [],
+ "titles": [
+  {
+   "clip": "VO",
+   "at": 0.2,
+   "dur": 2.6,
+   "effect": "popBounce",
+   "text": "*11H TRƯA* | ĐI ĂN THÔI"
+  },
+  {
+   "clip": "VO",
+   "at": 9.2,
+   "dur": 1.4,
+   "effect": "zoomPunch",
+   "text": "QUÁN LÒNG PHƯỚC AN"
+  },
+  {
+   "clip": "VO",
+   "at": 10.6,
+   "dur": 3.2,
+   "effect": "slideMask",
+   "text": "*121 SAO BIỂN 6* | VIN OCEAN PARK 2"
+  },
+  {
+   "clip": "VO",
+   "at": 23.0,
+   "dur": 2.4,
+   "effect": "typewriter",
+   "text": "RAU + *CHÈ XANH*"
+  },
+  {
+   "clip": "VO",
+   "at": 33.2,
+   "dur": 2.0,
+   "effect": "popBounce",
+   "text": "TRẮNG *GIÒN* SẠCH"
+  },
+  {
+   "clip": "VO",
+   "at": 37.3,
+   "dur": 2.0,
+   "effect": "zoomPunch",
+   "text": "BÁT LÒNG TO ĐÙNG"
+  },
+  {
+   "clip": "VO",
+   "at": 49.2,
+   "dur": 3.6,
+   "effect": "slideMask",
+   "text": "*121 SAO BIỂN 6* | VIN OCEAN PARK 2"
+  },
+  {
+   "clip": "VO",
+   "at": 55.0,
+   "dur": 2.2,
+   "effect": "popBounce",
+   "text": "HÔM NAY *TAO KHEN*"
+  }
+ ]
+}

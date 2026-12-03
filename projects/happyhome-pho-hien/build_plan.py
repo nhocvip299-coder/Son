@@ -65,12 +65,9 @@ broll = [
     ph(48800, 50600, 31600, "Pho Hien: pho dem"),                       # duoc danh thuc tren manh dat nay
     tt(50600, 53900, 92500, "3D: day shophouse"),
     # 53.9-62.3 lo mat (canh dep)
-    fit("sk-17", 62300, 65300, "4 tang"),                                          # 1:02-1:20 doc kich ban (mat nhin xuong, khung cat nua mat)
-    fit("sk-20", 65300, 69300, "233m2"),
-    tt(69300, 70800, 83000, "3D: cua hang tang tret"),
-    tt(70800, 73500, 86600, "3D: van phong"),
-    tt(73500, 76300, 24600, "3D: ban cong phong khach"),
-    fit("sk-16", 76300, 80300, "an cu + kinh doanh"),
+    # [NGUOI DUNG 12/2026] doan cong nang (doc kich ban): canh minh hoa dong thay anh salekit tinh
+    {"src": "", "kind": "scene", "name": "hhHouse", "startMs": 62300, "durationMs": 18000,
+     "cues": {"floors": 0.2, "area": 2.0, "plot": 4.7, "shop": 7.1, "live": 11.3, "both": 14.1}, "note": "ban ve can lien ke 4 tang"},
 ]
 
 def big(t, a, b):

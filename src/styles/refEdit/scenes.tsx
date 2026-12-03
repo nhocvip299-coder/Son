@@ -1542,3 +1542,89 @@ const HhVoucherSteps: React.FC<{ c: Cues }> = ({ c }) => {
 };
 Object.assign(SCENES, { hhVoucher: HhVoucher });
 Object.assign(LOWER, { hhVoucher: HhVoucherSteps });
+
+// ================= [AI] Happy Home: CONG NANG CAN LIEN KE (ban ve mat dung, dung theo loi noi) =================
+// cues (giay tuong doi): floors (4 tang moc len), area (233m2 san), plot (70m2 dat), shop (tang tret kinh doanh), live (3 tang tren o), both (2 gia tri)
+const HhHouse: React.FC<{ c: Cues }> = ({ c }) => {
+  const { t } = useSec();
+  const W = 480, FH = 165, X0 = 540 - W / 2, BASE = 1040, TOP = BASE - FH * 4;
+  const grow = interpolate(t, [c.floors, c.floors + 1.4], [0, 1], { ...C, easing: Easing.inOut(Easing.cubic) });
+  const area = lin(t, c.area, 1.2);
+  const plot = lin(t, c.plot, 0.8);
+  const shop = lin(t, c.shop, 0.6);
+  const live = lin(t, c.live, 0.6);
+  const both = lin(t, c.both, 0.6);
+  const GOLDC = "#E2B85C", TEAL = "#3FC7C2", LINE = "rgba(220,235,255,0.9)";
+  const floorFill = (i: number) => (i === 0 ? `rgba(226,184,92,${0.08 + shop * 0.55})` : `rgba(63,199,194,${0.06 + live * 0.42})`);
+  const floorShown = (i: number) => interpolate(grow, [i / 4, (i + 1) / 4], [0, 1], C);
+  const num = (v: number) => Math.round(v);
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, #1B2E47 0%, #0D1726 70%)" }}>
+      {/* luoi ban ve */}
+      <AbsoluteFill style={{ opacity: 0.12, backgroundImage: "linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px)", backgroundSize: "60px 60px" }} />
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+        {/* lo dat 70m2 */}
+        <g opacity={plot}>
+          <rect x={X0 - 60} y={BASE + 6} width={(W + 120) * plot} height={26} fill="rgba(226,184,92,0.25)" stroke={GOLDC} strokeWidth={2} />
+        </g>
+        <line x1={X0 - 120} y1={BASE + 6} x2={X0 + W + 120} y2={BASE + 6} stroke={LINE} strokeWidth={3} opacity={Math.min(1, grow * 4)} />
+        {[0, 1, 2, 3].map((i) => {
+          const k = floorShown(i);
+          const y = BASE - FH * (i + 1);
+          return (
+            <g key={i} opacity={k} transform={`translate(0 ${(1 - k) * 30})`}>
+              <rect x={X0} y={y} width={W} height={FH} fill={floorFill(i)} stroke={LINE} strokeWidth={3} />
+              {i === 0 ? (
+                <>
+                  <rect x={X0 + 40} y={y + 30} width={W - 80} height={FH - 30} fill="none" stroke={LINE} strokeWidth={2} />
+                  <line x1={X0 + W / 2} y1={y + 30} x2={X0 + W / 2} y2={y + FH} stroke={LINE} strokeWidth={2} />
+                  <path d={`M${X0 + 30} ${y + 24} h${W - 60}`} stroke={GOLDC} strokeWidth={6} opacity={shop} />
+                </>
+              ) : (
+                <>
+                  {[0, 1, 2].map((j) => (
+                    <rect key={j} x={X0 + 40 + j * 145} y={y + 30} width={110} height={84} rx={4} fill="rgba(255,255,255,0.06)" stroke={LINE} strokeWidth={2} />
+                  ))}
+                  <line x1={X0 + 20} y1={y + FH - 22} x2={X0 + W - 20} y2={y + FH - 22} stroke={LINE} strokeWidth={2} />
+                  {[...Array(9)].map((_, j) => (
+                    <line key={j} x1={X0 + 30 + j * 48} y1={y + FH - 22} x2={X0 + 30 + j * 48} y2={y + FH - 4} stroke={LINE} strokeWidth={1.5} />
+                  ))}
+                </>
+              )}
+            </g>
+          );
+        })}
+        {/* mai */}
+        <path d={`M${X0 - 16} ${TOP} L${X0 + W + 16} ${TOP} L${X0 + W - 30} ${TOP - 40} L${X0 + 30} ${TOP - 40} Z`} fill="rgba(255,255,255,0.08)" stroke={LINE} strokeWidth={3} opacity={floorShown(3)} />
+        {/* thuoc do 4 tang ben trai */}
+        <g opacity={Math.min(1, grow * 2)}>
+          <line x1={X0 - 70} y1={BASE} x2={X0 - 70} y2={BASE - FH * 4 * grow} stroke={GOLDC} strokeWidth={3} />
+          {[0, 1, 2, 3, 4].map((i) => (
+            <line key={i} x1={X0 - 84} y1={BASE - FH * i} x2={X0 - 56} y2={BASE - FH * i} stroke={GOLDC} strokeWidth={3} opacity={floorShown(Math.max(0, i - 1))} />
+          ))}
+        </g>
+      </svg>
+      {/* nhan so tang */}
+      {[0, 1, 2, 3].map((i) => (
+        <div key={i} style={{ position: "absolute", left: X0 - 150, top: BASE - FH * i - FH / 2, translate: "0 -50%", opacity: floorShown(i), fontFamily: "'Montserrat'", fontWeight: 700, fontSize: 30, color: GOLDC }}>T{i + 1}</div>
+      ))}
+      <div style={{ position: "absolute", left: X0 - 70, top: TOP - 110, translate: "-50% 0", opacity: grow, fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 800, fontSize: 64, color: GOLDC, whiteSpace: "nowrap" }}>4 tầng</div>
+      {/* tong san 233 m2 (dem so) */}
+      <div style={{ position: "absolute", left: X0 + W + 22, top: TOP + 40, opacity: Math.min(1, area * 2), fontFamily: "'Montserrat'", color: "#fff", whiteSpace: "nowrap" }}>
+        <div style={{ fontWeight: 500, fontSize: 28, letterSpacing: 3, color: "rgba(255,255,255,0.75)" }}>TỔNG SÀN</div>
+        <div style={{ fontWeight: 800, fontSize: 66, lineHeight: 1 }}>{num(233 * area)}<span style={{ fontSize: 34 }}> m²</span></div>
+      </div>
+      {/* dat 70 m2 */}
+      <div style={{ position: "absolute", left: 540, top: BASE + 60, translate: "-50% 0", opacity: plot, fontFamily: "'Montserrat'", whiteSpace: "nowrap", textAlign: "center" }}>
+        <span style={{ fontWeight: 500, fontSize: 30, letterSpacing: 3, color: "rgba(255,255,255,0.75)" }}>LÔ ĐẤT </span>
+        <span style={{ fontWeight: 800, fontSize: 56, color: GOLDC }}>{num(70 * plot)} m²</span>
+      </div>
+      {/* nhan cong nang */}
+      <div style={{ position: "absolute", left: 540, top: BASE - FH / 2 + 12, translate: `-50% calc(-50% + ${(1 - shop) * 20}px)`, opacity: shop, padding: "12px 24px", borderRadius: 999, background: GOLDC, fontFamily: "'Montserrat'", fontWeight: 800, fontSize: 32, color: "#1A1408", whiteSpace: "nowrap", boxShadow: "0 0 24px rgba(226,184,92,0.6)" }}>KINH DOANH</div>
+      <div style={{ position: "absolute", left: 540, top: BASE - FH * 2.5, translate: `-50% calc(-50% + ${(1 - live) * 20}px)`, opacity: live, padding: "12px 24px", borderRadius: 999, background: TEAL, fontFamily: "'Montserrat'", fontWeight: 800, fontSize: 32, color: "#06201F", whiteSpace: "nowrap", boxShadow: "0 0 24px rgba(63,199,194,0.6)" }}>AN CƯ</div>
+      {/* 2 gia tri: vong sang bao ca can */}
+      <div style={{ position: "absolute", left: X0 - 24, top: TOP - 52, width: W + 48, height: FH * 4 + 64, borderRadius: 20, border: `3px solid rgba(255,255,255,${0.85 * both})`, boxShadow: `0 0 ${40 * both}px rgba(226,184,92,${0.6 * both})` }} />
+    </AbsoluteFill>
+  );
+};
+Object.assign(SCENES, { hhHouse: HhHouse });

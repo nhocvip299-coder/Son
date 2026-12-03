@@ -344,67 +344,20 @@
    "note": "3D: day shophouse"
   },
   {
-   "src": "inputs/hh/sk-17.jpg",
-   "kind": "fit",
+   "src": "",
+   "kind": "scene",
+   "name": "hhHouse",
    "startMs": 62300,
-   "durationMs": 3000,
-   "cy": 680,
-   "note": "4 tang"
-  },
-  {
-   "src": "inputs/hh/sk-20.jpg",
-   "kind": "fit",
-   "startMs": 65300,
-   "durationMs": 4000,
-   "cy": 680,
-   "note": "233m2"
-  },
-  {
-   "src": "inputs/hh/tt3d.mp4",
-   "kind": "videofit",
-   "startMs": 69300,
-   "durationMs": 1500,
-   "srcStartMs": 83000,
-   "cy": 680,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "note": "3D: cua hang tang tret"
-  },
-  {
-   "src": "inputs/hh/tt3d.mp4",
-   "kind": "videofit",
-   "startMs": 70800,
-   "durationMs": 2700,
-   "srcStartMs": 86600,
-   "cy": 680,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "note": "3D: van phong"
-  },
-  {
-   "src": "inputs/hh/tt3d.mp4",
-   "kind": "videofit",
-   "startMs": 73500,
-   "durationMs": 2800,
-   "srcStartMs": 24600,
-   "cy": 680,
-   "zoom": [
-    1.0,
-    1.04
-   ],
-   "note": "3D: ban cong phong khach"
-  },
-  {
-   "src": "inputs/hh/sk-16.jpg",
-   "kind": "fit",
-   "startMs": 76300,
-   "durationMs": 4000,
-   "cy": 680,
-   "note": "an cu + kinh doanh"
+   "durationMs": 18000,
+   "cues": {
+    "floors": 0.2,
+    "area": 2.0,
+    "plot": 4.7,
+    "shop": 7.1,
+    "live": 11.3,
+    "both": 14.1
+   },
+   "note": "ban ve can lien ke 4 tang"
   }
  ],
  "bigNumbers": [],
@@ -437,30 +390,6 @@
      {
       "text": "Ra mắt 18/11",
       "at": 4.9
-     }
-    ],
-    "why": "thong so -> danh sach"
-   },
-   {
-    "type": "list",
-    "startMs": 63400,
-    "endMs": 69300,
-    "title": "Mỗi căn liền kề",
-    "titleAt": 0,
-    "layout": "stack",
-    "y": 0.62,
-    "items": [
-     {
-      "text": "Cao 4 tầng",
-      "at": 0.2
-     },
-     {
-      "text": "Sàn 233 m²",
-      "at": 2
-     },
-     {
-      "text": "Đất 70 m²",
-      "at": 4.3
      }
     ],
     "why": "thong so -> danh sach"
@@ -676,24 +605,6 @@
     "sfx": "pack/ty14",
     "volume": 0.3,
     "why": "phim moi tu"
-   },
-   {
-    "atMs": 63600,
-    "sfx": "pack/tt-select",
-    "volume": 0.42,
-    "why": "card"
-   },
-   {
-    "atMs": 65400,
-    "sfx": "pack/tt-select",
-    "volume": 0.42,
-    "why": "card"
-   },
-   {
-    "atMs": 67700,
-    "sfx": "pack/tt-select",
-    "volume": 0.42,
-    "why": "card"
    },
    {
     "atMs": 69400,
@@ -1368,7 +1279,7 @@
    "endMs": 73400,
    "main": "TẦNG TRỆT",
    "script": "kinh doanh",
-   "y": 1110,
+   "y": 1330,
    "mainAt": 0,
    "scriptAt": 1.7,
    "why": "cong nang tang 1",
@@ -1381,7 +1292,7 @@
    "endMs": 76300,
    "main": "3 TẦNG TRÊN",
    "script": "không gian sống",
-   "y": 1110,
+   "y": 1330,
    "mainAt": 0.1,
    "scriptAt": 0.9,
    "why": "cong nang tang tren",
@@ -1665,7 +1576,7 @@
    "endMs": 80300,
    "main": "AN CƯ + KINH DOANH",
    "script": "1 căn nhà, 2 giá trị",
-   "y": 1110,
+   "y": 1330,
    "mainAt": 2,
    "scriptAt": 0.1,
    "why": "loi ich cot loi",

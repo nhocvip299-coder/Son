@@ -1558,10 +1558,20 @@ const HhHouse: React.FC<{ c: Cues }> = ({ c }) => {
   const floorFill = (i: number) => (i === 0 ? `rgba(226,184,92,${0.08 + shop * 0.55})` : `rgba(63,199,194,${0.06 + live * 0.42})`);
   const floorShown = (i: number) => interpolate(grow, [i / 4, (i + 1) / 4], [0, 1], C);
   const num = (v: number) => Math.round(v);
+  // [NGUOI DUNG] chuyen dong nhe: may quay day cham + troi ngang, luoi troi nguoc (parallax), quang sang tho
+  const D = 18;
+  const cam = interpolate(t, [0, D], [0, 1], C);
+  const camScale = 1 + 0.07 * cam;
+  const camX = Math.sin(t * 0.35) * 14;
+  const camY = -26 * cam + Math.sin(t * 0.5) * 6;
+  const breathe = 0.5 + 0.5 * Math.sin(t * 2.2);
   return (
-    <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, #1B2E47 0%, #0D1726 70%)" }}>
-      {/* luoi ban ve */}
-      <AbsoluteFill style={{ opacity: 0.12, backgroundImage: "linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px)", backgroundSize: "60px 60px" }} />
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, #1B2E47 0%, #0D1726 70%)", overflow: "hidden" }}>
+      {/* luoi ban ve (troi nguoc chieu may quay) */}
+      <AbsoluteFill style={{ opacity: 0.12, backgroundImage: "linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px)", backgroundSize: "60px 60px", backgroundPosition: `${-camX * 1.5 + t * 6}px ${-camY * 1.5 + t * 4}px` }} />
+      {/* quang sang tho sau can nha */}
+      <div style={{ position: "absolute", left: 540, top: 720, width: 900, height: 900, translate: "-50% -50%", borderRadius: "50%", background: `radial-gradient(circle, rgba(226,184,92,${0.08 + 0.06 * breathe}) 0%, rgba(63,199,194,${0.04 + 0.03 * breathe}) 40%, transparent 70%)` }} />
+      <AbsoluteFill style={{ scale: String(camScale), translate: `${camX}px ${camY}px`, transformOrigin: "540px 760px" }}>
       <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         {/* lo dat 70m2 */}
         <g opacity={plot}>
@@ -1623,7 +1633,8 @@ const HhHouse: React.FC<{ c: Cues }> = ({ c }) => {
       <div style={{ position: "absolute", left: 540, top: BASE - FH / 2 + 12, translate: `-50% calc(-50% + ${(1 - shop) * 20}px)`, opacity: shop, padding: "12px 24px", borderRadius: 999, background: GOLDC, fontFamily: "'Montserrat'", fontWeight: 800, fontSize: 32, color: "#1A1408", whiteSpace: "nowrap", boxShadow: "0 0 24px rgba(226,184,92,0.6)" }}>KINH DOANH</div>
       <div style={{ position: "absolute", left: 540, top: BASE - FH * 2.5, translate: `-50% calc(-50% + ${(1 - live) * 20}px)`, opacity: live, padding: "12px 24px", borderRadius: 999, background: TEAL, fontFamily: "'Montserrat'", fontWeight: 800, fontSize: 32, color: "#06201F", whiteSpace: "nowrap", boxShadow: "0 0 24px rgba(63,199,194,0.6)" }}>AN CƯ</div>
       {/* 2 gia tri: vong sang bao ca can */}
-      <div style={{ position: "absolute", left: X0 - 24, top: TOP - 52, width: W + 48, height: FH * 4 + 64, borderRadius: 20, border: `3px solid rgba(255,255,255,${0.85 * both})`, boxShadow: `0 0 ${40 * both}px rgba(226,184,92,${0.6 * both})` }} />
+      <div style={{ position: "absolute", left: X0 - 24, top: TOP - 52, width: W + 48, height: FH * 4 + 64, borderRadius: 20, border: `3px solid rgba(255,255,255,${0.85 * both})`, boxShadow: `0 0 ${(30 + 20 * breathe) * both}px rgba(226,184,92,${0.6 * both})` }} />
+      </AbsoluteFill>
     </AbsoluteFill>
   );
 };

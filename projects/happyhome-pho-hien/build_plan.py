@@ -39,6 +39,8 @@ def p360(name, a, b, note):  # clip dung tu anh 360 Kuula (scripts/style/pano360
     return {"src": f"inputs/hh/360/{name}.mp4", "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": 0, "zoom": [1.0, 1.0], "note": note}
 def tt(a, b, s, note):  # phim 3D dien hoa (TikTok, 854x480 ngang) -> khung ngang tren nen mo
     return {"src": "inputs/hh/tt3d.mp4", "kind": "videofit", "startMs": a, "durationMs": b - a, "srcStartMs": s, "cy": 680, "zoom": [1.0, 1.04], "note": note}
+def td(a, b, s, note):  # flycam TIEN DO 11/2026 (TikTok romanproperty, 1920x1080 ngang) -> khung ngang tren nen mo
+    return {"src": "inputs/hh/tiendo.mp4", "kind": "videofit", "startMs": a, "durationMs": b - a, "srcStartMs": s, "cy": 680, "zoom": [1.0, 1.05], "note": note}
 def fly(a, b, s, note):
     return {"src": FLY, "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": s, "zoom": [1.0, 1.08], "note": note}
 
@@ -50,7 +52,8 @@ broll = [
      "cues": {"what": 1.0, "pay": 4.3, "rest": 6.6, "deadline": 7.6, "stamp": 9.9}, "note": "giai thich voucher 30% (3 nhip)"},
     tt(26500, 30100, 1000, "3D: 303 can phat sang"),                             # 0:26-0:54 khung lech / mat khuat
     p360("dai-du-an", 30100, 33600, "360 ranh gioi du an"),
-    fly(33600, 37100, 33000, "khoi cong"),
+    td(33600, 35300, 26500, "tien do: cong truong lien ke"),          # "khoi cong 12/2025" -> tien do thuc te 11/2026
+    td(35300, 37100, 45200, "tien do: toa nha dang len"),
     fit("sk-9", 37100, 40700, "bo suu tap"),
     fit("sk-2", 40700, 44200, "nhat kinh ky"),
     tt(44200, 47000, 60800, "3D: le hoi duong pho"),

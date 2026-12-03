@@ -232,16 +232,30 @@
    "note": "360 ranh gioi du an"
   },
   {
-   "src": "inputs/hh/flycam.mp4",
-   "kind": "video",
+   "src": "inputs/hh/tiendo.mp4",
+   "kind": "videofit",
    "startMs": 33600,
-   "durationMs": 3500,
-   "srcStartMs": 33000,
+   "durationMs": 1700,
+   "srcStartMs": 26500,
+   "cy": 680,
    "zoom": [
     1.0,
-    1.08
+    1.05
    ],
-   "note": "khoi cong"
+   "note": "tien do: cong truong lien ke"
+  },
+  {
+   "src": "inputs/hh/tiendo.mp4",
+   "kind": "videofit",
+   "startMs": 35300,
+   "durationMs": 1800,
+   "srcStartMs": 45200,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "note": "tien do: toa nha dang len"
   },
   {
    "src": "inputs/hh/sk-9.jpg",

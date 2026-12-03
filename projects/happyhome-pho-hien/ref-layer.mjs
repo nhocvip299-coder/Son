@@ -71,13 +71,15 @@ const mixSfx = mix.filter((m) => !m.soft).flatMap((m) => {
 // moi tu cua khoi huyvid hien ra = 1 tieng phim (Keyboard typing, bo tongkronganclipper)
 const keySfx = mix.filter((m) => m.type === "huy" && !m.soft).flatMap((m, j) => m.words.slice(1).filter((w) => w.kind !== "serif").map((w, i) => ({ atMs: m.startMs + ms(w.at), sfx: `pack/ty${((j * 5 + i) % 16) + 1}`, volume: 0.6, why: "phim moi tu" })));
 mixSfx.push(...keySfx);
-mixSfx.push(...phoHien.flatMap((m) => m.words.filter((w, i) => i === 0 || w.br).map((w) => ({ atMs: m.startMs + ms(w.at), sfx: "pack/tt-select", volume: 0.55, why: "pho hien nhe" }))));
+// [NGUOI DUNG 12/2026] doan ke Pho Hien (40.7-53.9s): KHONG SFX chu de nguoi nghe cam xuc
+// mixSfx.push(...phoHien.flatMap((m) => m.words.filter((w, i) => i === 0 || w.br).map((w) => ({ atMs: m.startMs + ms(w.at), sfx: "pack/tt-select", volume: 0.55, why: "pho hien nhe" }))));
 
 // [NGUOI DUNG 12/2026] SFX lay tu video TikTok @tongkronganclipper.br (bo SFX sach): Cyber/Select/Keyboard/Text bubble/Clock
 const REMAP = { "pack/correct-jewel": "pack/tt-cyber", "pack/pop-bells-sang": "pack/tt-select", "pack/ui-notification": "pack/tt-bubble", "pack/ui-error": "pack/tt-clock" };
 // canh giai thich voucher (b-roll "hhVoucher" 15.2s): SFX theo nhip
 const sceneSfx = [[16.2, "pack/tt-select"], [19.85, "pack/tt-cyber"], [21.8, "pack/tt-select"], [22.8, "pack/tt-clock"], [25.1, "pack/tt-select"]].map(([t, n]) => ({ atMs: ms(t), sfx: n, volume: 1, why: "canh voucher" }));
-const sfx = [...autoSfx({ items, segments: [] }).map((c) => ({ ...c, sfx: REMAP[c.sfx] ?? c.sfx })), ...sceneSfx, ...mixSfx].sort((a, b) => a.atMs - b.atMs);
+const QUIET = [40700, 53900]; // doan ke Pho Hien: im SFX
+const sfx = [...autoSfx({ items, segments: [] }).map((c) => ({ ...c, sfx: REMAP[c.sfx] ?? c.sfx })), ...sceneSfx, ...mixSfx].filter((c) => c.atMs < QUIET[0] || c.atMs > QUIET[1]).sort((a, b) => a.atMs - b.atMs);
 // [NGUOI DUNG 12/2026] SFX hoi to -> giam ~6 dB toan bo (x0.5), tieng phim go 0.45 -> 0.3
 for (const c of sfx) c.volume = +((c.volume ?? 1) * 0.5).toFixed(2);
 REVEAL.keyVolume = 0.3;

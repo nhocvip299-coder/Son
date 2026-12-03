@@ -41,6 +41,8 @@ def tt(a, b, s, note):  # phim 3D dien hoa (TikTok, 854x480 ngang) -> khung ngan
     return {"src": "inputs/hh/tt3d.mp4", "kind": "videofit", "startMs": a, "durationMs": b - a, "srcStartMs": s, "cy": 680, "zoom": [1.0, 1.04], "note": note}
 def td(a, b, s, note):  # flycam TIEN DO 11/2026 (TikTok romanproperty, 1920x1080 ngang) -> khung ngang tren nen mo
     return {"src": "inputs/hh/tiendo.mp4", "kind": "videofit", "startMs": a, "durationMs": b - a, "srcStartMs": s, "cy": 680, "zoom": [1.0, 1.05], "note": note}
+def ph(a, b, s, note):  # video Pho Hien phuc dung (Facebook Hoang Cuong, cat bo vien den -> 1080x608 ngang)
+    return {"src": "inputs/hh/phohien.mp4", "kind": "videofit", "startMs": a, "durationMs": b - a, "srcStartMs": s, "cy": 680, "zoom": [1.0, 1.06], "note": note}
 def fly(a, b, s, note):
     return {"src": FLY, "kind": "video", "startMs": a, "durationMs": b - a, "srcStartMs": s, "zoom": [1.0, 1.08], "note": note}
 
@@ -55,9 +57,12 @@ broll = [
     td(33600, 35300, 26500, "tien do: cong truong lien ke"),          # "khoi cong 12/2025" -> tien do thuc te 11/2026
     td(35300, 37100, 45200, "tien do: toa nha dang len"),
     fit("sk-9", 37100, 40700, "bo suu tap"),
-    fit("sk-2", 40700, 44200, "nhat kinh ky"),
-    tt(44200, 47000, 60800, "3D: le hoi duong pho"),
-    tt(47000, 50600, 77000, "3D: pho xe co"),
+    # [NGUOI DUNG 12/2026] doan ke Pho Hien: video Pho Hien that (tu lieu phuc dung) cho song dong
+    ph(40700, 42800, 5000, "Pho Hien: song nuoc tu tren cao"),          # nguoi xua co cau / thu nhat Kinh Ky
+    ph(42800, 44200, 400, "Pho Hien: tieu de Pho Hien Hung Yen"),       # thu nhi Pho Hien
+    ph(44200, 47000, 8500, "Pho Hien: thuong cang thuyen buom"),        # thuong cang sam uat bac nhat Dang Ngoai
+    ph(47000, 48800, 28400, "Pho Hien: pho den long"),                  # tinh than giao thuong
+    ph(48800, 50600, 31600, "Pho Hien: pho dem"),                       # duoc danh thuc tren manh dat nay
     tt(50600, 53900, 92500, "3D: day shophouse"),
     # 53.9-62.3 lo mat (canh dep)
     fit("sk-17", 62300, 65300, "4 tang"),                                          # 1:02-1:20 doc kich ban (mat nhin xuong, khung cat nua mat)

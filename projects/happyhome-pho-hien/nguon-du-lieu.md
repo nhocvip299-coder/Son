@@ -23,3 +23,6 @@ Thông tin nhận cọc (tài khoản công ty): có trong tin nhắn gốc, kh�
 ## SFX chữ (12/2026) — từ TikTok @tongkronganclipper.br (https://vt.tiktok.com/ZSsdgWW9P/)
 - Cắt vào `public/sfx/pack/` (không lên Git): ty1..16 (Keyboard typing), tt-cyber (chữ đỏ), tt-select (dòng danh sách), tt-bubble (thẻ câu hỏi), tt-clock / tt-tick (cảnh báo hạn).
 - Bản dự phòng: `pack-vid8/` (tách từ clip vid8), `pack-mixkit/` (Mixkit).
+
+## Tư liệu Phố Hiến (đoạn 0:40–0:51)
+- Facebook reel "Khát vọng Phố Hiến được phục dựng văn hoá lịch sử" (Hoàng Cường Cáp Dây) — https://www.facebook.com/share/r/19QrNCTVhw/ — do người dùng chọn; cắt bỏ viền đen → `public/inputs/hh/phohien.mp4`. Cần đảm bảo được phép dùng trước khi đăng.

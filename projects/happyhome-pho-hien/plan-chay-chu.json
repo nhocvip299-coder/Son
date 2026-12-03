@@ -266,38 +266,69 @@
    "note": "bo suu tap"
   },
   {
-   "src": "inputs/hh/sk-2.jpg",
-   "kind": "fit",
+   "src": "inputs/hh/phohien.mp4",
+   "kind": "videofit",
    "startMs": 40700,
-   "durationMs": 3500,
+   "durationMs": 2100,
+   "srcStartMs": 5000,
    "cy": 680,
-   "note": "nhat kinh ky"
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "note": "Pho Hien: song nuoc tu tren cao"
   },
   {
-   "src": "inputs/hh/tt3d.mp4",
+   "src": "inputs/hh/phohien.mp4",
+   "kind": "videofit",
+   "startMs": 42800,
+   "durationMs": 1400,
+   "srcStartMs": 400,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "note": "Pho Hien: tieu de Pho Hien Hung Yen"
+  },
+  {
+   "src": "inputs/hh/phohien.mp4",
    "kind": "videofit",
    "startMs": 44200,
    "durationMs": 2800,
-   "srcStartMs": 60800,
+   "srcStartMs": 8500,
    "cy": 680,
    "zoom": [
     1.0,
-    1.04
+    1.06
    ],
-   "note": "3D: le hoi duong pho"
+   "note": "Pho Hien: thuong cang thuyen buom"
   },
   {
-   "src": "inputs/hh/tt3d.mp4",
+   "src": "inputs/hh/phohien.mp4",
    "kind": "videofit",
    "startMs": 47000,
-   "durationMs": 3600,
-   "srcStartMs": 77000,
+   "durationMs": 1800,
+   "srcStartMs": 28400,
    "cy": 680,
    "zoom": [
     1.0,
-    1.04
+    1.06
    ],
-   "note": "3D: pho xe co"
+   "note": "Pho Hien: pho den long"
+  },
+  {
+   "src": "inputs/hh/phohien.mp4",
+   "kind": "videofit",
+   "startMs": 48800,
+   "durationMs": 1800,
+   "srcStartMs": 31600,
+   "cy": 680,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "note": "Pho Hien: pho dem"
   },
   {
    "src": "inputs/hh/tt3d.mp4",
@@ -603,84 +634,6 @@
     "sfx": "pack/tt-select",
     "volume": 0.42,
     "why": "card"
-   },
-   {
-    "atMs": 40800,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 41850,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 42830,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 43960,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 44940,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 45910,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 47060,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 47760,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 48420,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 49260,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 50740,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 51950,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
-   },
-   {
-    "atMs": 52800,
-    "sfx": "pack/tt-select",
-    "volume": 0.28,
-    "why": "pho hien nhe"
    },
    {
     "atMs": 55600,

@@ -1,0 +1,4 @@
+Ban khong mat, khong tua, tat tieng (de long tieng) - 47.4 s, 1080x1920 60fps. Quan: Bep To Chim (bia menu).
+s0 IMG_0152 16-23 (quan dong, hoa) | s1 IMG_0146 2.3-9.05 (menu, bia Bep To Chim) | s2 IMG_0147 10-15 (lat menu)
+s3 IMG_0150 39.6-42.8 (mam thit) | s4 IMG_0148 0-5.8 crop 0.64 tu goc 4K (mam thit can, bo mat be) | s5 IMG_0154 0-9.8 (noi lau, muc nuoc)
+s6 IMG_0156 0-4.45 crop 0.64 (rau, bat cham, bo mat be) | s7 IMG_0157 0-2.9 | s8 IMG_0157 3.9-6.35 (ban an luc cuoi)

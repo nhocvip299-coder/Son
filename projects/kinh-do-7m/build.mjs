@@ -71,7 +71,7 @@ const sfx = [
   ...autoSfx({ items, segments: [] }).map((c) => ({ ...c, sfx: REMAP[c.sfx] ?? c.sfx })),
   ...[...sceneSfx, ...mixSfx].map(([t, n]) => ({ atMs: ms(t), sfx: n, volume: 0.9 })),
   ...keySfx.map(([t, n, v]) => ({ atMs: ms(t), sfx: n, volume: v })),
-].map((c) => ({ ...c, volume: +((c.volume ?? 1) * (/tt-select|tt-bubble/.test(c.sfx) ? 0.18 : 0.25)).toFixed(2) })).sort((a, b) => a.atMs - b.atMs); // [NGUOI DUNG] tieng bip to -> giam them
+].map((c) => ({ ...c, volume: +((c.volume ?? 1) * (/tt-select|tt-bubble/.test(c.sfx) ? 0.08 : 0.25)).toFixed(2) })).sort((a, b) => a.atMs - b.atMs); // [NGUOI DUNG] tieng bip to -> giam them
 
 const plan = { source: "inputs/kd/goc.mp4", fps: 60, segments, broll, bigNumbers: [], items: [], mix, refLayer: { items, sfx, reveal: { ...REVEAL, keyVolume: 0.2 } } };
 fs.writeFileSync(new URL("./plan.json", import.meta.url), JSON.stringify(plan, null, 1));

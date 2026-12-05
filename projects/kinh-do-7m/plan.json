@@ -513,7 +513,7 @@
    {
     "atMs": 900,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 1300,
@@ -523,12 +523,12 @@
    {
     "atMs": 2100,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 3100,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 4400,
@@ -548,7 +548,7 @@
    {
     "atMs": 6100,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 7700,
@@ -574,12 +574,12 @@
    {
     "atMs": 15400,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 17600,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 20300,
@@ -589,7 +589,7 @@
    {
     "atMs": 21400,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 26000,
@@ -599,12 +599,12 @@
    {
     "atMs": 26400,
     "sfx": "pack/tt-bubble",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 28300,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 28600,
@@ -614,12 +614,12 @@
    {
     "atMs": 30400,
     "sfx": "pack/tt-bubble",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 33000,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 35300,
@@ -629,7 +629,7 @@
    {
     "atMs": 37800,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 38500,
@@ -649,7 +649,7 @@
    {
     "atMs": 41600,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 42900,
@@ -664,7 +664,7 @@
    {
     "atMs": 44400,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 45900,
@@ -684,7 +684,7 @@
    {
     "atMs": 48700,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 49800,
@@ -710,7 +710,7 @@
    {
     "atMs": 55600,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 56300,
@@ -725,7 +725,7 @@
    {
     "atMs": 59200,
     "sfx": "pack/tt-select",
-    "volume": 0.16
+    "volume": 0.07
    },
    {
     "atMs": 60000,

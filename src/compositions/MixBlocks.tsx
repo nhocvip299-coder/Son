@@ -12,7 +12,7 @@ export type MixBlock =
   | { type: "huy"; startMs: number; endMs: number; words: HuyWord[]; x: number; y: number; align: "left" | "right" | "center"; width?: number; soft?: boolean; why?: string }
   | { type: "cond"; startMs: number; endMs: number; main: string; script: string; y: number; size?: number; grad?: [string, string, string]; glow?: string; scriptAt?: number; mainAt?: number; font?: CondFont; scriptPos?: "below" | "above"; why?: string }
   | { type: "hook"; startMs: number; endMs: number; y: number; lines: Array<{ text: string; at: number; size: number; style: "small" | "big" | "mid" }>; why?: string }
-  | { type: "mind"; startMs: number; endMs: number; center: string; nodes: Array<{ text: string; at: number }>; y: number; why?: string };
+  | { type: "mind"; startMs: number; endMs: number; center: string; brand?: string; nodes: Array<{ text: string; at: number }>; y: number; why?: string };
 
 /** Cap font hoc tu video lopphovlog (ban thay the co dau tieng Viet) */
 export type CondFont = "tall" | "bebas" | "wide" | "slant" | "impact";
@@ -114,7 +114,7 @@ const Mind: React.FC<{ b: Extract<MixBlock, { type: "mind" }> }> = ({ b }) => {
         );
       })}
       <div style={{ position: "absolute", left: 540, top: cy, translate: "-50% -50%", opacity: c, scale: String(0.9 + 0.1 * c), width: 360, height: 360, borderRadius: "50%", border: `2px solid ${GOLD}`, background: "radial-gradient(circle, rgba(217,182,106,0.22) 0%, rgba(20,24,32,0.75) 70%)", boxShadow: "0 0 40px rgba(217,182,106,0.35)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center" }}>
-        <div style={{ fontFamily: "'Montserrat'", fontWeight: 500, fontSize: 28, letterSpacing: 6, color: "rgba(245,241,232,0.8)" }}>HAPPY HOME</div>
+        <div style={{ fontFamily: "'Montserrat'", fontWeight: 500, fontSize: 28, letterSpacing: 6, color: "rgba(245,241,232,0.8)" }}>{b.brand ?? "HAPPY HOME"}</div>
         <div style={{ fontFamily: "'Playfair Display'", fontStyle: "italic", fontWeight: 800, fontSize: 66, color: GOLD, lineHeight: 1.1, padding: "0 20px" }}>{b.center}</div>
       </div>
     </AbsoluteFill>

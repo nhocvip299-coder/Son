@@ -1622,16 +1622,16 @@ const HhHouse: React.FC<{ c: Cues }> = ({ c }) => {
       {/* tong san 233 m2 (dem so) */}
       <div style={{ position: "absolute", left: X0 + W + 22, top: TOP + 40, opacity: Math.min(1, area * 2), fontFamily: "'Montserrat'", color: "#fff", whiteSpace: "nowrap" }}>
         <div style={{ fontWeight: 500, fontSize: 28, letterSpacing: 3, color: "rgba(255,255,255,0.75)" }}>TỔNG SÀN</div>
-        <div style={{ fontWeight: 800, fontSize: 66, lineHeight: 1 }}>{num(233 * area)}<span style={{ fontSize: 34 }}> m²</span></div>
+        <div style={{ fontWeight: 800, fontSize: 66, lineHeight: 1 }}>{num((c.areaV ?? 233) * area)}<span style={{ fontSize: 34 }}> m²</span></div>
       </div>
       {/* dat 70 m2 */}
       <div style={{ position: "absolute", left: 540, top: BASE + 60, translate: "-50% 0", opacity: plot, fontFamily: "'Montserrat'", whiteSpace: "nowrap", textAlign: "center" }}>
-        <span style={{ fontWeight: 500, fontSize: 30, letterSpacing: 3, color: "rgba(255,255,255,0.75)" }}>LÔ ĐẤT </span>
-        <span style={{ fontWeight: 800, fontSize: 56, color: GOLDC }}>{num(70 * plot)} m²</span>
+        <span style={{ fontWeight: 500, fontSize: 30, letterSpacing: 3, color: "rgba(255,255,255,0.75)" }}>{c.frontV ? "MẶT TIỀN " : "LÔ ĐẤT "}</span>
+        <span style={{ fontWeight: 800, fontSize: 56, color: GOLDC }}>{c.frontV ? `${num(c.frontV * plot)}m` : `${num((c.plotV ?? 70) * plot)} m²`}</span>
       </div>
       {/* nhan cong nang */}
       <div style={{ position: "absolute", left: 540, top: BASE - FH / 2 + 12, translate: `-50% calc(-50% + ${(1 - shop) * 20}px)`, opacity: shop, padding: "12px 24px", borderRadius: 999, background: GOLDC, fontFamily: "'Montserrat'", fontWeight: 800, fontSize: 32, color: "#1A1408", whiteSpace: "nowrap", boxShadow: "0 0 24px rgba(226,184,92,0.6)" }}>KINH DOANH</div>
-      <div style={{ position: "absolute", left: 540, top: BASE - FH * 2.5, translate: `-50% calc(-50% + ${(1 - live) * 20}px)`, opacity: live, padding: "12px 24px", borderRadius: 999, background: TEAL, fontFamily: "'Montserrat'", fontWeight: 800, fontSize: 32, color: "#06201F", whiteSpace: "nowrap", boxShadow: "0 0 24px rgba(63,199,194,0.6)" }}>AN CƯ</div>
+      <div style={{ position: "absolute", left: 540, top: BASE - FH * 2.5, translate: `-50% calc(-50% + ${(1 - live) * 20}px)`, opacity: live, padding: "12px 24px", borderRadius: 999, background: TEAL, fontFamily: "'Montserrat'", fontWeight: 800, fontSize: 32, color: "#06201F", whiteSpace: "nowrap", boxShadow: "0 0 24px rgba(63,199,194,0.6)" }}>{c.stay ? "KINH DOANH + LƯU TRÚ" : "AN CƯ"}</div>
       {/* 2 gia tri: vong sang bao ca can */}
       <div style={{ position: "absolute", left: X0 - 24, top: TOP - 52, width: W + 48, height: FH * 4 + 64, borderRadius: 20, border: `3px solid rgba(255,255,255,${0.85 * both})`, boxShadow: `0 0 ${(30 + 20 * breathe) * both}px rgba(226,184,92,${0.6 * both})` }} />
       </AbsoluteFill>

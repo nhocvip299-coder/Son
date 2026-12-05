@@ -1,0 +1,635 @@
+{
+ "source": "inputs/kd/goc.mp4",
+ "fps": 60,
+ "segments": [
+  {
+   "srcStartMs": 0,
+   "srcEndMs": 6000,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 6000,
+   "srcEndMs": 9600,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 9600,
+   "srcEndMs": 15000,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 15000,
+   "srcEndMs": 21200,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 21200,
+   "srcEndMs": 26000,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 26000,
+   "srcEndMs": 28100,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 28100,
+   "srcEndMs": 32700,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 32700,
+   "srcEndMs": 37700,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 37700,
+   "srcEndMs": 41500,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 41500,
+   "srcEndMs": 44300,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 44300,
+   "srcEndMs": 48600,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 48600,
+   "srcEndMs": 52000,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 52000,
+   "srcEndMs": 55500,
+   "zoom": 1
+  },
+  {
+   "srcStartMs": 55500,
+   "srcEndMs": 58600,
+   "zoom": 1.12
+  },
+  {
+   "srcStartMs": 58600,
+   "srcEndMs": 62400,
+   "zoom": 1
+  }
+ ],
+ "broll": [
+  {
+   "src": "",
+   "kind": "scene",
+   "name": "hhHouse",
+   "startMs": 15000,
+   "durationMs": 17700,
+   "note": "ban ve can Kinh Do 7m",
+   "cues": {
+    "floors": 0.4,
+    "front": 2.6,
+    "area": 5.3,
+    "shop": 6.4,
+    "live": 13.3,
+    "both": 99,
+    "areaV": 316,
+    "frontV": 7,
+    "stay": 1,
+    "plot": 2.6
+   }
+  },
+  {
+   "src": "",
+   "kind": "scene",
+   "name": "hhVoucher",
+   "startMs": 32700,
+   "durationMs": 5000,
+   "note": "voucher 30%",
+   "cues": {
+    "what": 0.3,
+    "pay": 2.6,
+    "rest": 3.6,
+    "deadline": 99,
+    "stamp": 99
+   }
+  }
+ ],
+ "bigNumbers": [],
+ "items": [],
+ "mix": [
+  {
+   "type": "hook",
+   "startMs": 600,
+   "endMs": 3000,
+   "y": 1180,
+   "why": "HOOK",
+   "lines": [
+    {
+     "text": "Căn Kinh Đô này",
+     "at": 0.3,
+     "size": 66,
+     "style": "small"
+    },
+    {
+     "text": "RẺ & ĐẸP",
+     "at": 0.7,
+     "size": 170,
+     "style": "big"
+    },
+    {
+     "text": "QUÁ ANH CHỊ Ạ",
+     "at": 1.5,
+     "size": 70,
+     "style": "mid"
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 3050,
+   "endMs": 6000,
+   "x": 540,
+   "y": 140,
+   "align": "center",
+   "why": "vi tri",
+   "words": [
+    {
+     "text": "nằm gần",
+     "kind": "lead",
+     "color": "white",
+     "br": false,
+     "at": 0.05
+    },
+    {
+     "text": "quảng trường",
+     "kind": "small",
+     "color": "white",
+     "br": true,
+     "at": 1.35
+    },
+    {
+     "text": "Kinh Đô",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "at": 2.15
+    },
+    {
+     "text": "ÁNH SÁNG",
+     "kind": "bold",
+     "color": "white",
+     "br": true,
+     "at": 2.45
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 6050,
+   "endMs": 9600,
+   "x": 540,
+   "y": 140,
+   "align": "center",
+   "why": "thong so",
+   "words": [
+    {
+     "text": "mặt tiền lên tới",
+     "kind": "lead",
+     "color": "white",
+     "br": false,
+     "at": 0.05
+    },
+    {
+     "text": "7m",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "size": 190,
+     "at": 1.65
+    },
+    {
+     "text": "xây hơn",
+     "kind": "small",
+     "color": "white",
+     "br": true,
+     "at": 1.95
+    },
+    {
+     "text": "4 TẦNG",
+     "kind": "bold",
+     "color": "white",
+     "br": false,
+     "at": 3.15
+    }
+   ]
+  },
+  {
+   "type": "cond",
+   "startMs": 26000,
+   "endMs": 28100,
+   "main": "VỈA HÈ RỘNG",
+   "script": "mặt đường lớn",
+   "y": 1330,
+   "mainAt": 0,
+   "scriptAt": 0.4,
+   "why": "tang 1 kinh doanh",
+   "font": "bebas"
+  },
+  {
+   "type": "cond",
+   "startMs": 28150,
+   "endMs": 32650,
+   "main": "TẦNG 2 – 4",
+   "script": "kinh doanh & lưu trú",
+   "y": 1330,
+   "mainAt": 0.45,
+   "scriptAt": 2.25,
+   "why": "tang tren",
+   "font": "impact"
+  },
+  {
+   "type": "mind",
+   "startMs": 37750,
+   "endMs": 48600,
+   "center": "Lợi thế vị trí",
+   "brand": "KINH ĐÔ",
+   "y": 960,
+   "why": "nguoi qua nho -> so do",
+   "nodes": [
+    {
+     "text": "Quảng trường Ánh Sáng",
+     "at": 0.75
+    },
+    {
+     "text": "Đại lộ 30m",
+     "at": 5.15
+    },
+    {
+     "text": "35 tòa chung cư",
+     "at": 8.15
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 48650,
+   "endMs": 51950,
+   "x": 540,
+   "y": 140,
+   "align": "center",
+   "why": "loi ich",
+   "words": [
+    {
+     "text": "đây chính là",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0.05
+    },
+    {
+     "text": "lợi thế",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "at": 1.15
+    },
+    {
+     "text": "KINH DOANH",
+     "kind": "bold",
+     "color": "white",
+     "br": true,
+     "at": 2.25
+    },
+    {
+     "text": "về sau",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 2.75
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 55550,
+   "endMs": 58600,
+   "x": 540,
+   "y": 140,
+   "align": "center",
+   "why": "doi tuong",
+   "words": [
+    {
+     "text": "có nhu cầu",
+     "kind": "small",
+     "color": "white",
+     "br": false,
+     "at": 0.05
+    },
+    {
+     "text": "đầu tư thêm",
+     "kind": "lead",
+     "color": "white",
+     "br": true,
+     "at": 0.75
+    },
+    {
+     "text": "để kinh doanh",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "size": 110,
+     "at": 2.45
+    }
+   ]
+  },
+  {
+   "type": "huy",
+   "startMs": 58650,
+   "endMs": 62400,
+   "x": 540,
+   "y": 120,
+   "align": "center",
+   "why": "CTA",
+   "words": [
+    {
+     "text": "liên hệ trực tiếp",
+     "kind": "lead",
+     "color": "white",
+     "br": false,
+     "at": 0.55
+    },
+    {
+     "text": "em Sơn",
+     "kind": "serif",
+     "color": "orange",
+     "br": true,
+     "at": 1.35
+    },
+    {
+     "text": "quỹ hàng",
+     "kind": "small",
+     "color": "white",
+     "br": true,
+     "at": 2.05
+    },
+    {
+     "text": "VINHOMES OCEAN PARK 2",
+     "kind": "bold",
+     "color": "white",
+     "br": true,
+     "at": 2.55
+    }
+   ]
+  }
+ ],
+ "refLayer": {
+  "items": [
+   {
+    "type": "setupPunch",
+    "startMs": 9650,
+    "endMs": 15000,
+    "setup": "Tài chính chỉ loanh quanh",
+    "punch": "CHƯA TỚI 10 TỶ",
+    "setupAt": 0,
+    "punchAt": 2.15,
+    "y": 0.6,
+    "why": "so chot gia"
+   },
+   {
+    "type": "setupPunch",
+    "startMs": 52000,
+    "endMs": 55500,
+    "setup": "Có voucher chưa sử dụng",
+    "punch": "TRONG THÁNG 12",
+    "setupAt": 0,
+    "punchAt": 2.6,
+    "y": 0.6,
+    "why": "khan cap",
+    "punchColor": "yellow"
+   }
+  ],
+  "sfx": [
+   {
+    "atMs": 900,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 1300,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 2100,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 3100,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 4400,
+    "sfx": "pack/ty1",
+    "volume": 0.3
+   },
+   {
+    "atMs": 5200,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 5500,
+    "sfx": "pack/ty2",
+    "volume": 0.3
+   },
+   {
+    "atMs": 6100,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 7700,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 8000,
+    "sfx": "pack/ty6",
+    "volume": 0.3
+   },
+   {
+    "atMs": 9200,
+    "sfx": "pack/ty7",
+    "volume": 0.3
+   },
+   {
+    "atMs": 11800,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.5,
+    "why": "punch"
+   },
+   {
+    "atMs": 15400,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 17600,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 20300,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 21400,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 26000,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 26400,
+    "sfx": "pack/tt-bubble",
+    "volume": 0.45
+   },
+   {
+    "atMs": 28300,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 28600,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 30400,
+    "sfx": "pack/tt-bubble",
+    "volume": 0.45
+   },
+   {
+    "atMs": 33000,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 35300,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 37750,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 38600,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 43000,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 46000,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 48700,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 49800,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 50900,
+    "sfx": "pack/ty11",
+    "volume": 0.3
+   },
+   {
+    "atMs": 51400,
+    "sfx": "pack/ty12",
+    "volume": 0.3
+   },
+   {
+    "atMs": 54600,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.5,
+    "why": "punch"
+   },
+   {
+    "atMs": 55600,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 56300,
+    "sfx": "pack/ty16",
+    "volume": 0.3
+   },
+   {
+    "atMs": 58000,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 59200,
+    "sfx": "pack/tt-select",
+    "volume": 0.45
+   },
+   {
+    "atMs": 60000,
+    "sfx": "pack/tt-cyber",
+    "volume": 0.45
+   },
+   {
+    "atMs": 60700,
+    "sfx": "pack/ty5",
+    "volume": 0.3
+   },
+   {
+    "atMs": 61200,
+    "sfx": "pack/ty6",
+    "volume": 0.3
+   }
+  ],
+  "reveal": {
+   "mode": "type",
+   "cps": 22,
+   "keyVolume": 0.3,
+   "keyFiles": [
+    "pack/ty1",
+    "pack/ty2",
+    "pack/ty3",
+    "pack/ty4",
+    "pack/ty5",
+    "pack/ty6",
+    "pack/ty7",
+    "pack/ty8",
+    "pack/ty9",
+    "pack/ty10",
+    "pack/ty11",
+    "pack/ty12",
+    "pack/ty13",
+    "pack/ty14",
+    "pack/ty15",
+    "pack/ty16"
+   ]
+  }
+ }
+}

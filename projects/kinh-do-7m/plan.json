@@ -86,6 +86,12 @@
    "startMs": 15000,
    "durationMs": 17700,
    "note": "ban ve can Kinh Do 7m",
+   "pip": {
+    "x": 760,
+    "y": 1540,
+    "w": 280,
+    "h": 360
+   },
    "cues": {
     "floors": 0.4,
     "front": 2.6,
@@ -106,6 +112,12 @@
    "startMs": 32700,
    "durationMs": 5000,
    "note": "voucher 30%",
+   "pip": {
+    "x": 812,
+    "y": 70,
+    "w": 240,
+    "h": 320
+   },
    "cues": {
     "what": 0.3,
     "pay": 2.6,
@@ -501,240 +513,240 @@
    {
     "atMs": 900,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 1300,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 2100,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 3100,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 4400,
     "sfx": "pack/ty1",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 5200,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 5500,
     "sfx": "pack/ty2",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 6100,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 7700,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 8000,
     "sfx": "pack/ty6",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 9200,
     "sfx": "pack/ty7",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 11800,
     "sfx": "pack/tt-cyber",
-    "volume": 0.5,
+    "volume": 0.25,
     "why": "punch"
    },
    {
     "atMs": 15400,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 17600,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 20300,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 21400,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 26000,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 26400,
     "sfx": "pack/tt-bubble",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 28300,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 28600,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 30400,
     "sfx": "pack/tt-bubble",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 33000,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 35300,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 37800,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 38500,
     "sfx": "pack/ty11",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 39200,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 39500,
     "sfx": "pack/ty12",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 41600,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 42900,
     "sfx": "pack/ty16",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 43600,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 44400,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 45900,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 46500,
     "sfx": "pack/ty5",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 47200,
     "sfx": "pack/ty6",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 48700,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 49800,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 50900,
     "sfx": "pack/ty10",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 51400,
     "sfx": "pack/ty11",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 54600,
     "sfx": "pack/tt-cyber",
-    "volume": 0.5,
+    "volume": 0.25,
     "why": "punch"
    },
    {
     "atMs": 55600,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 56300,
     "sfx": "pack/ty15",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 58000,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 59200,
     "sfx": "pack/tt-select",
-    "volume": 0.45
+    "volume": 0.16
    },
    {
     "atMs": 60000,
     "sfx": "pack/tt-cyber",
-    "volume": 0.45
+    "volume": 0.23
    },
    {
     "atMs": 60700,
     "sfx": "pack/ty4",
-    "volume": 0.3
+    "volume": 0.15
    },
    {
     "atMs": 61200,
     "sfx": "pack/ty5",
-    "volume": 0.3
+    "volume": 0.15
    }
   ],
   "reveal": {
    "mode": "type",
    "cps": 22,
-   "keyVolume": 0.3,
+   "keyVolume": 0.2,
    "keyFiles": [
     "pack/ty1",
     "pack/ty2",

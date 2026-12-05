@@ -16,9 +16,9 @@ const segments = CUTS.map((a, i) => ({ srcStartMs: ms(a), srcEndMs: ms(CUTS[i + 
 // ---- canh tram (CHI khi giai thich khai niem / nguoi qua nho trong khung) ----
 const broll = [
   { src: "", kind: "scene", name: "hhHouse", startMs: ms(15.0), durationMs: ms(17.7), note: "ban ve can Kinh Do 7m",
-    cues: { floors: 0.4, front: 2.6, area: 5.3, shop: 6.4, live: 13.3, both: 99, areaV: 316, frontV: 7, stay: 1 } },
+    pip: { x: 760, y: 1540, w: 280, h: 360 }, cues: { floors: 0.4, front: 2.6, area: 5.3, shop: 6.4, live: 13.3, both: 99, areaV: 316, frontV: 7, stay: 1 } },
   { src: "", kind: "scene", name: "hhVoucher", startMs: ms(32.7), durationMs: ms(5.0), note: "voucher 30%",
-    cues: { what: 0.3, pay: 2.6, rest: 3.6, deadline: 99, stamp: 99 } },
+    pip: { x: 812, y: 70, w: 240, h: 320 }, cues: { what: 0.3, pay: 2.6, rest: 3.6, deadline: 99, stamp: 99 } },
 ];
 // hhHouse dung cue "plot" cho dong mat tien
 broll[0].cues.plot = broll[0].cues.front;
@@ -71,9 +71,9 @@ const sfx = [
   ...autoSfx({ items, segments: [] }).map((c) => ({ ...c, sfx: REMAP[c.sfx] ?? c.sfx })),
   ...[...sceneSfx, ...mixSfx].map(([t, n]) => ({ atMs: ms(t), sfx: n, volume: 0.9 })),
   ...keySfx.map(([t, n, v]) => ({ atMs: ms(t), sfx: n, volume: v })),
-].map((c) => ({ ...c, volume: +((c.volume ?? 1) * 0.5).toFixed(2) })).sort((a, b) => a.atMs - b.atMs);
+].map((c) => ({ ...c, volume: +((c.volume ?? 1) * (/tt-select|tt-bubble/.test(c.sfx) ? 0.18 : 0.25)).toFixed(2) })).sort((a, b) => a.atMs - b.atMs); // [NGUOI DUNG] tieng bip to -> giam them
 
-const plan = { source: "inputs/kd/goc.mp4", fps: 60, segments, broll, bigNumbers: [], items: [], mix, refLayer: { items, sfx, reveal: { ...REVEAL, keyVolume: 0.3 } } };
+const plan = { source: "inputs/kd/goc.mp4", fps: 60, segments, broll, bigNumbers: [], items: [], mix, refLayer: { items, sfx, reveal: { ...REVEAL, keyVolume: 0.2 } } };
 fs.writeFileSync(new URL("./plan.json", import.meta.url), JSON.stringify(plan, null, 1));
 const missing = [...new Set(sfx.map((c) => c.sfx))].filter((n) => !fs.existsSync(`public/sfx/${n}.wav`));
 console.log(`plan: ${segments.length} doan, ${broll.length} canh tram, ${mix.length} khoi phoi, ${items.length} so chot, ${sfx.length} SFX, dai ${END}s${missing.length ? " | THIEU " + missing : ""}`);

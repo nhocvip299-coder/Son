@@ -36,6 +36,8 @@ export type CcEditPlan = {
  * "fit" = trang tai lieu ngang dat giua khung tren nen mo toi; "video" = flycam phu kin, cat tu srcStartMs.
  */
 export type CcBroll = {
+  /** khung nho nguoi noi (PiP) khi tram kin: vi tri goc */
+  pip?: { x: number; y: number; w: number; h: number };
   src: string;
   kind: "pan" | "fit" | "video" | "videofit" | "scene";
   name?: string; // canh minh hoa (scenes.tsx) khi kind = "scene"
@@ -68,6 +70,18 @@ const Backdrop: React.FC<{ fit: CcFit; dur: number }> = ({ fit, dur }) => {
   const w = fit.width * 1.25, h = Math.max(380, fit.width * 0.55);
   return (
     <div style={{ position: "absolute", left: fit.cx - w / 2, top: fit.cy - h / 2, width: w, height: h, opacity: a, background: "radial-gradient(ellipse at center, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.32) 45%, rgba(0,0,0,0) 72%)" }} />
+  );
+};
+
+/** PiP: nguoi noi trong khung bo goc (dong bo thoi gian voi video goc), truot vao 0.3s */
+const PipSpeaker: React.FC<{ src: string; fromMs: number; box: { x: number; y: number; w: number; h: number }; dur: number }> = ({ src, fromMs, box, dur }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const k = interpolate(f, [0, Math.round(0.3 * fps), dur - Math.round(0.2 * fps), dur], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  return (
+    <div style={{ position: "absolute", left: box.x, top: box.y, width: box.w, height: box.h, borderRadius: 28, overflow: "hidden", border: "4px solid rgba(255,255,255,0.9)", boxShadow: "0 16px 40px rgba(0,0,0,0.5)", opacity: k, scale: String(0.85 + 0.15 * k) }}>
+      <Video src={staticFile(src)} trimBefore={Math.round((fromMs / 1000) * fps)} muted objectFit="cover" style={{ width: "100%", height: "100%", objectFit: "cover", scale: "1.35", objectPosition: "50% 35%" }} />
+    </div>
   );
 };
 
@@ -158,6 +172,7 @@ export const CapcutEdit: React.FC<{ plan: CcEditPlan }> = ({ plan }) => {
         return (
           <Sequence key={`b${i}`} from={toF(b.startMs)} durationInFrames={toF(b.durationMs)} name={`Tram: ${b.note ?? b.src}`}>
             <BrollShot b={b} dur={toF(b.durationMs)} joinPrev={joinPrev} joinNext={joinNext} />
+            {b.pip ? <PipSpeaker src={plan.source} fromMs={b.startMs} box={b.pip} dur={toF(b.durationMs)} /> : null}
           </Sequence>
         );
       })}

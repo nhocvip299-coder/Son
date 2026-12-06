@@ -2001,7 +2001,7 @@
    "effect": "zoomPunch",
    "startMs": 2110,
    "durationMs": 2500,
-   "y": 620,
+   "y": 270,
    "behind": true,
    "sfx": [
     {
@@ -2009,14 +2009,15 @@
      "offsetMs": 0,
      "volume": 0.54
     }
-   ]
+   ],
+   "fg": "inputs/lau-1205/fg/t0.webm"
   },
   {
    "text": "*8 GIỜ TỐI* | KHÔNG CÒN CHỖ ĐỂ XE",
    "effect": "popBounce",
    "startMs": 12830,
    "durationMs": 2800,
-   "y": 620,
+   "y": 520,
    "behind": true,
    "sfx": [
     {
@@ -2024,7 +2025,8 @@
      "offsetMs": 0,
      "volume": 0.55
     }
-   ]
+   ],
+   "fg": "inputs/lau-1205/fg/t1.webm"
   },
   {
    "text": "BẾP TỔ CHIM | KĐT MỚI VĂN GIANG",
@@ -2039,14 +2041,15 @@
      "offsetMs": 0,
      "volume": 0.54
     }
-   ]
+   ],
+   "fg": "inputs/lau-1205/fg/t2.webm"
   },
   {
    "text": "TRANG TRÍ *SIÊU ĐẸP*",
    "effect": "popBounce",
    "startMs": 27580,
    "durationMs": 2600,
-   "y": 620,
+   "y": 520,
    "behind": true,
    "sfx": [
     {
@@ -2054,7 +2057,8 @@
      "offsetMs": 0,
      "volume": 0.55
     }
-   ]
+   ],
+   "fg": "inputs/lau-1205/fg/t3.webm"
   },
   {
    "text": "PHỤC VỤ *SỐ LƯỢNG LỚN*",
@@ -2069,7 +2073,8 @@
      "offsetMs": -40,
      "volume": 0.4
     }
-   ]
+   ],
+   "fg": "inputs/lau-1205/fg/t4.webm"
   },
   {
    "text": "*CHIM* GÀ DÊ BÒ",
@@ -2090,8 +2095,8 @@
    "effect": "popBounce",
    "startMs": 48800,
    "durationMs": 2600,
-   "y": 620,
-   "behind": true,
+   "y": 1120,
+   "behind": false,
    "sfx": [
     {
      "sfx": "mixkit/bubble-pop",
@@ -2105,8 +2110,8 @@
    "effect": "popBounce",
    "startMs": 56900,
    "durationMs": 2400,
-   "y": 620,
-   "behind": true,
+   "y": 1120,
+   "behind": false,
    "sfx": [
     {
      "sfx": "mixkit/bubble-pop",
@@ -2134,7 +2139,7 @@
    "effect": "popBounce",
    "startMs": 84060,
    "durationMs": 2400,
-   "y": 620,
+   "y": 270,
    "behind": true,
    "sfx": [
     {
@@ -2142,15 +2147,16 @@
      "offsetMs": 0,
      "volume": 0.55
     }
-   ]
+   ],
+   "fg": "inputs/lau-1205/fg/t9.webm"
   },
   {
    "text": "*BẾP TỔ CHIM* | KĐT MỚI VĂN GIANG",
    "effect": "slideMask",
    "startMs": 89060,
    "durationMs": 3600,
-   "y": 620,
-   "behind": true,
+   "y": 1120,
+   "behind": false,
    "sfx": [
     {
      "sfx": "mixkit/small-sweep",

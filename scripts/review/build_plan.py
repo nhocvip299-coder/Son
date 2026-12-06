@@ -75,6 +75,8 @@ if faces_p.exists():
         if not near:
             ti["y"] = 520; continue
         top = min(f[1] for f in near); chin = max(f[2] for f in near)
+        if edl.get("titlesBehind"):  # chu dat sau lung nguoi (tach nen), giu o dai headline de chong len dau/vai
+            ti["y"] = 620; ti["behind"] = True; continue
         if top >= 560:  # mat nho/thap (canh di bo) -> chu phia tren dau
             ti["y"] = max(400, top - 190)
         else:  # can mat -> chu duoi cam, tren phu de
@@ -109,8 +111,8 @@ caps_k = caps  # giu du phu de (an theo tieu de lam cau bi cut nghia)
 
 plan = {
     "source": edl["source"], "fps": FPS,
-    "segments": [{"srcStartMs": round((off[s["clip"]] + s["a"]) * 1000), "srcEndMs": round((off[s["clip"]] + s["b"]) * 1000), "speed": s["speed"], "note": f'{s["clip"]} {s["note"]}'} for s in segs],
-    "captions": caps_k, "titles": titles, "sfx": sfx, "captionMode": "karaoke", "captionOffset": 80,
+    "segments": [{"srcStartMs": round((off[s["clip"]] + s["a"]) * 1000), "srcEndMs": round((off[s["clip"]] + s["b"]) * 1000), "speed": s["speed"], "note": f'{s["clip"]} {s["note"]}', **({"zoom": s["zoom"], "zoomTo": s.get("zoomTo", s["zoom"])} if "zoom" in s else {})} for s in segs],
+    "captions": caps_k, "titles": titles, "sfx": sfx, "captionMode": "karaoke", "captionOffset": 80, **({"captionScale": edl["captionScale"]} if "captionScale" in edl else {}),
 }
 (proj / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1))
 (proj / "plan-wbw.json").write_text(json.dumps({**plan, "captions": caps, "captionMode": "wordbyword"}, ensure_ascii=False, indent=1))

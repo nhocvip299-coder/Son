@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Video } from "@remotion/media";
 import { DEFAULT_THEME, type SfxCue, type SfxName } from "../lib/theme";
 import { FONTS } from "../lib/fonts";
@@ -17,14 +17,18 @@ import type { Caption } from "@remotion/captions";
  * - Chu hieu ung kieu demo-phudu (zoomPunch/popBounce/slideMask/typewriter, KHONG dung neonGlitch) + SFX cua hieu ung.
  * Thoi gian titles/captions/sfx tinh tren timeline DAU RA (ms).
  */
-export type ReviewSegment = { srcStartMs: number; srcEndMs: number; speed: number; zoom?: number; note?: string };
+/** zoom -> zoomTo: phong to dan trong doan (vd canh dia do an 1.05 -> 1.25). */
+export type ReviewSegment = { srcStartMs: number; srcEndMs: number; speed: number; zoom?: number; zoomTo?: number; note?: string };
 export type ReviewPlan = {
   source: string;
   fps: number;
   segments: ReviewSegment[];
   captions: Caption[];
   /** y = tam khoi chu (px @1920) do build_plan dat de tranh mat; mac dinh tam band headline (600). */
-  titles: Array<{ text: string; effect: Exclude<EffectName, "neonGlitch">; startMs: number; durationMs: number; y?: number; sfx?: Array<{ sfx: SfxName; offsetMs: number; volume: number }> }>;
+  /** behind + fg: chu dat SAU LUNG nguoi — fg = video VP9 alpha chi co nguoi (scripts/review/person_matte.py), dat de len chu. */
+  titles: Array<{ text: string; effect: Exclude<EffectName, "neonGlitch">; startMs: number; durationMs: number; y?: number; behind?: boolean; fg?: string; sfx?: Array<{ sfx: SfxName; offsetMs: number; volume: number }> }>;
+  /** He so co phu de (1 = mac dinh). */
+  captionScale?: number;
   /** Doi phu de xuong/len (px). */
   captionOffset?: number;
   sfx: Array<{ sfx: SfxName; atMs: number; volume: number }>;
@@ -65,6 +69,14 @@ const FastBadge: React.FC<{ speed: number; dur: number }> = ({ speed, dur }) => 
   );
 };
 
+const zoomOf = (s: { zoom?: number; zoomTo?: number; dur: number }, f: number) =>
+  interpolate(f, [0, s.dur], [s.zoom ?? 1, s.zoomTo ?? s.zoom ?? 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.quad) });
+
+const Zoomed: React.FC<{ seg: { zoom?: number; zoomTo?: number; dur: number }; offset?: number; children: React.ReactNode }> = ({ seg, offset = 0, children }) => {
+  const f = useCurrentFrame();
+  return <AbsoluteFill style={{ scale: zoomOf(seg, f + offset) }}>{children}</AbsoluteFill>;
+};
+
 export const ReviewEdit: React.FC<{ plan: ReviewPlan }> = ({ plan }) => {
   const { fps } = useVideoConfig();
   const theme = DEFAULT_THEME;
@@ -91,7 +103,7 @@ export const ReviewEdit: React.FC<{ plan: ReviewPlan }> = ({ plan }) => {
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       {segs.map((s, i) => (
         <Sequence key={i} from={s.from} durationInFrames={s.dur} name={`${i + 1} ${s.speed > 1 ? `x${s.speed}` : "1x"} ${s.note ?? ""}`}>
-          <AbsoluteFill style={{ scale: s.zoom ?? 1 }}>
+          <Zoomed seg={s}>
             <Video
               src={staticFile(plan.source)}
               trimBefore={toF(s.srcStartMs)}
@@ -100,13 +112,13 @@ export const ReviewEdit: React.FC<{ plan: ReviewPlan }> = ({ plan }) => {
               muted={s.speed > 1}
               objectFit="cover"
             />
-          </AbsoluteFill>
+          </Zoomed>
           {s.speed > 1 ? <FastBadge speed={s.speed} dur={s.dur} /> : null}
         </Sequence>
       ))}
       <AbsoluteFill style={{ translate: `0 ${plan.captionOffset ?? 0}px` }}>
-        {mode === "karaoke" ? <KaraokeCaptions captions={plan.captions} theme={theme} combineMs={900} uppercase /> : null}
-        {mode === "wordbyword" ? <WordByWord words={words} accentRe={plan.accentRe} /> : null}
+        {mode === "karaoke" ? <KaraokeCaptions captions={plan.captions} theme={theme} combineMs={900} uppercase maxSize={92 * (plan.captionScale ?? 1)} /> : null}
+        {mode === "wordbyword" ? <WordByWord words={words} accentRe={plan.accentRe} scale={plan.captionScale ?? 1} /> : null}
       </AbsoluteFill>
       {plan.titles.map((t, i) => {
         const { Component } = EFFECTS[t.effect];
@@ -115,6 +127,18 @@ export const ReviewEdit: React.FC<{ plan: ReviewPlan }> = ({ plan }) => {
             <AbsoluteFill style={{ translate: `0 ${(t.y ?? 600) - 600}px` }}>
               <Component text={t.text} duration={toF(t.durationMs)} theme={theme} band="headline" />
             </AbsoluteFill>
+            {t.fg
+              ? (() => {
+                  // lop nguoi (alpha) de len chu; cung zoom voi doan dang chay tai thoi diem tieu de
+                  const tf = toF(t.startMs);
+                  const sg = segs.find((g) => tf >= g.from && tf < g.from + g.dur);
+                  return sg ? (
+                    <Zoomed seg={sg} offset={tf - sg.from}>
+                      <OffthreadVideo src={staticFile(t.fg)} transparent muted style={{ width: "100%", height: "100%" }} />
+                    </Zoomed>
+                  ) : null;
+                })()
+              : null}
           </Sequence>
         );
       })}

@@ -11,17 +11,18 @@ import { useFitLines } from "../lib/useFit";
  * Phu de kieu TikTok: moi trang 1–2 dong, tu dang noi duoc to sang + nay nhe.
  * Luon nam trong band "caption" (an toan khoi giao dien TikTok), khong chong voi tieu de (band "headline").
  */
-const Page: React.FC<{ page: TikTokPage; theme: Theme; duration: number; uppercase: boolean }> = ({
+const Page: React.FC<{ page: TikTokPage; theme: Theme; duration: number; uppercase: boolean; maxSize: number }> = ({
   page,
   theme,
   duration,
   uppercase,
+  maxSize,
 }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const band = BANDS(height).caption;
   const font = FONTS[theme.fontCaption];
-  const size = useFitLines(page.text.trim(), font, 900, contentWidth(width) - 40, 92, 2, uppercase ? "uppercase" : "none");
+  const size = useFitLines(page.text.trim(), font, 900, contentWidth(width) - 40, maxSize, 2, uppercase ? "uppercase" : "none");
   const nowMs = page.startMs + (frame / fps) * 1000;
   const enter = spring({ frame, fps, config: { damping: 14, stiffness: 220 } });
   return (
@@ -82,7 +83,9 @@ export const KaraokeCaptions: React.FC<{
   theme: Theme;
   combineMs?: number;
   uppercase?: boolean;
-}> = ({ captions, theme, combineMs = 1100, uppercase = false }) => {
+  /** Co chu toi da (px @1080). Mac dinh 92. */
+  maxSize?: number;
+}> = ({ captions, theme, combineMs = 1100, uppercase = false, maxSize = 92 }) => {
   const { fps } = useVideoConfig();
   const { pages } = useMemo(
     () => createTikTokStyleCaptions({ captions, combineTokensWithinMilliseconds: combineMs }),
@@ -97,7 +100,7 @@ export const KaraokeCaptions: React.FC<{
         const dur = Math.max(1, Math.round((endMs / 1000) * fps) - from);
         return (
           <Sequence key={i} from={from} durationInFrames={dur} name={`Caption ${i + 1}`} layout="none">
-            <Page page={page} theme={theme} duration={dur} uppercase={uppercase} />
+            <Page page={page} theme={theme} duration={dur} uppercase={uppercase} maxSize={maxSize} />
           </Sequence>
         );
       })}

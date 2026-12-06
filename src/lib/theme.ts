@@ -43,7 +43,12 @@ export type SfxName =
   | "swish"
   | "shimmer"
   | "ring"
-  | "hit";
+  | "hit"
+  | "hud"
+  | "paper"
+  | "mouse"
+  | "blip8"
+  | "game";
 
 export type TypoProps = {
   text: string;

@@ -1,0 +1,327 @@
+{
+ "plan": {
+  "source": "inputs/ocean-park-2/proxy.mp4",
+  "fps": 60,
+  "durationMs": 24770,
+  "topic": "nhà phố Ocean Park",
+  "introBlurMs": 450,
+  "sfxVolume": 0.62,
+  "zooms": [
+   {
+    "startMs": 19780,
+    "endMs": 22760,
+    "zoom": 1.08
+   }
+  ],
+  "cues": [
+   {
+    "type": "duo",
+    "startMs": 0,
+    "endMs": 3300,
+    "small": [
+     {
+      "t": "Tôi",
+      "at": 0
+     },
+     {
+      "t": "quyết",
+      "at": 340
+     },
+     {
+      "t": "định",
+      "at": 930
+     }
+    ],
+    "big": [
+     {
+      "t": "tập",
+      "at": 1520
+     },
+     {
+      "t": "trung",
+      "at": 1960
+     },
+     {
+      "t": "chuyên",
+      "at": 2410,
+      "v": true
+     },
+     {
+      "t": "sâu",
+      "at": 3000,
+      "v": true
+     }
+    ]
+   },
+   {
+    "type": "duo",
+    "startMs": 3280,
+    "endMs": 4380,
+    "small": [
+     {
+      "t": "vào",
+      "at": 3340
+     },
+     {
+      "t": "một",
+      "at": 3440
+     }
+    ],
+    "big": [
+     {
+      "t": "thị",
+      "at": 3570,
+      "v": true
+     },
+     {
+      "t": "trường",
+      "at": 3700,
+      "v": true
+     }
+    ],
+    "em": [
+     {
+      "t": "bất",
+      "at": 3930
+     },
+     {
+      "t": "động",
+      "at": 4050
+     },
+     {
+      "t": "sản",
+      "at": 4250
+     }
+    ]
+   },
+   {
+    "type": "red",
+    "startMs": 4360,
+    "endMs": 7460,
+    "small": [
+     {
+      "t": "Thay",
+      "at": 4420
+     },
+     {
+      "t": "vì",
+      "at": 4700
+     },
+     {
+      "t": "hôm",
+      "at": 4910
+     },
+     {
+      "t": "nay",
+      "at": 5190
+     },
+     {
+      "t": "bán",
+      "at": 5400
+     },
+     {
+      "t": "nơi",
+      "at": 5680
+     },
+     {
+      "t": "này",
+      "at": 5960
+     },
+     {
+      "t": "ngày",
+      "at": 6390
+     },
+     {
+      "t": "mai",
+      "at": 6620
+     }
+    ],
+    "red": [
+     {
+      "t": "bán",
+      "at": 6830
+     },
+     {
+      "t": "nơi",
+      "at": 6990
+     },
+     {
+      "t": "khác",
+      "at": 7200
+     }
+    ],
+    "y": 210
+   },
+   {
+    "type": "arc",
+    "startMs": 7440,
+    "endMs": 8880,
+    "label": "hiểu thật sâu",
+    "at": 8030,
+    "x": 110,
+    "y": 330
+   },
+   {
+    "type": "duo",
+    "startMs": 8860,
+    "endMs": 11300,
+    "small": [
+     {
+      "t": "từng",
+      "at": 8920
+     },
+     {
+      "t": "phân",
+      "at": 9430
+     },
+     {
+      "t": "khu",
+      "at": 9800
+     }
+    ],
+    "big": [
+     {
+      "t": "từng",
+      "at": 10210
+     },
+     {
+      "t": "căn",
+      "at": 10720,
+      "v": true
+     },
+     {
+      "t": "nhà",
+      "at": 10990,
+      "v": true
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "startMs": 11280,
+    "endMs": 15220,
+    "items": [
+     {
+      "t": "mức giá",
+      "at": 11340
+     },
+     {
+      "t": "ưu nhược điểm",
+      "at": 11950
+     },
+     {
+      "t": "cơ hội đầu tư",
+      "at": 13610
+     }
+    ]
+   },
+   {
+    "type": "duo",
+    "startMs": 15200,
+    "endMs": 17040,
+    "small": [
+     {
+      "t": "Tôi",
+      "at": 15260
+     },
+     {
+      "t": "sẽ",
+      "at": 15530
+     }
+    ],
+    "big": [
+     {
+      "t": "chia",
+      "at": 15800,
+      "v": true
+     },
+     {
+      "t": "sẻ",
+      "at": 16070,
+      "v": true
+     },
+     {
+      "t": "cả",
+      "at": 16330
+     },
+     {
+      "t": "những",
+      "at": 16600
+     }
+    ]
+   },
+   {
+    "type": "compare",
+    "startMs": 17020,
+    "endMs": 19740,
+    "left": {
+     "small": "những căn nhà",
+     "big": "đáng mua",
+     "at": 17740
+    },
+    "right": {
+     "small": "điều bạn cần",
+     "big": "cân nhắc",
+     "at": 19360
+    }
+   },
+   {
+    "type": "duo",
+    "startMs": 19720,
+    "endMs": 22720,
+    "small": [
+     {
+      "t": "Quan",
+      "at": 19780
+     },
+     {
+      "t": "tâm",
+      "at": 20120
+     },
+     {
+      "t": "nhà",
+      "at": 20450
+     },
+     {
+      "t": "phố",
+      "at": 20790
+     }
+    ],
+    "big": [
+     {
+      "t": "Ocean",
+      "at": 21210,
+      "v": true
+     },
+     {
+      "t": "Park",
+      "at": 21750,
+      "v": true
+     },
+     {
+      "t": "2",
+      "at": 21970
+     },
+     {
+      "t": "và",
+      "at": 22310
+     },
+     {
+      "t": "3",
+      "at": 22490
+     }
+    ]
+   },
+   {
+    "type": "pill",
+    "startMs": 22700,
+    "endMs": 24770,
+    "small": "hãy",
+    "pill": "theo dõi tôi",
+    "at": 23060,
+    "x": 560,
+    "y": 820
+   }
+  ]
+ }
+}

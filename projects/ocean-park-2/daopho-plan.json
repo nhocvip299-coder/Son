@@ -8,319 +8,319 @@
   "sfx": false,
   "zooms": [
    {
-    "startMs": 19780,
-    "endMs": 22760,
+    "startMs": 20580,
+    "endMs": 23500,
     "zoom": 1.08
    }
   ],
   "cues": [
    {
     "type": "duo",
-    "startMs": 0,
-    "endMs": 3540,
+    "startMs": 1760,
+    "endMs": 3620,
     "small": [
      {
       "t": "Tôi",
-      "at": 0
+      "at": 1960
      },
      {
       "t": "quyết",
-      "at": 340
+      "at": 2120
      },
      {
       "t": "định",
-      "at": 930
+      "at": 2240
      }
     ],
     "big": [
      {
       "t": "tập",
-      "at": 1520
+      "at": 2500
      },
      {
       "t": "trung",
-      "at": 1960
+      "at": 2720
      },
      {
       "t": "chuyên",
-      "at": 2410,
+      "at": 2980,
       "v": true
      },
      {
       "t": "sâu",
-      "at": 3000,
+      "at": 3220,
       "v": true
      }
     ]
    },
    {
     "type": "duo",
-    "startMs": 3280,
-    "endMs": 4620,
+    "startMs": 3360,
+    "endMs": 5060,
     "y": 1240,
     "small": [
      {
       "t": "vào",
-      "at": 3340
+      "at": 3420
      },
      {
       "t": "một",
-      "at": 3440
+      "at": 3540
      }
     ],
     "big": [
      {
       "t": "thị",
-      "at": 3570,
+      "at": 3700,
       "v": true
      },
      {
       "t": "trường",
-      "at": 3700,
+      "at": 3820,
       "v": true
      }
     ],
     "em": [
      {
       "t": "bất",
-      "at": 3930
+      "at": 4000
      },
      {
       "t": "động",
-      "at": 4050
+      "at": 4100
      },
      {
       "t": "sản",
-      "at": 4250
+      "at": 4260
      }
     ]
    },
    {
     "type": "red",
-    "startMs": 4360,
-    "endMs": 7700,
+    "startMs": 4800,
+    "endMs": 8100,
     "small": [
      {
       "t": "Thay",
-      "at": 4420
+      "at": 4860
      },
      {
       "t": "vì",
-      "at": 4700
+      "at": 5060
      },
      {
       "t": "hôm",
-      "at": 4910
+      "at": 5220
      },
      {
       "t": "nay",
-      "at": 5190
+      "at": 5440
      },
      {
       "t": "bán",
-      "at": 5400
+      "at": 5700
      },
      {
       "t": "nơi",
-      "at": 5680
+      "at": 5900
      },
      {
       "t": "này",
-      "at": 5960
+      "at": 6140
      },
      {
       "t": "ngày",
-      "at": 6390
+      "at": 6600
      },
      {
       "t": "mai",
-      "at": 6620
+      "at": 6820
      }
     ],
     "red": [
      {
       "t": "bán",
-      "at": 6830
+      "at": 6980
      },
      {
       "t": "nơi",
-      "at": 6990
+      "at": 7140
      },
      {
       "t": "khác",
-      "at": 7200
+      "at": 7380
      }
     ],
     "y": 210
    },
    {
     "type": "arc",
-    "startMs": 7440,
-    "endMs": 9120,
+    "startMs": 7840,
+    "endMs": 10080,
     "label": "hiểu thật sâu",
-    "at": 8030,
+    "at": 8220,
     "x": 110,
     "y": 330
    },
    {
     "type": "duo",
-    "startMs": 8860,
-    "endMs": 11540,
+    "startMs": 9820,
+    "endMs": 12240,
     "small": [
      {
       "t": "từng",
-      "at": 8920
+      "at": 9880
      },
      {
       "t": "phân",
-      "at": 9430
+      "at": 10120
      },
      {
       "t": "khu",
-      "at": 9800
+      "at": 10300
      }
     ],
     "big": [
      {
       "t": "từng",
-      "at": 10210
+      "at": 10760
      },
      {
       "t": "căn",
-      "at": 10720,
+      "at": 10980,
       "v": true
      },
      {
       "t": "nhà",
-      "at": 10990,
+      "at": 11260,
       "v": true
      }
     ]
    },
    {
     "type": "list",
-    "startMs": 11280,
-    "endMs": 15460,
+    "startMs": 11980,
+    "endMs": 16580,
     "items": [
      {
       "t": "mức giá",
-      "at": 11340
+      "at": 12040
      },
      {
       "t": "ưu nhược điểm",
-      "at": 11950
+      "at": 12800
      },
      {
       "t": "cơ hội đầu tư",
-      "at": 13610
+      "at": 14020
      }
     ]
    },
    {
     "type": "duo",
-    "startMs": 15200,
-    "endMs": 17280,
+    "startMs": 16320,
+    "endMs": 17660,
     "small": [
      {
       "t": "Tôi",
-      "at": 15260
+      "at": 16380
      },
      {
       "t": "sẽ",
-      "at": 15530
+      "at": 16520
      }
     ],
     "big": [
      {
       "t": "chia",
-      "at": 15800,
+      "at": 16700,
       "v": true
      },
      {
       "t": "sẻ",
-      "at": 16070,
+      "at": 16840,
       "v": true
      },
      {
       "t": "cả",
-      "at": 16330
+      "at": 17140
      },
      {
       "t": "những",
-      "at": 16600
+      "at": 17320
      }
     ]
    },
    {
     "type": "compare",
-    "startMs": 17020,
-    "endMs": 19980,
+    "startMs": 17400,
+    "endMs": 20780,
     "left": {
      "small": "những căn nhà",
      "big": "đáng mua",
-     "at": 17740
+     "at": 17820
     },
     "right": {
      "small": "điều bạn cần",
      "big": "cân nhắc",
-     "at": 19360
+     "at": 19500
     }
    },
    {
     "type": "duo",
-    "startMs": 19720,
-    "endMs": 22960,
+    "startMs": 20520,
+    "endMs": 23700,
     "y": 1240,
     "small": [
      {
       "t": "Quan",
-      "at": 19780
+      "at": 20580
      },
      {
       "t": "tâm",
-      "at": 20120
+      "at": 20700
      },
      {
       "t": "nhà",
-      "at": 20450
+      "at": 20940
      },
      {
       "t": "phố",
-      "at": 20790
+      "at": 21100
      }
     ],
     "big": [
      {
       "t": "Ocean",
-      "at": 21210,
+      "at": 21520,
       "v": true
      },
      {
       "t": "Park",
-      "at": 21750,
+      "at": 21720,
       "v": true
      },
      {
       "t": "2",
-      "at": 21970
+      "at": 22020
      },
      {
       "t": "và",
-      "at": 22310
+      "at": 22420
      },
      {
       "t": "3",
-      "at": 22490
+      "at": 22660
      }
     ]
    },
    {
     "type": "pill",
-    "startMs": 22700,
+    "startMs": 23440,
     "endMs": 24770,
     "small": "hãy",
     "pill": "theo dõi tôi",
-    "at": 23060,
+    "at": 23720,
     "x": 560,
     "y": 820
    }

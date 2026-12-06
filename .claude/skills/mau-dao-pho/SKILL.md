@@ -23,7 +23,7 @@ Nguồn học: video xem trước + thông số công khai (`catalog.json`) củ
 - Plan neo theo chỉ số từ Whisper: xem `projects/ocean-park-2/build-plan-daopho.mjs` (hàm `W(a,b,[tu xanh])`).
 - **Mẫu này KHÔNG dùng âm hiệu ứng** (người dùng yêu cầu, ngoại lệ so với CLAUDE.md): `sfx: false` mặc định. Bật lại bằng `sfx: true` thì tự gắn: duo `swish`, red `glitch`, list `hud`, arc `sparkle`, pill `mouse`.
 - **Không cắt cứng chữ:** mỗi khối nổi lên từ dưới (8f), cuối trôi lên + nhòe + mờ (9f); các cue liền nhau chồng 0.2s (`OVERLAP` trong build-plan) và đặt so le vị trí (duo liền nhau: y 1070 ↔ 1240).
-- Quy trình: proxy (+delogo nếu video AI) → transcribe (đường dẫn tuyệt đối) → plan → still → render 60fps → `master-audio` → `qc`. Luôn xuất thêm bản chạy chữ (`words`).
+- Quy trình: proxy (+delogo nếu video AI) → transcribe (đường dẫn tuyệt đối) → **căn mốc từ bằng DTW** (`whisper-cli ... -dtw large.v3.turbo -ojf` rồi `scripts/pipeline/dtw_words.py`; mốc mặc định của Whisper có thể lệch sớm ~2 s) → plan → still → render 60fps → `master-audio` → `qc`. Luôn xuất thêm bản chạy chữ (`words`).
 
 ## Lưu ý bố cục
 - Áo trắng: lớp đen mờ sau `duo` đủ tách chữ; chữ chạy từng chữ cần viền đen (`wordsOutline`).

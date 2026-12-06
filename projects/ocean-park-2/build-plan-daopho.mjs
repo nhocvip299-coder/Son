@@ -1,8 +1,8 @@
-// Plan cho DaoPhoEdit (mau "Thue nha dao pho") tu captions Whisper; moi tu neo theo chi so -> hien dung luc noi.
+// Plan cho DaoPhoEdit (mau "Thue nha dao pho") tu captions Whisper DTW (scripts/pipeline/dtw_words.py — moc mac dinh lech ~2s); moi tu neo theo chi so -> hien dung luc noi.
 // Dung: node projects/ocean-park-2/build-plan-daopho.mjs -> daopho-plan.json + daopho-plan-chay-chu.json
 import fs from "node:fs";
 const dir = "projects/ocean-park-2";
-const caps = JSON.parse(fs.readFileSync("work/ocean-park-2/captions.json", "utf8"));
+const caps = JSON.parse(fs.readFileSync("work/ocean-park-2/captions-dtw.json", "utf8"));
 const fixes = JSON.parse(fs.readFileSync(`${dir}/asr-fixes.json`, "utf8"));
 const words = caps.map((c) => {
   const raw = c.text.trim().replace(/[.,!?]+$/, "");
@@ -14,7 +14,7 @@ const E = (i) => (i >= words.length ? END : T(i) - 40); // ket thuc ngay truoc t
 const W = (a, b, v = []) => words.slice(a, b + 1).map((w, k) => ({ t: w.text, at: w.startMs, ...(v.includes(a + k) ? { v: true } : {}) }));
 
 const cues = [
-  { type: "duo", startMs: 0, endMs: E(7), small: W(0, 2), big: W(3, 6, [5, 6]) },
+  { type: "duo", startMs: T(0) - 200, endMs: E(7), small: W(0, 2), big: W(3, 6, [5, 6]) },
   { type: "duo", startMs: T(7) - 60, endMs: E(14), y: 1240, small: W(7, 8), big: W(9, 10, [9, 10]), em: W(11, 13) },
   { type: "red", startMs: T(14) - 60, endMs: E(26), small: W(14, 22), red: W(23, 25), y: 210 },
   { type: "arc", startMs: T(26) - 60, endMs: E(31), label: "hiểu thật sâu", at: T(28), x: 110, y: 330 },

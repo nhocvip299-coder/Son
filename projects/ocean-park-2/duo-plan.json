@@ -8,21 +8,21 @@
   "sfxVolume": 0.65,
   "zooms": [
    {
-    "startMs": 11340,
-    "endMs": 13040,
+    "startMs": 12040,
+    "endMs": 13680,
     "zoom": 1.08
    },
    {
-    "startMs": 19780,
-    "endMs": 22760,
+    "startMs": 20580,
+    "endMs": 23500,
     "zoom": 1.1
    }
   ],
   "cues": [
    {
-    "startMs": 0,
-    "keyAtMs": 1520,
-    "endMs": 2370,
+    "startMs": 1900,
+    "keyAtMs": 2500,
+    "endMs": 2940,
     "lead": "Tôi quyết định",
     "key": "tập trung",
     "color": "lime",
@@ -31,9 +31,9 @@
     "from": "right"
    },
    {
-    "startMs": 2350,
-    "keyAtMs": 3440,
-    "endMs": 4380,
+    "startMs": 2920,
+    "keyAtMs": 3540,
+    "endMs": 4820,
     "lead": "chuyên sâu vào",
     "key": "1 thị trường",
     "color": "blue",
@@ -42,9 +42,9 @@
     "from": "left"
    },
    {
-    "startMs": 4360,
-    "keyAtMs": 6390,
-    "endMs": 7460,
+    "startMs": 4800,
+    "keyAtMs": 6600,
+    "endMs": 7860,
     "lead": "hôm nay nơi này",
     "key": "mai nơi khác",
     "color": "lime",
@@ -53,9 +53,9 @@
     "from": "right"
    },
    {
-    "startMs": 7440,
-    "keyAtMs": 8340,
-    "endMs": 8880,
+    "startMs": 7840,
+    "keyAtMs": 8460,
+    "endMs": 9840,
     "lead": "tôi muốn hiểu",
     "key": "thật sâu",
     "color": "blue",
@@ -64,9 +64,9 @@
     "from": "left"
    },
    {
-    "startMs": 8860,
-    "keyAtMs": 10210,
-    "endMs": 11300,
+    "startMs": 9820,
+    "keyAtMs": 10760,
+    "endMs": 12000,
     "lead": "từng phân khu",
     "key": "từng căn nhà",
     "color": "lime",
@@ -75,9 +75,9 @@
     "from": "right"
    },
    {
-    "startMs": 11280,
-    "keyAtMs": 11950,
-    "endMs": 13000,
+    "startMs": 11980,
+    "keyAtMs": 12800,
+    "endMs": 13640,
     "lead": "mức giá",
     "key": "ưu nhược điểm",
     "color": "blue",
@@ -86,9 +86,9 @@
     "from": "left"
    },
    {
-    "startMs": 12980,
-    "keyAtMs": 14050,
-    "endMs": 15220,
+    "startMs": 13620,
+    "keyAtMs": 14400,
+    "endMs": 16340,
     "lead": "cơ hội",
     "key": "đầu tư thực tế",
     "color": "lime",
@@ -97,9 +97,9 @@
     "from": "right"
    },
    {
-    "startMs": 15200,
-    "keyAtMs": 17080,
-    "endMs": 18260,
+    "startMs": 16320,
+    "keyAtMs": 17460,
+    "endMs": 18480,
     "lead": "tôi sẽ chia sẻ",
     "key": "nhà đáng mua",
     "color": "blue",
@@ -108,9 +108,9 @@
     "from": "left"
    },
    {
-    "startMs": 18240,
-    "keyAtMs": 19180,
-    "endMs": 19740,
+    "startMs": 18460,
+    "keyAtMs": 19320,
+    "endMs": 20540,
     "lead": "lẫn những điều",
     "key": "cần cân nhắc",
     "color": "lime",
@@ -119,9 +119,9 @@
     "from": "right"
    },
    {
-    "startMs": 19720,
-    "keyAtMs": 21210,
-    "endMs": 22720,
+    "startMs": 20520,
+    "keyAtMs": 21520,
+    "endMs": 23460,
     "lead": "quan tâm nhà phố",
     "key": "Ocean Park 2 & 3",
     "color": "blue",
@@ -131,8 +131,8 @@
     "sfx": "sparkle"
    },
    {
-    "startMs": 22700,
-    "keyAtMs": 23060,
+    "startMs": 23440,
+    "keyAtMs": 23720,
     "endMs": 24770,
     "lead": "hãy",
     "key": "theo dõi tôi",

@@ -2,7 +2,7 @@
 // Dung: node projects/ocean-park-2/build-plan.mjs  -> projects/ocean-park-2/duo-plan.json + duo-plan-chay-chu.json
 import fs from "node:fs";
 const dir = "projects/ocean-park-2";
-const caps = JSON.parse(fs.readFileSync("work/ocean-park-2/captions.json", "utf8"));
+const caps = JSON.parse(fs.readFileSync("work/ocean-park-2/captions-dtw.json", "utf8"));
 const fixes = JSON.parse(fs.readFileSync(`${dir}/asr-fixes.json`, "utf8"));
 const words = caps.map((c) => {
   const raw = c.text.trim().replace(/[.,!?]+$/, "");

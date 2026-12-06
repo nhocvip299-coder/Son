@@ -147,13 +147,6 @@
    "zoomTo": 1.25
   },
   {
-   "clip": "IMG_0155",
-   "a": 0.0,
-   "b": 15.3,
-   "speed": 3,
-   "note": "Ăn (tua x3)"
-  },
-  {
    "clip": "IMG_0156",
    "a": 0.0,
    "b": 4.45,
@@ -170,11 +163,11 @@
    "note": "Bàn ăn lúc cuối"
   },
   {
-   "clip": "IMG_0142",
-   "a": 30.88,
-   "b": 37.82,
+   "clip": "IMG_0155",
+   "a": 0.0,
+   "b": 13.65,
    "speed": 1,
-   "note": "Mọi người có nhu cầu thì đến thử quán (kết)"
+   "note": "Lời kết: không gian sang trọng, nhiều món chim, ghé KĐT mới Văn Giang (trước đó nhận nhầm là không thoại)"
   }
  ],
  "dropped": [
@@ -263,11 +256,18 @@
    "text": "THƠM QUÁ"
   },
   {
-   "clip": "IMG_0142",
-   "at": 33.0,
-   "dur": 3.5,
+   "clip": "IMG_0155",
+   "at": 3.6,
+   "dur": 2.4,
+   "effect": "popBounce",
+   "text": "SANG TRỌNG *LỊCH SỰ*"
+  },
+  {
+   "clip": "IMG_0155",
+   "at": 8.6,
+   "dur": 3.6,
    "effect": "slideMask",
-   "text": "*BẾP TỔ CHIM* | VĂN GIANG"
+   "text": "*BẾP TỔ CHIM* | KĐT MỚI VĂN GIANG"
   }
  ],
  "captionScale": 0.82,

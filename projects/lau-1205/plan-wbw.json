@@ -117,12 +117,6 @@
    "zoomTo": 1.25
   },
   {
-   "srcStartMs": 165300,
-   "srcEndMs": 180600,
-   "speed": 3,
-   "note": "IMG_0155 Ăn (tua x3)"
-  },
-  {
    "srcStartMs": 180700,
    "srcEndMs": 185150,
    "speed": 2,
@@ -137,10 +131,10 @@
    "note": "IMG_0157 Bàn ăn lúc cuối"
   },
   {
-   "srcStartMs": 30880,
-   "srcEndMs": 37820,
+   "srcStartMs": 165300,
+   "srcEndMs": 178950,
    "speed": 1,
-   "note": "IMG_0142 Mọi người có nhu cầu thì đến thử quán (kết)"
+   "note": "IMG_0155 Lời kết: không gian sang trọng, nhiều món chim, ghé KĐT mới Văn Giang (trước đó nhận nhầm là không thoại)"
   }
  ],
  "captions": [
@@ -1641,84 +1635,372 @@
    "maxEndMs": 75990
   },
   {
-   "text": " Mọi",
-   "startMs": 86610,
-   "endMs": 87330,
-   "timestampMs": 86610,
+   "text": " Nếu",
+   "startMs": 81410,
+   "endMs": 81710,
+   "timestampMs": 81410,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
+  },
+  {
+   "text": " mọi",
+   "startMs": 81710,
+   "endMs": 82060,
+   "timestampMs": 81710,
+   "confidence": null,
+   "maxEndMs": 95040
   },
   {
    "text": " người",
-   "startMs": 87330,
-   "endMs": 88030,
-   "timestampMs": 87330,
+   "startMs": 82060,
+   "endMs": 82550,
+   "timestampMs": 82060,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
   },
   {
-   "text": " có",
-   "startMs": 88490,
-   "endMs": 88920,
-   "timestampMs": 88490,
+   "text": " muốn",
+   "startMs": 82550,
+   "endMs": 82940,
+   "timestampMs": 82550,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
   },
   {
-   "text": " nhu",
-   "startMs": 88920,
-   "endMs": 89350,
-   "timestampMs": 88920,
+   "text": " trải",
+   "startMs": 82940,
+   "endMs": 83330,
+   "timestampMs": 82940,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
   },
   {
-   "text": " cầu",
-   "startMs": 89350,
-   "endMs": 90070,
-   "timestampMs": 89350,
+   "text": " nghiệm",
+   "startMs": 83330,
+   "endMs": 83890,
+   "timestampMs": 83330,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
+  },
+  {
+   "text": " một",
+   "startMs": 83890,
+   "endMs": 84060,
+   "timestampMs": 83890,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " không",
+   "startMs": 84060,
+   "endMs": 84280,
+   "timestampMs": 84060,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " gian",
+   "startMs": 84280,
+   "endMs": 84460,
+   "timestampMs": 84280,
+   "confidence": null,
+   "maxEndMs": 95040
   },
   {
    "text": " ăn",
-   "startMs": 90070,
-   "endMs": 90500,
-   "timestampMs": 90070,
+   "startMs": 84460,
+   "endMs": 84750,
+   "timestampMs": 84460,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
+  },
+  {
+   "text": " uống",
+   "startMs": 84750,
+   "endMs": 84980,
+   "timestampMs": 84750,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " sang",
+   "startMs": 84980,
+   "endMs": 85150,
+   "timestampMs": 84980,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " trọng",
+   "startMs": 85150,
+   "endMs": 85500,
+   "timestampMs": 85150,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " lịch",
+   "startMs": 85500,
+   "endMs": 85800,
+   "timestampMs": 85500,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " sự",
+   "startMs": 85800,
+   "endMs": 86030,
+   "timestampMs": 85800,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " và",
+   "startMs": 86030,
+   "endMs": 86660,
+   "timestampMs": 86030,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " có",
+   "startMs": 86660,
+   "endMs": 86900,
+   "timestampMs": 86660,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " nhiều",
+   "startMs": 86900,
+   "endMs": 87430,
+   "timestampMs": 86900,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " món",
+   "startMs": 87430,
+   "endMs": 87720,
+   "timestampMs": 87430,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " ăn",
+   "startMs": 87720,
+   "endMs": 87960,
+   "timestampMs": 87720,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " về",
+   "startMs": 87960,
+   "endMs": 88260,
+   "timestampMs": 87960,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " chim",
+   "startMs": 88260,
+   "endMs": 88590,
+   "timestampMs": 88260,
+   "confidence": null,
+   "maxEndMs": 95040
   },
   {
    "text": " thì",
-   "startMs": 90500,
-   "endMs": 91080,
-   "timestampMs": 90500,
+   "startMs": 88590,
+   "endMs": 88830,
+   "timestampMs": 88590,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
   },
   {
-   "text": " đến",
-   "startMs": 91080,
-   "endMs": 91930,
-   "timestampMs": 91080,
+   "text": " mọi",
+   "startMs": 88830,
+   "endMs": 89130,
+   "timestampMs": 88830,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
   },
   {
-   "text": " thử",
-   "startMs": 91930,
+   "text": " người",
+   "startMs": 89130,
+   "endMs": 89610,
+   "timestampMs": 89130,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " có",
+   "startMs": 89610,
+   "endMs": 89790,
+   "timestampMs": 89610,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " thể",
+   "startMs": 89790,
+   "endMs": 90090,
+   "timestampMs": 89790,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " ghé",
+   "startMs": 90090,
+   "endMs": 90330,
+   "timestampMs": 90090,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " khu",
+   "startMs": 90330,
+   "endMs": 90510,
+   "timestampMs": 90330,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " đô",
+   "startMs": 90510,
+   "endMs": 90750,
+   "timestampMs": 90510,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " thị",
+   "startMs": 90750,
+   "endMs": 91050,
+   "timestampMs": 90750,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " mới",
+   "startMs": 91050,
+   "endMs": 91470,
+   "timestampMs": 91050,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " Văn",
+   "startMs": 91470,
+   "endMs": 91710,
+   "timestampMs": 91470,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " Giang",
+   "startMs": 91710,
+   "endMs": 92010,
+   "timestampMs": 91710,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " để",
+   "startMs": 92010,
+   "endMs": 92310,
+   "timestampMs": 92010,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " trải",
+   "startMs": 92310,
    "endMs": 92670,
-   "timestampMs": 91930,
+   "timestampMs": 92310,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
   },
   {
-   "text": " quán.",
+   "text": " nghiệm",
    "startMs": 92670,
-   "endMs": 93430,
+   "endMs": 93150,
    "timestampMs": 92670,
    "confidence": null,
-   "maxEndMs": 93430
+   "maxEndMs": 95040
+  },
+  {
+   "text": " món",
+   "startMs": 93150,
+   "endMs": 93390,
+   "timestampMs": 93150,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " ăn",
+   "startMs": 93390,
+   "endMs": 93570,
+   "timestampMs": 93390,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " ở",
+   "startMs": 93570,
+   "endMs": 93750,
+   "timestampMs": 93570,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " đây",
+   "startMs": 93750,
+   "endMs": 94130,
+   "timestampMs": 93750,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " nhé",
+   "startMs": 94130,
+   "endMs": 94190,
+   "timestampMs": 94130,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " Xin",
+   "startMs": 94190,
+   "endMs": 94340,
+   "timestampMs": 94190,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " chào",
+   "startMs": 94340,
+   "endMs": 94590,
+   "timestampMs": 94340,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " mọi",
+   "startMs": 94590,
+   "endMs": 94860,
+   "timestampMs": 94590,
+   "confidence": null,
+   "maxEndMs": 95040
+  },
+  {
+   "text": " người,",
+   "startMs": 94860,
+   "endMs": 95040,
+   "timestampMs": 94860,
+   "confidence": null,
+   "maxEndMs": 95040
   }
  ],
  "titles": [
@@ -1727,7 +2009,7 @@
    "effect": "zoomPunch",
    "startMs": 2110,
    "durationMs": 2500,
-   "y": 430,
+   "y": 620,
    "behind": true,
    "sfx": [
     {
@@ -1735,15 +2017,14 @@
      "offsetMs": 0,
      "volume": 0.54
     }
-   ],
-   "fg": "inputs/lau-1205/fg/t0.webm"
+   ]
   },
   {
    "text": "*8 GIỜ TỐI* | KHÔNG CÒN CHỖ ĐỂ XE",
    "effect": "popBounce",
    "startMs": 12830,
    "durationMs": 2800,
-   "y": 490,
+   "y": 620,
    "behind": true,
    "sfx": [
     {
@@ -1751,15 +2032,14 @@
      "offsetMs": 0,
      "volume": 0.55
     }
-   ],
-   "fg": "inputs/lau-1205/fg/t1.webm"
+   ]
   },
   {
    "text": "BẾP TỔ CHIM | KĐT MỚI VĂN GIANG",
    "effect": "zoomPunch",
    "startMs": 21910,
    "durationMs": 2500,
-   "y": 490,
+   "y": 620,
    "behind": true,
    "sfx": [
     {
@@ -1767,8 +2047,7 @@
      "offsetMs": 0,
      "volume": 0.54
     }
-   ],
-   "fg": "inputs/lau-1205/fg/t2.webm"
+   ]
   },
   {
    "text": "KHÔNG GIAN *SIÊU RỘNG*",
@@ -1783,8 +2062,7 @@
      "offsetMs": -40,
      "volume": 0.4
     }
-   ],
-   "fg": "inputs/lau-1205/fg/t3.webm"
+   ]
   },
   {
    "text": "*CHIM* GÀ DÊ BÒ",
@@ -1799,16 +2077,15 @@
      "offsetMs": 700,
      "volume": 0.4
     }
-   ],
-   "fg": "inputs/lau-1205/fg/t4.webm"
+   ]
   },
   {
    "text": "SET *LẨU CHÁO CHIM*",
    "effect": "popBounce",
    "startMs": 49730,
    "durationMs": 2600,
-   "y": 1120,
-   "behind": false,
+   "y": 620,
+   "behind": true,
    "sfx": [
     {
      "sfx": "mixkit/bubble-pop",
@@ -1822,8 +2099,8 @@
    "effect": "popBounce",
    "startMs": 57830,
    "durationMs": 2400,
-   "y": 1120,
-   "behind": false,
+   "y": 620,
+   "behind": true,
    "sfx": [
     {
      "sfx": "mixkit/bubble-pop",
@@ -1847,11 +2124,26 @@
    ]
   },
   {
-   "text": "*BẾP TỔ CHIM* | VĂN GIANG",
+   "text": "SANG TRỌNG *LỊCH SỰ*",
+   "effect": "popBounce",
+   "startMs": 84990,
+   "durationMs": 2400,
+   "y": 620,
+   "behind": true,
+   "sfx": [
+    {
+     "sfx": "mixkit/bubble-pop",
+     "offsetMs": 0,
+     "volume": 0.55
+    }
+   ]
+  },
+  {
+   "text": "*BẾP TỔ CHIM* | KĐT MỚI VĂN GIANG",
    "effect": "slideMask",
-   "startMs": 88610,
-   "durationMs": 3500,
-   "y": 490,
+   "startMs": 89990,
+   "durationMs": 3600,
+   "y": 620,
    "behind": true,
    "sfx": [
     {
@@ -1859,8 +2151,7 @@
      "offsetMs": -40,
      "volume": 0.4
     }
-   ],
-   "fg": "inputs/lau-1205/fg/t8.webm"
+   ]
   }
  ],
  "sfx": [

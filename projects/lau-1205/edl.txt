@@ -1,0 +1,32 @@
+Tổng: 2:26.7 (quay gốc 5:48)
+ 1. 0:00.0–0:04.8  1x     clip IMG_0150 39.8–44.6s  HOOK: thịt chim chất lượng tươi rói
+ 2. 0:04.8–0:17.2  1x     clip IMG_0142 0.0–12.4s  Chào, KĐT Văn Giang, 8h tối không chỗ để xe
+ 3. 0:17.2–0:25.0  1x     clip IMG_0142 12.5–20.3s  Giới thiệu quán ăn mới ở Văn Giang
+ 4. 0:25.0–0:31.0  1x     clip IMG_0142 24.8–30.8s  Bếp Tổ Chim KĐT mới Văn Giang (bỏ câu 'mới mở hơn...' không rõ)
+ 5. 0:31.0–0:49.9  1x     clip IMG_0152 0.0–18.9s  Không gian quán đẹp, đèn, tranh, phục vụ đông
+ 6. 0:49.9–0:53.3  x2 ▶▶  clip IMG_0146 2.3–9.1s  Xem menu, bìa Bếp Tổ Chim (lời không rõ)
+ 7. 0:53.3–1:11.0  1x     clip IMG_0147 0.0–17.7s  Menu đa dạng: chim, gà, dê, bò
+ 8. 1:11.0–1:20.9  1x     clip IMG_0150 0.0–9.9s  Gia đình 6 người gọi set lẩu cháo chim, decor đẹp
+ 9. 1:20.9–1:42.2  1x     clip IMG_0150 23.3–44.6s  Rau theo mùa, chim câu, gà, ngỗng, cu gáy... topping đầy đặn, đĩa trứng chim, tươi rói
+10. 1:42.2–1:45.1  x2 ▶▶  clip IMG_0148 0.0–5.8s  Mâm thịt (không thoại)
+11. 1:45.1–1:54.7  1x     clip IMG_0153 0.0–9.6s  Trong khi chờ món chính có món phục vụ
+12. 1:54.7–2:06.8  1x     clip IMG_0154 0.0–12.1s  Múc nồi lẩu, 'thơm quá' (lời đầu không rõ)
+13. 2:06.8–2:14.4  x2 ▶▶  clip IMG_0155 0.0–15.3s  Ăn (không thoại rõ)
+14. 2:14.4–2:16.7  x2 ▶▶  clip IMG_0156 0.0–4.5s  Bé ăn, rau
+15. 2:16.7–2:19.8  x2 ▶▶  clip IMG_0157 0.0–6.3s  Bàn ăn lúc cuối
+16. 2:19.8–2:26.7  1x     clip IMG_0142 30.9–37.8s  Mọi người có nhu cầu thì đến thử quán (kết)
+
+Bỏ phụ đề (nghe không rõ):
+  clip IMG_0154 0.0–9.2s: loi khong ro
+
+Chữ hiệu ứng:
+  0:02.1  zoomPunch  CHẤT LƯỢNG | TƯƠI RÓI LUÔN  (y=718)
+  0:13.8  popBounce  *8 GIỜ TỐI* | KHÔNG CÒN CHỖ ĐỂ XE  (y=490)
+  0:28.1  zoomPunch  BẾP TỔ CHIM | KĐT MỚI VĂN GIANG  (y=538)
+  0:45.2  slideMask  KHÔNG GIAN *SIÊU RỘNG*  (y=980)
+  1:05.2  typewriter *CHIM* GÀ DÊ BÒ  (y=520)
+  1:14.4  popBounce  SET *LẨU CHÁO CHIM*  (y=670)
+  1:31.8  popBounce  TOPPING *ĐẦY ĐẶN*  (y=758)
+  1:51.7  slideMask  CÓ MÓN *CHỜ LẨU*  (y=858)
+  2:04.1  zoomPunch  THƠM QUÁ  (y=520)
+  2:21.9  slideMask  *BẾP TỔ CHIM* | VĂN GIANG  (y=454)

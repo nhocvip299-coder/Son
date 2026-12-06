@@ -1,0 +1,231 @@
+{
+ "_note": "Review Bep To Chim (KDT moi Van Giang) - 11 clip iPhone, ban binh thuong co mat + giong goc.",
+ "source": "inputs/lau-1205/source.mp4",
+ "clips": {
+  "IMG_0142": 0,
+  "IMG_0146": 37.867,
+  "IMG_0147": 46.917,
+  "IMG_0148": 64.633,
+  "IMG_0150": 70.433,
+  "IMG_0152": 115.25,
+  "IMG_0153": 138.3,
+  "IMG_0154": 153.2,
+  "IMG_0155": 165.3,
+  "IMG_0156": 180.7,
+  "IMG_0157": 185.167
+ },
+ "segments": [
+  {
+   "clip": "IMG_0150",
+   "a": 39.8,
+   "b": 44.6,
+   "speed": 1,
+   "note": "HOOK: thịt chim chất lượng tươi rói"
+  },
+  {
+   "clip": "IMG_0142",
+   "a": 0.0,
+   "b": 12.4,
+   "speed": 1,
+   "note": "Chào, KĐT Văn Giang, 8h tối không chỗ để xe"
+  },
+  {
+   "clip": "IMG_0142",
+   "a": 12.5,
+   "b": 20.3,
+   "speed": 1,
+   "note": "Giới thiệu quán ăn mới ở Văn Giang"
+  },
+  {
+   "clip": "IMG_0142",
+   "a": 24.8,
+   "b": 30.8,
+   "speed": 1,
+   "note": "Bếp Tổ Chim KĐT mới Văn Giang (bỏ câu 'mới mở hơn...' không rõ)"
+  },
+  {
+   "clip": "IMG_0152",
+   "a": 0.0,
+   "b": 18.9,
+   "speed": 1,
+   "note": "Không gian quán đẹp, đèn, tranh, phục vụ đông"
+  },
+  {
+   "clip": "IMG_0146",
+   "a": 2.3,
+   "b": 9.05,
+   "speed": 2,
+   "note": "Xem menu, bìa Bếp Tổ Chim (lời không rõ)"
+  },
+  {
+   "clip": "IMG_0147",
+   "a": 0.0,
+   "b": 17.7,
+   "speed": 1,
+   "note": "Menu đa dạng: chim, gà, dê, bò"
+  },
+  {
+   "clip": "IMG_0150",
+   "a": 0.0,
+   "b": 9.9,
+   "speed": 1,
+   "note": "Gia đình 6 người gọi set lẩu cháo chim, decor đẹp"
+  },
+  {
+   "clip": "IMG_0150",
+   "a": 23.3,
+   "b": 44.6,
+   "speed": 1,
+   "note": "Rau theo mùa, chim câu, gà, ngỗng, cu gáy... topping đầy đặn, đĩa trứng chim, tươi rói"
+  },
+  {
+   "clip": "IMG_0148",
+   "a": 0.0,
+   "b": 5.8,
+   "speed": 2,
+   "note": "Mâm thịt (không thoại)"
+  },
+  {
+   "clip": "IMG_0153",
+   "a": 0.0,
+   "b": 9.6,
+   "speed": 1,
+   "note": "Trong khi chờ món chính có món phục vụ"
+  },
+  {
+   "clip": "IMG_0154",
+   "a": 0.0,
+   "b": 12.1,
+   "speed": 1,
+   "note": "Múc nồi lẩu, 'thơm quá' (lời đầu không rõ)"
+  },
+  {
+   "clip": "IMG_0155",
+   "a": 0.0,
+   "b": 15.3,
+   "speed": 2,
+   "note": "Ăn (không thoại rõ)"
+  },
+  {
+   "clip": "IMG_0156",
+   "a": 0.0,
+   "b": 4.45,
+   "speed": 2,
+   "note": "Bé ăn, rau"
+  },
+  {
+   "clip": "IMG_0157",
+   "a": 0.0,
+   "b": 6.35,
+   "speed": 2,
+   "note": "Bàn ăn lúc cuối"
+  },
+  {
+   "clip": "IMG_0142",
+   "a": 30.9,
+   "b": 37.8,
+   "speed": 1,
+   "note": "Mọi người có nhu cầu thì đến thử quán (kết)"
+  }
+ ],
+ "dropped": [
+  {
+   "clip": "IMG_0142",
+   "a": 20.3,
+   "b": 24.8,
+   "why": "'quan an thuoc moi mo hon bo thay pho' nghe khong ro"
+  },
+  {
+   "clip": "IMG_0150",
+   "a": 9.9,
+   "b": 23.3,
+   "why": "xem menu lap lai, 'mon phai vi' khong ro"
+  },
+  {
+   "clip": "IMG_0153",
+   "a": 9.6,
+   "b": 14.9,
+   "why": "noi voi phuc vu, lap lai"
+  }
+ ],
+ "noCaption": [
+  {
+   "clip": "IMG_0154",
+   "a": 0,
+   "b": 9.2,
+   "why": "loi khong ro"
+  }
+ ],
+ "titles": [
+  {
+   "clip": "IMG_0150",
+   "at": 41.9,
+   "dur": 2.5,
+   "effect": "zoomPunch",
+   "text": "CHẤT LƯỢNG | TƯƠI RÓI LUÔN"
+  },
+  {
+   "clip": "IMG_0142",
+   "at": 9.0,
+   "dur": 2.8,
+   "effect": "popBounce",
+   "text": "*8 GIỜ TỐI* | KHÔNG CÒN CHỖ ĐỂ XE"
+  },
+  {
+   "clip": "IMG_0142",
+   "at": 27.9,
+   "dur": 2.8,
+   "effect": "zoomPunch",
+   "text": "BẾP TỔ CHIM | KĐT MỚI VĂN GIANG"
+  },
+  {
+   "clip": "IMG_0152",
+   "at": 14.2,
+   "dur": 2.6,
+   "effect": "slideMask",
+   "text": "KHÔNG GIAN *SIÊU RỘNG*"
+  },
+  {
+   "clip": "IMG_0147",
+   "at": 11.9,
+   "dur": 2.8,
+   "effect": "typewriter",
+   "text": "*CHIM* GÀ DÊ BÒ"
+  },
+  {
+   "clip": "IMG_0150",
+   "at": 3.4,
+   "dur": 2.6,
+   "effect": "popBounce",
+   "text": "SET *LẨU CHÁO CHIM*"
+  },
+  {
+   "clip": "IMG_0150",
+   "at": 34.2,
+   "dur": 2.4,
+   "effect": "popBounce",
+   "text": "TOPPING *ĐẦY ĐẶN*"
+  },
+  {
+   "clip": "IMG_0153",
+   "at": 6.6,
+   "dur": 2.6,
+   "effect": "slideMask",
+   "text": "CÓ MÓN *CHỜ LẨU*"
+  },
+  {
+   "clip": "IMG_0154",
+   "at": 9.4,
+   "dur": 2.0,
+   "effect": "zoomPunch",
+   "text": "THƠM QUÁ"
+  },
+  {
+   "clip": "IMG_0142",
+   "at": 33.0,
+   "dur": 3.5,
+   "effect": "slideMask",
+   "text": "*BẾP TỔ CHIM* | VĂN GIANG"
+  }
+ ]
+}

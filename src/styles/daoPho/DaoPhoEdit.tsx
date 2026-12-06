@@ -69,14 +69,18 @@ const Words: React.FC<{ ws: DpWord[]; start: number; glow?: string }> = ({ ws, s
   </>
 );
 
-/** Thoat chung: 6 frame@30 cuoi nhoe + mo. */
-const useExit = (dur30: number) => {
-  const f = useT();
-  return interpolate(f, [dur30 - 6, dur30], [0, 1], { ...clamp, easing: Easing.in(Easing.quad) });
-};
+/** Vao/ra mem (khong cat cung): khoi chu noi len tu duoi 8 frame@30, cuoi doan troi len + nhoe + mo 9 frame@30.
+ * Plan cho cac cue chong nhau ~0.2s -> cau cu dang troi di thi cau moi da noi len. */
 const Exit: React.FC<{ dur30: number; children: React.ReactNode }> = ({ dur30, children }) => {
-  const x = useExit(dur30);
-  return <AbsoluteFill style={{ opacity: 1 - x, filter: x > 0 ? `blur(${x * 10}px)` : undefined }}>{children}</AbsoluteFill>;
+  const f = useT();
+  const i = interpolate(f, [0, 8], [0, 1], { ...clamp, easing: easeOut });
+  const x = interpolate(f, [dur30 - 9, dur30], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) });
+  const blur = x * 10 + (1 - i) * 4;
+  return (
+    <AbsoluteFill style={{ opacity: Math.min(i * 1.4, 1) * (1 - x), translate: `0 ${(1 - i) * 24 - x * 34}px`, filter: blur > 0.05 ? `blur(${blur}px)` : undefined }}>
+      {children}
+    </AbsoluteFill>
+  );
 };
 
 /** Chu manh nhieu lop: dong nho trang + dong to (tu khoa xanh ngoc) + dong manh lech phai, co lop den mo phia sau [XM]. */
@@ -238,6 +242,7 @@ export type DaoPhoPlan = {
   accentRe?: string;
   wordsOutline?: number;
   sfxVolume?: number;
+  sfx?: boolean; // mau Dao pho mac dinh KHONG co am hieu ung (theo yeu cau nguoi dung)
 };
 
 // SFX giau cao tan de nghe ro tren giong (do tren 5 kHz: swish -22, hud -23, glitch -25, sparkle -22, mouse -27 dB)
@@ -297,7 +302,7 @@ export const DaoPhoEdit: React.FC<{ plan: DaoPhoPlan }> = ({ plan }) => {
         </Sequence>
       ) : null}
       {plan.words ? <WordByWord words={plan.words} y={plan.wordsY} accentRe={plan.accentRe} outline={plan.wordsOutline ?? 10} /> : null}
-      <SfxTrack cues={sfx} />
+      {plan.sfx ? <SfxTrack cues={sfx} /> : null}
     </AbsoluteFill>
   );
 };

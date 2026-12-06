@@ -55,21 +55,21 @@
   {
    "clip": "IMG_0152",
    "a": 0.01,
-   "b": 5.86,
+   "b": 6.15,
    "speed": 1,
    "note": "Không gian trang trí rất đẹp"
   },
   {
    "clip": "IMG_0152",
-   "a": 6.22,
-   "b": 7.73,
+   "a": 6.2,
+   "b": 7.55,
    "speed": 1,
    "note": "Chủ quán rất có gu"
   },
   {
    "clip": "IMG_0152",
-   "a": 13.95,
-   "b": 17.58,
+   "a": 13.68,
+   "b": 16.25,
    "speed": 1,
    "note": "Đủ phục vụ số lượng lớn"
   },
@@ -222,10 +222,17 @@
   },
   {
    "clip": "IMG_0152",
-   "at": 14.2,
+   "at": 3.0,
    "dur": 2.6,
+   "effect": "popBounce",
+   "text": "TRANG TRÍ *SIÊU ĐẸP*"
+  },
+  {
+   "clip": "IMG_0152",
+   "at": 13.8,
+   "dur": 2.4,
    "effect": "slideMask",
-   "text": "KHÔNG GIAN *SIÊU RỘNG*"
+   "text": "PHỤC VỤ *SỐ LƯỢNG LỚN*"
   },
   {
    "clip": "IMG_0147",

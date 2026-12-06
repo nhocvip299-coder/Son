@@ -1,24 +1,24 @@
-Tổng: 1:35.0 (quay gốc 5:48)
+Tổng: 1:34.1 (quay gốc 5:48)
  1. 0:00.0–0:05.0  1x     clip IMG_0150 39.8–44.8s  HOOK: thịt chim tươi rói (zoom đĩa)
  2. 0:05.0–0:11.7  1x     clip IMG_0142 0.0–6.7s  Chào, đang ở KĐT mới Văn Giang
  3. 0:11.7–0:16.4  1x     clip IMG_0142 7.8–12.6s  8h tối không có chỗ để xe
  4. 0:16.4–0:21.8  1x     clip IMG_0142 12.3–17.6s  Giới thiệu quán ăn mới ở Văn Giang
  5. 0:21.8–0:24.6  1x     clip IMG_0142 28.1–30.9s  Bếp Tổ Chim KĐT mới Văn Giang
- 6. 0:24.6–0:30.4  1x     clip IMG_0152 0.0–5.9s  Không gian trang trí rất đẹp
- 7. 0:30.4–0:31.9  1x     clip IMG_0152 6.2–7.7s  Chủ quán rất có gu
- 8. 0:31.9–0:35.6  1x     clip IMG_0152 13.9–17.6s  Đủ phục vụ số lượng lớn
- 9. 0:35.6–0:37.8  1x     clip IMG_0147 1.2–3.4s  Menu của quán
-10. 0:37.8–0:40.0  1x     clip IMG_0147 4.5–6.8s  rất đa dạng
-11. 0:40.0–0:46.3  1x     clip IMG_0147 11.4–17.7s  chim gà dê bò, thích gì cũng có
-12. 0:46.3–0:51.4  1x     clip IMG_0150 0.0–5.1s  6 người gọi set lẩu cháo chim
-13. 0:51.4–0:56.0  1x     clip IMG_0150 23.1–27.6s  Rau theo mùa, chim câu, gà, ngỗng, cu gáy (zoom)
-14. 0:56.0–1:00.3  1x     clip IMG_0150 32.4–36.6s  Topping rất đầy đặn (zoom)
-15. 1:00.3–1:08.4  1x     clip IMG_0150 36.6–44.8s  Đĩa trứng chim, thịt chim tươi rói (zoom đĩa)
-16. 1:08.4–1:11.3  x2 ▶▶  clip IMG_0148 0.0–5.8s  Mâm thịt (zoom, tua x2)
-17. 1:11.3–1:16.0  1x     clip IMG_0154 6.9–11.6s  Múc lẩu, thơm quá (zoom nồi)
-18. 1:16.0–1:18.2  x2 ▶▶  clip IMG_0156 0.0–4.5s  Bé ăn, rau (zoom)
-19. 1:18.2–1:21.4  x2 ▶▶  clip IMG_0157 0.0–6.3s  Bàn ăn lúc cuối
-20. 1:21.4–1:35.0  1x     clip IMG_0155 0.0–13.7s  Lời kết: không gian sang trọng, nhiều món chim, ghé KĐT mới Văn Giang (trước đó nhận nhầm là không thoại)
+ 6. 0:24.6–0:30.7  1x     clip IMG_0152 0.0–6.2s  Không gian trang trí rất đẹp
+ 7. 0:30.7–0:32.1  1x     clip IMG_0152 6.2–7.5s  Chủ quán rất có gu
+ 8. 0:32.1–0:34.6  1x     clip IMG_0152 13.7–16.2s  Đủ phục vụ số lượng lớn
+ 9. 0:34.6–0:36.8  1x     clip IMG_0147 1.2–3.4s  Menu của quán
+10. 0:36.8–0:39.1  1x     clip IMG_0147 4.5–6.8s  rất đa dạng
+11. 0:39.1–0:45.4  1x     clip IMG_0147 11.4–17.7s  chim gà dê bò, thích gì cũng có
+12. 0:45.4–0:50.5  1x     clip IMG_0150 0.0–5.1s  6 người gọi set lẩu cháo chim
+13. 0:50.5–0:55.0  1x     clip IMG_0150 23.1–27.6s  Rau theo mùa, chim câu, gà, ngỗng, cu gáy (zoom)
+14. 0:55.0–0:59.3  1x     clip IMG_0150 32.4–36.6s  Topping rất đầy đặn (zoom)
+15. 0:59.3–1:07.5  1x     clip IMG_0150 36.6–44.8s  Đĩa trứng chim, thịt chim tươi rói (zoom đĩa)
+16. 1:07.5–1:10.4  x2 ▶▶  clip IMG_0148 0.0–5.8s  Mâm thịt (zoom, tua x2)
+17. 1:10.4–1:15.1  1x     clip IMG_0154 6.9–11.6s  Múc lẩu, thơm quá (zoom nồi)
+18. 1:15.1–1:17.3  x2 ▶▶  clip IMG_0156 0.0–4.5s  Bé ăn, rau (zoom)
+19. 1:17.3–1:20.5  x2 ▶▶  clip IMG_0157 0.0–6.3s  Bàn ăn lúc cuối
+20. 1:20.5–1:34.1  1x     clip IMG_0155 0.0–13.7s  Lời kết: không gian sang trọng, nhiều món chim, ghé KĐT mới Văn Giang (trước đó nhận nhầm là không thoại)
 
 Bỏ phụ đề (nghe không rõ):
   clip IMG_0154 0.0–9.2s: loi khong ro
@@ -27,10 +27,11 @@ Chữ hiệu ứng:
   0:02.1  zoomPunch  CHẤT LƯỢNG | TƯƠI RÓI LUÔN  (y=620)
   0:12.8  popBounce  *8 GIỜ TỐI* | KHÔNG CÒN CHỖ ĐỂ XE  (y=620)
   0:21.9  zoomPunch  BẾP TỔ CHIM | KĐT MỚI VĂN GIANG  (y=620)
-  0:32.2  slideMask  KHÔNG GIAN *SIÊU RỘNG*  (y=620)
-  0:40.6  typewriter *CHIM* GÀ DÊ BÒ  (y=620)
-  0:49.7  popBounce  SET *LẨU CHÁO CHIM*  (y=620)
-  0:57.8  popBounce  TOPPING *ĐẦY ĐẶN*  (y=620)
-  1:13.8  zoomPunch  THƠM QUÁ  (y=520)
-  1:25.0  popBounce  SANG TRỌNG *LỊCH SỰ*  (y=620)
-  1:30.0  slideMask  *BẾP TỔ CHIM* | KĐT MỚI VĂN GIANG  (y=620)
+  0:27.6  popBounce  TRANG TRÍ *SIÊU ĐẸP*  (y=620)
+  0:32.2  slideMask  PHỤC VỤ *SỐ LƯỢNG LỚN*  (y=620)
+  0:39.6  typewriter *CHIM* GÀ DÊ BÒ  (y=520)
+  0:48.8  popBounce  SET *LẨU CHÁO CHIM*  (y=620)
+  0:56.9  popBounce  TOPPING *ĐẦY ĐẶN*  (y=620)
+  1:12.8  zoomPunch  THƠM QUÁ  (y=520)
+  1:24.1  popBounce  SANG TRỌNG *LỊCH SỰ*  (y=620)
+  1:29.1  slideMask  *BẾP TỔ CHIM* | KĐT MỚI VĂN GIANG  (y=620)

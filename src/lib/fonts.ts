@@ -15,6 +15,8 @@ import "@fontsource/be-vietnam-pro/500-italic.css";
 import "@fontsource/montserrat/800.css";
 import "@fontsource/montserrat/900.css";
 import "@fontsource/dancing-script/600.css";
+import "@fontsource/dancing-script/700.css";
+import "@fontsource/be-vietnam-pro/300.css";
 import "@fontsource/playfair-display/700.css";
 import "@fontsource/playfair-display/500-italic.css";
 import "@fontsource/oswald/700.css";

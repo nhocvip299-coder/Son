@@ -12,7 +12,8 @@ import sys
 LEAD_MS = 60  # t_dtw thuong roi vao giua am dau -> lui nhe de chu hien vua kip luc noi
 
 src, dst = sys.argv[1], sys.argv[2]
-d = json.load(open(src, encoding="utf-8"))
+# whisper.cpp co the cat 1 ky tu UTF-8 qua 2 token -> doc byte tho (latin-1), ghep token roi moi giai ma UTF-8
+d = json.load(open(src, encoding="latin-1"))
 words = []
 for seg in d["transcription"]:
     for t in seg["tokens"]:
@@ -21,7 +22,7 @@ for seg in d["transcription"]:
             continue
         ms = int(t["t_dtw"]) * 10
         new_word = txt.startswith(" ") or not words
-        if new_word and txt.strip() in {",", ".", "!", "?"} and words:
+        if new_word and txt.strip() in {",", ".", "!", "?"} and words:  # dau cau dinh vao tu truoc
             new_word = False
         if new_word:
             words.append({"text": txt, "startMs": max(0, ms - LEAD_MS), "endMs": ms})
@@ -32,5 +33,7 @@ for seg in d["transcription"]:
 for i, w in enumerate(words):
     nxt = words[i + 1]["startMs"] if i + 1 < len(words) else w["endMs"] + 400
     w["endMs"] = min(nxt, w["endMs"] + 600)
+for w in words:
+    w["text"] = w["text"].encode("latin-1").decode("utf-8", errors="replace")
 json.dump(words, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(words), "tu ->", dst)

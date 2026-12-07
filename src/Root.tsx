@@ -11,6 +11,7 @@ import { CapcutSamples } from "./styles/textPresets/capcut/CapcutSamples";
 import { DuoEdit, type DuoPlan } from "./styles/duoWord/DuoEdit";
 import { DaoPhoEdit, type DaoPhoPlan } from "./styles/daoPho/DaoPhoEdit";
 import { DaoPhoThumb } from "./styles/daoPho/DaoPhoThumb";
+import { SoLonEdit, type SoLonPlan } from "./styles/soLon/SoLonEdit";
 import { CapcutEdit, ccPlanDurationMs, type CcEditPlan } from "./styles/textPresets/capcut/CapcutEdit";
 import { HongDangEdit, hdPlanDurationMs, type HdPlan } from "./styles/hongDang/HongDangEdit";
 import { EMPTY_PLAN, planDurationMs, type EditPlan } from "./compositions/plan";
@@ -20,6 +21,16 @@ export const RemotionRoot: React.FC = () => {
     <>
       <Composition id="Demo" component={Demo} durationInFrames={450} fps={30} width={1080} height={1920} />
       <Composition id="Demo60" component={Demo} durationInFrames={900} fps={60} width={1080} height={1920} />
+      <Composition
+        id="SoLonEdit"
+        component={SoLonEdit}
+        durationInFrames={60}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ plan: { source: "demo/bg.mp4", fps: 30, durationMs: 2000, cues: [] } as SoLonPlan }}
+        calculateMetadata={({ props }) => ({ fps: props.plan.fps, durationInFrames: Math.max(1, Math.round((props.plan.durationMs / 1000) * props.plan.fps)) })}
+      />
       <Still id="DaoPhoThumb" component={DaoPhoThumb} width={1080} height={1920} defaultProps={{ bg: "demo/thumb.png", small: "", big: "", accent: "" }} />
       <Composition
         id="DaoPhoEdit"

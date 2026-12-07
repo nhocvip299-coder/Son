@@ -68,7 +68,8 @@ const Big: React.FC<{ c: Extract<SlCue, { type: "big" }> }> = ({ c }) => {
   const k = useIn(c.at, c.startMs, 12);
   const side = useIn(c.startMs, c.startMs, 8);
   const size = Math.min(c.size ?? 300, Math.floor(1080 / (c.text.length * 0.56)));
-  const sideStyle: React.CSSProperties = { position: "absolute", top: "-0.1em", fontWeight: 300, fontSize: 60, letterSpacing: 0, color: SL.greySide, opacity: side, textShadow: "0 0 12px rgba(255,255,255,.9), 0 0 3px rgba(255,255,255,.9)", ...PAD };
+  // cum xam dat DUOI hai goc tu khong lo (nguoi o gan may -> tu phai sat mep tren, khong con cho phia tren)
+  const sideStyle: React.CSSProperties = { position: "absolute", top: "100%", marginTop: -14, fontWeight: 300, fontSize: 60, letterSpacing: 0, color: SL.greySide, opacity: side, textShadow: "0 0 12px rgba(255,255,255,.9), 0 0 3px rgba(255,255,255,.9)", ...PAD };
   return (
     <div style={{ position: "absolute", left: 0, right: 0, top: c.y ?? 150, textAlign: "center", fontFamily: FONTS.body, whiteSpace: "nowrap" }}>
       {c.left ? <small style={{ ...sideStyle, left: 90, translate: `${(1 - side) * -30}px 0` }}>{c.left}</small> : null}

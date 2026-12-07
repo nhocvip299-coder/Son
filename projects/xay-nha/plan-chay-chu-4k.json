@@ -15,7 +15,8 @@
     "text": "Nhà phố",
     "left": "định mua",
     "right": "OCP 2?",
-    "y": 60
+    "y": -20,
+    "size": 240
    },
    {
     "type": "card",
@@ -238,7 +239,8 @@
     "text": "Vị trí",
     "left": "điều 1",
     "right": "",
-    "y": 60
+    "y": -20,
+    "size": 240
    },
    {
     "type": "card",
@@ -362,7 +364,8 @@
     "text": "Công năng",
     "left": "điều 2",
     "right": "",
-    "y": 60
+    "y": -20,
+    "size": 240
    },
    {
     "type": "chips",
@@ -506,7 +509,8 @@
     "text": "Pháp lý",
     "left": "điều 3",
     "right": "",
-    "y": 60
+    "y": -20,
+    "size": 240
    },
    {
     "type": "card",
@@ -592,7 +596,8 @@
     "text": "Dòng tiền",
     "left": "điều 4",
     "right": "giá và",
-    "y": 60
+    "y": -20,
+    "size": 240
    },
    {
     "type": "card",
@@ -676,7 +681,8 @@
     "text": "Thanh khoản",
     "left": "điều cuối",
     "right": "",
-    "y": 60
+    "y": -20,
+    "size": 240
    },
    {
     "type": "card",

@@ -16,7 +16,7 @@ const W = (a, b, v = [], keepPunct = false) => words.slice(a, b + 1).map((w, k) 
 const OV = 200; // chong nhau -> chuyen mem
 const card = (s, e, sm, bg, v, endMs) => ({ type: "card", startMs: T(s) - 80, endMs: endMs ?? T(e + 1) + OV, small: W(...sm), big: W(bg[0], bg[1], v, true) });
 // tu khong lo giu suot muc (lam tieu de muc) toi luc chuyen y tiep theo
-const big = (word, text, left, right, endIdx) => ({ type: "big", startMs: T(word) - 300, endMs: T(endIdx) + OV, at: T(word), text, left, right, y: 60 });
+const big = (word, text, left, right, endIdx) => ({ type: "big", startMs: T(word) - 300, endMs: T(endIdx) + OV, at: T(word), text, left, right, y: -20, size: 240 });
 const px = (i) => ({ type: "pixels", startMs: T(i) - 250, endMs: T(i) + 500, at: T(i) - 250 });
 
 const cues = [

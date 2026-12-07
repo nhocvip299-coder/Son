@@ -29,3 +29,8 @@ Nguồn học: video xem trước + thông số công khai (`catalog.json`) củ
 - Áo trắng: lớp đen mờ sau `duo` đủ tách chữ; chữ chạy từng chữ cần viền đen (`wordsOutline`).
 - `red` không đặt trùng nhãn góc: dùng `y: 210` khi có `topic`.
 - Không có cảnh trám thì bỏ phần b-roll của mẫu gốc; có ảnh/clip thì chèn kèm màn nhòe trắng.
+
+## Ảnh bìa TikTok
+- Still `DaoPhoThumb` (`src/styles/daoPho/DaoPhoThumb.tsx`), props ví dụ `projects/ocean-park-2/thumb.json`; nền = khung hình 4K đẹp nhất (mỉm cười, thấy biển dự án).
+- Không để chữ che mặt: dòng nhỏ trên đầu (y≈230), tiêu đề chính ngang ngực có lớp đen mờ (y≈1060), viên xanh dưới. Kiểm thử cắt 3:4 ở giữa (lưới kênh TikTok).
+- Xuất: `npx remotion still src/index.ts DaoPhoThumb out/<du-an>/thumbnail.png --props=<thumb.json> --scale=2`.

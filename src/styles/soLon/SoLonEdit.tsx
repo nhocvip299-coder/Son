@@ -17,6 +17,7 @@ import { FONTS } from "../../lib/fonts";
 import { useFrame30, type SfxCue, type SfxName } from "../../lib/theme";
 import { SfxTrack } from "../../compositions/shared";
 import { WordByWord, type WbwWord } from "../textPresets/capcut/WordByWord";
+import { BrollLayer, MatteGate, type SlBroll } from "./SoLonBroll";
 
 export const SL = {
   teal: "#19C2B8", // [XM] chu khong lo
@@ -212,6 +213,7 @@ export type SoLonPlan = {
   segments?: Array<{ srcStartMs: number; srcEndMs: number; zoom?: number }>; // cat bo khoang lang/hong (mac dinh: ca video)
   grade?: boolean; // mau theo mau: sang 1.02, tuong phan 1.06, bao hoa 1.04, vignette .15 [XM]
   cues: SlCue[]; // moc thoi gian theo TIMELINE DAU RA
+  broll?: SlBroll[]; // canh tram thay hinh (giong giu nguyen)
   words?: WbwWord[];
   wordsY?: number;
   accentRe?: string;
@@ -274,8 +276,9 @@ export const SoLonEdit: React.FC<{ plan: SoLonPlan }> = ({ plan }) => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <Layer src={plan.source} />
+      {plan.broll ? <BrollLayer items={plan.broll} /> : null}
       <AbsoluteFill>{plan.cues.map((c, i) => (BEHIND.includes(c.type) ? renderCue(c, i) : null))}</AbsoluteFill>
-      {plan.matte ? <Layer src={plan.matte} matte /> : null}
+      {plan.matte ? <MatteGate items={plan.broll ?? []}><Layer src={plan.matte} matte /></MatteGate> : null}
       {plan.grade === false ? null : <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.15) 100%)" }} />}
       <AbsoluteFill>{plan.cues.map((c, i) => (BEHIND.includes(c.type) ? null : renderCue(c, i)))}</AbsoluteFill>
       {plan.words ? <WordByWord words={plan.words} y={plan.wordsY} accentRe={plan.accentRe} outline={plan.wordsOutline ?? 10} /> : null}

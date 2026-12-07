@@ -4,6 +4,465 @@
   "matte": "inputs/v3/person.webm",
   "fps": 60,
   "durationMs": 136600,
+  "broll": [
+   {
+    "kind": "video",
+    "src": "inputs/hh/flycam.mp4",
+    "startMs": 13160,
+    "endMs": 15080,
+    "srcStartMs": 300,
+    "note": "A7 logo Happy Home Pho Hien",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.06
+    },
+    "fit": "band",
+    "bandY": 880
+   },
+   {
+    "kind": "scene",
+    "scene": "voucher",
+    "startMs": 15080,
+    "endMs": 26700,
+    "cues": {
+     "stamp": 24920
+    },
+    "note": "S1 voucher 30%"
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/TMB_ThinhVuong.jpg",
+    "startMs": 26700,
+    "endMs": 30700,
+    "from": {
+     "x": 0.62,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.66,
+     "y": 0.32,
+     "s": 1.57
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A10 mat bang Thinh Vuong"
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/V1_PCTT.jpg",
+    "startMs": 30700,
+    "endMs": 34300,
+    "from": {
+     "x": 0.3,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.62,
+     "y": 0.32,
+     "s": 1.28
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A8 V1 tong the"
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/flycam.mp4",
+    "startMs": 34300,
+    "endMs": 38280,
+    "srcStartMs": 29000,
+    "note": "A7 cong truong",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.08
+    }
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/flycam.mp4",
+    "startMs": 38280,
+    "endMs": 41400,
+    "srcStartMs": 23800,
+    "note": "A7 nha dieu hanh",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.06
+    }
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/phohien-band.mp4",
+    "fit": "band",
+    "bandY": 880,
+    "startMs": 41400,
+    "endMs": 43600,
+    "srcStartMs": 300,
+    "note": "A5 tieu de Pho Hien",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.06
+    }
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/phohien-band.mp4",
+    "fit": "band",
+    "bandY": 880,
+    "startMs": 43600,
+    "endMs": 44840,
+    "srcStartMs": 4000,
+    "note": "A5 song nuoc",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.06
+    }
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/phohien-band.mp4",
+    "fit": "band",
+    "bandY": 880,
+    "startMs": 44840,
+    "endMs": 47420,
+    "srcStartMs": 8000,
+    "note": "A5 thuong cang",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.06
+    }
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/phohien-band.mp4",
+    "fit": "band",
+    "bandY": 880,
+    "startMs": 47420,
+    "endMs": 49500,
+    "srcStartMs": 32000,
+    "note": "A5 pho den long",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.06
+    }
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/phohien-band.mp4",
+    "fit": "band",
+    "bandY": 880,
+    "startMs": 49500,
+    "endMs": 51060,
+    "srcStartMs": 34500,
+    "note": "A5 pho dem",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.06
+    }
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/V2_PCTT.jpg",
+    "startMs": 51060,
+    "endMs": 54040,
+    "from": {
+     "x": 0.2,
+     "y": 0.3,
+     "s": 1.27
+    },
+    "to": {
+     "x": 0.48,
+     "y": 0.32,
+     "s": 1.32
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A8 V2 day pho"
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/V1_PCTT.jpg",
+    "startMs": 54040,
+    "endMs": 62540,
+    "from": {
+     "x": 0.5,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.42,
+     "y": 0.32,
+     "s": 1.72
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A8 V1 zoom vao lien ke"
+   },
+   {
+    "kind": "scene",
+    "scene": "house",
+    "startMs": 69800,
+    "endMs": 76920,
+    "cues": {
+     "shopLight": 71220,
+     "shop": 71500,
+     "office": 72120,
+     "rent": 73020,
+     "live": 74720
+    },
+    "note": "S2 nha 4 tang"
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/flycam.mp4",
+    "startMs": 80660,
+    "endMs": 88000,
+    "srcStartMs": 6500,
+    "note": "A7 duong ket noi",
+    "from": {
+     "x": 0.45,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.55,
+     "y": 0.5,
+     "s": 1.05
+    }
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/flycam.mp4",
+    "startMs": 88000,
+    "endMs": 91060,
+    "srcStartMs": 61000,
+    "note": "A7 ha tang (tam cho G13)",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.06
+    }
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/flycam.mp4",
+    "startMs": 91060,
+    "endMs": 96780,
+    "srcStartMs": 72000,
+    "note": "A7 khu dat trong nut giao",
+    "from": {
+     "x": 0.4,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.6,
+     "y": 0.5,
+     "s": 1.05
+    }
+   },
+   {
+    "kind": "video",
+    "src": "inputs/hh/flycam.mp4",
+    "startMs": 107880,
+    "endMs": 112880,
+    "srcStartMs": 33000,
+    "note": "A7 toa NOXH dang len",
+    "from": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.08
+    }
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/PC_2.jpg",
+    "startMs": 119240,
+    "endMs": 121460,
+    "from": {
+     "x": 0.5,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.55,
+     "y": 0.32,
+     "s": 1.3
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A9 tong quan tien ich"
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/PC_1.jpg",
+    "startMs": 121460,
+    "endMs": 122300,
+    "from": {
+     "x": 0.4,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.32,
+     "s": 1.3
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A9 truong hoc/benh vien"
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/PC_KID.jpg",
+    "startMs": 122300,
+    "endMs": 123180,
+    "from": {
+     "x": 0.5,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.55,
+     "y": 0.32,
+     "s": 1.3
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A9 san choi"
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/PC_4.jpg",
+    "startMs": 123180,
+    "endMs": 123680,
+    "from": {
+     "x": 0.5,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.45,
+     "y": 0.32,
+     "s": 1.3
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A9 canh quan"
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/PC_SAN_TT.jpg",
+    "startMs": 123680,
+    "endMs": 124540,
+    "from": {
+     "x": 0.65,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.7,
+     "y": 0.32,
+     "s": 1.34
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A9 san pickleball"
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/PC_BBQ.jpg",
+    "startMs": 124540,
+    "endMs": 125700,
+    "from": {
+     "x": 0.4,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.5,
+     "y": 0.32,
+     "s": 1.3
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A9 BBQ"
+   },
+   {
+    "kind": "scene",
+    "scene": "voucher",
+    "startMs": 125700,
+    "endMs": 129640,
+    "note": "S1 voucher nhac lai"
+   },
+   {
+    "kind": "image",
+    "src": "inputs/hh/img/V2_PCTT.jpg",
+    "startMs": 129640,
+    "endMs": 133920,
+    "from": {
+     "x": 0.55,
+     "y": 0.3,
+     "s": 1.22
+    },
+    "to": {
+     "x": 0.75,
+     "y": 0.32,
+     "s": 1.34
+    },
+    "caption": "Hình ảnh minh họa",
+    "note": "A8 V2 lien ke"
+   }
+  ],
   "sfx": true,
   "sfxSound": "mouse",
   "sfxVolume": 0.3,
@@ -391,7 +850,7 @@
     "startMs": 19880,
     "endMs": 26900,
     "x": 60,
-    "y": 780,
+    "y": 960,
     "items": [
      {
       "t": "Thanh toán tới 30%",
@@ -1121,30 +1580,6 @@
     "y": 1400
    },
    {
-    "type": "chips",
-    "startMs": 71300,
-    "endMs": 74360,
-    "x": 60,
-    "y": 780,
-    "items": [
-     {
-      "t": "Cửa hàng",
-      "at": 71500,
-      "icon": "home"
-     },
-     {
-      "t": "Văn phòng",
-      "at": 72120,
-      "icon": "chart"
-     },
-     {
-      "t": "Cho thuê mặt bằng",
-      "at": 73020,
-      "icon": "key"
-     }
-    ]
-   },
-   {
     "type": "card",
     "startMs": 74080,
     "endMs": 77120,
@@ -1490,10 +1925,10 @@
     "type": "big",
     "startMs": 93320,
     "endMs": 96980,
-    "at": 95360,
-    "text": "An ninh",
-    "left": "học viện",
-    "right": "2 phân khu",
+    "at": 94220,
+    "text": "2 học viện",
+    "left": "Bộ Công an",
+    "right": "dự kiến 2/2027",
     "y": -20,
     "size": 240
    },
@@ -1553,8 +1988,8 @@
     "type": "report",
     "startMs": 93540,
     "endMs": 96980,
-    "label": "2 phân khu sắp xây",
-    "title": "Học viện An ninh",
+    "label": "2 học viện Bộ Công an",
+    "title": "Dự kiến khởi công 2/2027",
     "at": 94220,
     "x": 600,
     "y": 700,
@@ -2076,7 +2511,7 @@
    {
     "type": "big",
     "startMs": 129340,
-    "endMs": 136600,
+    "endMs": 134120,
     "at": 132100,
     "text": "4,5–10 tỷ",
     "left": "liền kề",
@@ -2195,7 +2630,7 @@
     "endMs": 136600,
     "text": "liên hệ em Sơn",
     "at": 134300,
-    "y": 1470
+    "y": 230
    }
   ]
  }

@@ -29,3 +29,8 @@ Nguồn học: video xem trước + thông số công khai (`catalog.json`) củ
 - `number` đặt bên phải đầu (x≈690); `hand`/`report` đặt dưới thẻ (y≈1240–1440), không đè mặt.
 - Người dùng không thích tiếng "xoẹt" (swish/whoosh): dùng `sfxSound: "mouse"` (click chuột) cho mọi hiệu ứng, `sfxVolume≈0.3`.
 - SFX mặc định theo loại (đo >5 kHz): big/card `swish`, number `hud`, hand/footer `sparkle`, chips `blip8`, report `paper`. Tắt bằng `sfx:false` nếu người dùng không muốn âm.
+
+## Ảnh bìa TikTok/FB
+- Still `SoLonThumb` (`src/styles/soLon/SoLonThumb.tsx`), props ví dụ `projects/xay-nha/thumb.json`: số xanh ngọc 620px bên trái đầu + chữ dọc đứng (upright) bên phải đầu, cả hai SAU người; thẻ trắng ở ngực (y 1060); chữ viết tay tên dự án (y 1400).
+- Nền: `ffmpeg -ss <t> -i src4k.mp4 -frames:v 1 thumb-bg.png`; người: lấy alpha từ `person.webm` (giải mã `-c:v libvpx-vp9`, scale 2160x3840) rồi `alphamerge` với nền 4K → `thumb-person.png`. Chọn khung mỉm cười, ngậm miệng.
+- Xuất `npx remotion still src/index.ts SoLonThumb out/<du-an>/thumbnail.png --props=<thumb.json> --scale=2`; kiểm cắt 3:4 ở giữa.

@@ -21,7 +21,7 @@ Nguồn học: video xem trước + thông số công khai (`catalog.json`) củ
 
 ## Cách dùng
 - Code: `src/styles/soLon/SoLonEdit.tsx` (composition `SoLonEdit`, plan `SoLonPlan`, cue `SlCue`, icon: home/key/money/map/check/chart/tree/pin).
-- Ví dụ plan đầy đủ (video "5 điều khi mua nhà phố"): `projects/xay-nha/build-plan.mjs` — `big()` giữ suốt mục làm tiêu đề, `px()` chuyển mục, `card()` neo chỉ số từ; tạo luôn bản 4K (`*-4k.json`, render `--scale=2`).
+- Ví dụ plan đầy đủ (video "5 điều khi mua nhà phố"): `projects/xay-nha/build-plan.mjs` — `big()` giữ suốt mục làm tiêu đề, `px()` chuyển mục, `card()` neo chỉ số từ; tạo luôn bản 4K (`*-4k.json`, render `--scale=2 --concurrency=2 --offthreadvideo-cache-size-in-bytes=1500000000` — để mặc định compositor bị SIGKILL vì hết RAM).
 - Quy trình: proxy + nguồn 4K (delogo ✦ nếu video AI) → transcribe (đường dẫn tuyệt đối) → **căn mốc DTW** (`whisper-cli -dtw large.v3.turbo -ojf` → `scripts/pipeline/dtw_words.py`) → sửa ASR → tách người `scripts/style/person_matte.py --fps <fps>` → plan → still → render 60fps → `master-audio` → `qc` → đo SFX. Luôn xuất thêm bản chạy chữ.
 
 ## Lưu ý bố cục (rút ra khi dựng)

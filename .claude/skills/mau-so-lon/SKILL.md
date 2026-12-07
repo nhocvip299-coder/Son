@@ -27,4 +27,5 @@ Nguồn học: video xem trước + thông số công khai (`catalog.json`) củ
 ## Lưu ý bố cục (rút ra khi dựng)
 - Người đứng gần máy (đầu y≈180–330): đặt `big` sát mép trên (`y:-20`, `size:240`), cụm xám chuyển xuống dưới hai góc; nếu không đầu che mất từ ngắn ("Vị trí").
 - `number` đặt bên phải đầu (x≈690); `hand`/`report` đặt dưới thẻ (y≈1240–1440), không đè mặt.
-- SFX theo loại (đo >5 kHz): big/card `swish`, number `hud`, hand/footer `sparkle`, chips `blip8`, report `paper`. Tắt bằng `sfx:false` nếu người dùng không muốn âm.
+- Người dùng không thích tiếng "xoẹt" (swish/whoosh): dùng `sfxSound: "mouse"` (click chuột) cho mọi hiệu ứng, `sfxVolume≈0.3`.
+- SFX mặc định theo loại (đo >5 kHz): big/card `swish`, number `hud`, hand/footer `sparkle`, chips `blip8`, report `paper`. Tắt bằng `sfx:false` nếu người dùng không muốn âm.

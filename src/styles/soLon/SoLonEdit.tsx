@@ -218,15 +218,16 @@ export type SoLonPlan = {
   wordsOutline?: number;
   sfx?: boolean;
   sfxVolume?: number;
+  sfxSound?: SfxName; // 1 am cho moi hieu ung (vd "mouse" = click chuot) — thay bang SFX_BY_TYPE
 };
 
 const BEHIND: SlCue["type"][] = ["big", "number"];
 // SFX giau cao tan (do >5 kHz): swish -22, sparkle -22, hud -23, paper -20, blip8 -15 dB
 const SFX_BY_TYPE: Record<SlCue["type"], SfxName> = { big: "swish", number: "hud", card: "swish", hand: "sparkle", chips: "blip8", report: "paper", pixels: "swish", footer: "sparkle" };
 
-const cueSfx = (c: SlCue): Array<{ ms: number; sfx: SfxName }> => {
+const cueSfx = (c: SlCue, all?: SfxName): Array<{ ms: number; sfx: SfxName }> => {
   if (c.sfx === "none") return [];
-  const s = (c.sfx as SfxName) ?? SFX_BY_TYPE[c.type];
+  const s = (c.sfx as SfxName) ?? all ?? SFX_BY_TYPE[c.type];
   if (c.type === "chips") return c.items.map((it) => ({ ms: it.at, sfx: s }));
   if (c.type === "card") return [{ ms: (c.big.find((w) => w.v) ?? c.big[0]).at, sfx: s }];
   return [{ ms: (c as { at: number }).at, sfx: s }];
@@ -268,7 +269,7 @@ export const SoLonEdit: React.FC<{ plan: SoLonPlan }> = ({ plan }) => {
       </Sequence>
     );
   };
-  const sfx: SfxCue[] = plan.cues.flatMap(cueSfx).map((x) => ({ frame: toF(x.ms) + Math.round(fps * 0.02), sfx: x.sfx, volume: plan.sfxVolume ?? 0.6 }));
+  const sfx: SfxCue[] = plan.cues.flatMap((c) => cueSfx(c, plan.sfxSound)).map((x) => ({ frame: toF(x.ms) + Math.round(fps * 0.02), sfx: x.sfx, volume: plan.sfxVolume ?? 0.6 }));
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>

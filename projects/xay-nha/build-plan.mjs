@@ -72,7 +72,8 @@ const plan = {
   fps: 60,
   durationMs: END,
   sfx: true,
-  sfxVolume: 0.6,
+  sfxSound: "mouse", // nguoi dung: khong thich tieng xoet, dung click chuot, nho hon
+  sfxVolume: 0.3,
   cues,
 };
 const wbw = words.map((w) => ({ ...w, text: clean(w.text) }));

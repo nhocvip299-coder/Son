@@ -29,6 +29,10 @@ import "@fontsource/noto-serif/500.css";
 import "@fontsource/playfair-display/500.css";
 import "@fontsource/public-sans/300-italic.css";
 import "@fontsource/montserrat/800-italic.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/inter/700.css";
+import "@fontsource/inter/800.css";
 
 export const FONTS = {
   body: "'Be Vietnam Pro'",
@@ -43,6 +47,7 @@ export const FONTS = {
   elegant: "'Great Vibes'",
   times: "'Noto Serif'",
   grotesk: "'Public Sans'",
+  inter: "'Inter'",
 } as const;
 
 export type FontKey = keyof typeof FONTS;
@@ -71,6 +76,10 @@ const SPECS: Array<[number, string, string?]> = [
   [500, "Noto Serif"],
   [500, "Playfair Display"],
   [300, "Public Sans", "italic"],
+  [500, "Inter"],
+  [600, "Inter"],
+  [700, "Inter"],
+  [800, "Inter"],
 ];
 // Chuoi mau phu ca 3 subset (latin, latin-ext, vietnamese) de trinh duyet tai du file
 const SAMPLE = "AaBb09 ĂăÂâĐđÊêÔôƠơƯư ẠạẢảẤấẦầẨẩẪẫẬậẮắẰằẲẳẴẵẶặ ỆệỐốỒồỔổỖỗỘộỚớỜờỞởỠỡỢợỨứỪừỬửỮữỰựỲỳỴỵỶỷỸỹ ŁłŚś₫";

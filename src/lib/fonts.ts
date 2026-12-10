@@ -29,6 +29,8 @@ import "@fontsource/noto-serif/500.css";
 import "@fontsource/playfair-display/500.css";
 import "@fontsource/public-sans/300-italic.css";
 import "@fontsource/montserrat/800-italic.css";
+import "@fontsource/playfair-display/600.css";
+import "@fontsource/playfair-display/600-italic.css";
 import "@fontsource/inter/500.css";
 import "@fontsource/inter/600.css";
 import "@fontsource/inter/700.css";
@@ -76,6 +78,8 @@ const SPECS: Array<[number, string, string?]> = [
   [500, "Noto Serif"],
   [500, "Playfair Display"],
   [300, "Public Sans", "italic"],
+  [600, "Playfair Display"],
+  [600, "Playfair Display", "italic"],
   [500, "Inter"],
   [600, "Inter"],
   [700, "Inter"],

@@ -61,7 +61,7 @@ const Sau: React.FC<{ c: Extract<VdCue, { type: "sau" }>; dur30: number }> = ({ 
   const f = useFrame30();
   const k = useIn(c.at, c.startMs, 14);
   const out = interpolate(f, [dur30 - 9, dur30], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) });
-  const size = Math.min(c.size ?? 330, Math.floor(1040 / (c.text.length * 0.5)));
+  const size = Math.min(c.size ?? 330, Math.floor(980 / (c.text.length * 0.6)));
   const shine = interpolate(f, [msTo30(c.at - c.startMs) + 6, msTo30(c.at - c.startMs) + 30], [-30, 130], clamp);
   return (
     <div style={{ position: "absolute", left: 0, right: 0, top: c.y ?? 90, textAlign: "center", overflow: "hidden", paddingTop: 20, paddingBottom: 30 }}>

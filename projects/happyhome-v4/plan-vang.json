@@ -1,6 +1,7 @@
 {
  "plan": {
   "source": "inputs/v4/hq1080.mp4",
+  "matte": "inputs/v4/person.webm",
   "fps": 60,
   "durationMs": 77070,
   "broll": [
@@ -627,8 +628,7 @@
     "startMs": 34640,
     "endMs": 42630,
     "text": "Nhu cầu",
-    "at": 37260,
-    "y": 60
+    "at": 37260
    },
    {
     "type": "ds",
@@ -1096,8 +1096,7 @@
     "startMs": 65610,
     "endMs": 70460,
     "text": "Tầng 1",
-    "at": 67100,
-    "y": 60
+    "at": 67100
    },
    {
     "type": "ds",
@@ -1225,9 +1224,7 @@
      {
       "t": "chị",
       "at": 74580
-     }
-    ],
-    "big": [
+     },
      {
       "t": "tính",
       "at": 74780
@@ -1239,7 +1236,9 @@
      {
       "t": "án",
       "at": 75220
-     },
+     }
+    ],
+    "big": [
      {
       "t": "dòng",
       "at": 75420,

@@ -64,7 +64,7 @@ const Sau: React.FC<{ c: Extract<VdCue, { type: "sau" }>; dur30: number }> = ({ 
   const size = Math.min(c.size ?? 330, Math.floor(980 / (c.text.length * 0.6)));
   const shine = interpolate(f, [msTo30(c.at - c.startMs) + 6, msTo30(c.at - c.startMs) + 30], [-30, 130], clamp);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: c.y ?? 90, textAlign: "center", overflow: "hidden", paddingTop: 20, paddingBottom: 30 }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top: c.y ?? 290, textAlign: "center", overflow: "hidden", paddingTop: 20, paddingBottom: 30 }}>
       <div style={{ position: "relative", display: "inline-block", fontFamily: SERIF, fontWeight: 700, fontSize: size, lineHeight: 1, whiteSpace: "nowrap", paddingTop: "0.1em", translate: `0 ${(1 - k) * 60 + out * -20}%`, opacity: Math.min(1, k * 1.8) * (1 - out), filter: `drop-shadow(0 0 40px rgba(232,184,74,.35))${out > 0.02 ? ` blur(${out * 12}px)` : ""}`, scale: 1.08 - 0.08 * k }}>
         <span style={goldText}>{c.text}</span>
         <span style={{ position: "absolute", inset: 0, paddingTop: "0.1em", background: `linear-gradient(100deg, transparent ${shine - 18}%, rgba(255,255,255,.85) ${shine}%, transparent ${shine + 18}%)`, WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>{c.text}</span>

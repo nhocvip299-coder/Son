@@ -43,7 +43,7 @@ const cues = [
   duong(2, "Điều thứ 2", T(108), T(100) - 100, T(115) - 60),
   pd([115, 120], [121, 126], [121, 122], T(115) - 60, T(127) - 60, 1100),
   pd([127, 132], [133, 135], [134, 135], T(127) - 60, T(136) - 100, 1100),
-  sau("Nhu cầu", T(146), T(136) - 200, T(164) - 150, 60),
+  sau("Nhu cầu", T(146), T(136) - 200, T(164) - 150),
   { type: "ds", startMs: T(146) - 80, endMs: T(164) - 150, title: "Nhu cầu mỗi ngày của cư dân", y: 1000, rows: [
     { t: "Ăn sáng", at: T(149) }, { t: "Mua sắm", at: T(151) }, { t: "Cho con đi học", at: T(154) }, { t: "Cắt tóc", at: T(158) },
   ] },
@@ -59,7 +59,7 @@ const cues = [
   { type: "vong", startMs: T(231) - 60, endMs: T(239) - 80, label: "Đã bán", num: "200+", sub: "trên tổng 303 căn", pct: 66, at: T(235), y: 1060 },
   sau("Sổ đỏ", T(249), T(239) - 150, T(253) - 80),
   pd([239, 244], [245, 252], [249, 250, 251, 252], T(239) - 80, T(253) - 80),
-  sau("Tầng 1", T(261), T(253) - 150, T(272) - 80, 60),
+  sau("Tầng 1", T(261), T(253) - 150, T(272) - 80),
   { type: "ds", startMs: T(253) - 80, endMs: T(272) - 80, title: "Tầng 1 linh hoạt", y: 1000, rows: [
     { t: "Tự kinh doanh", at: T(257) }, { t: "Cho thuê tầng 1", at: T(264) }, { t: "Ở các tầng trên", at: T(269) },
   ] },

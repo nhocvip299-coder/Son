@@ -14,7 +14,7 @@ Người dùng điều khiển từ iPhone/iPad bằng tiếng Việt. Trả l�
 1. Tải video (Drive: `drive.usercontent.google.com/download?id=...&confirm=t`), tạo proxy H.264 1080x1920 (HEVC không giải mã được trong Chromium).
 2. `analyze` + `transcribe` (whisper.cpp large-v3-turbo, đường dẫn tuyệt đối) → sửa lỗi tên riêng bằng `projects/<du-an>/asr-fixes.json`.
 3. Kịch bản neo theo chỉ số từ → plan → preview stills → render 60fps → `master-audio` (-14 LUFS) → `qc`.
-4. Skills: `reference-video-edit-thinking` (phong cách + tư duy editor video mẫu — MẶC ĐỊNH cho video kiểu chia sẻ kiến thức/BĐS), `mau-hong-dang` (phong cách), `text-presets-bds` (40 preset CapCut từ dữ liệu thật).
+4. Skills: `mau-son-bds` (phong cách đã chốt Happy Home / Kinh Đô — MẶC ĐỊNH cho video BĐS của em Sơn; gói zip: `scripts/mau-son/pack.sh`), `reference-video-edit-thinking` (phong cách + tư duy editor video mẫu — MẶC ĐỊNH cho video kiểu chia sẻ kiến thức/BĐS), `mau-hong-dang` (phong cách), `text-presets-bds` (40 preset CapCut từ dữ liệu thật).
 
 ## Sở thích đã chốt (video Happy Home, 11/2026)
 - Font: chữ trắng **Phudu** (đổi 12/2026, trước là Nexa/Kasepi), chữ nhấn Phudu. Không Poppins/Anton/Netto (lỗi dấu).

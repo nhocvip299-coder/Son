@@ -257,6 +257,8 @@ export type VangDemPlan = {
   wordsOutline?: number;
   sfx?: boolean;
   sfxVolume?: number;
+  /** Bo SFX rieng tong hop (scripts/style/sfx_kit_vang.py): "a" = anh vang (co cao do), "b" = chat lieu (foley). Bo trong = bo pho thong cu. */
+  sfxKit?: "a" | "b";
 };
 
 const FULL: VdCue["type"][] = ["the", "duong"];
@@ -269,6 +271,25 @@ const cueSfx = (c: VdCue): Array<{ ms: number; sfx: SfxName }> => {
   if (c.type === "the") return [{ ms: c.startMs, sfx: "whoosh" as SfxName }, { ms: c.at, sfx: s }];
   if (c.type === "pd") return [{ ms: (c.big.find((w) => w.v) ?? c.big[0]).at, sfx: s }];
   return [{ ms: c.at, sfx: s }];
+};
+
+// Bo rieng: it am hon, co cao do theo Re truong, diem cham dat dung chu. pre = giay "dang len" truoc diem cham.
+type KitEv = { ms: number; name: string; vol: number; pre?: number; strong?: boolean };
+const KIT_PRE = 0.4;
+const kitEvents = (cues: VdCue[]): KitEv[] => {
+  const ev: KitEv[] = [];
+  let key = 0;
+  for (const c of cues) {
+    if (c.sfx === "none") continue;
+    if (c.type === "sau") ev.push({ ms: c.at, name: "word", vol: 0.55, strong: true });
+    else if (c.type === "the") ev.push({ ms: c.at, name: "card", vol: 0.75, pre: KIT_PRE, strong: true });
+    else if (c.type === "duong") ev.push({ ms: c.nodes[c.lit - 1].at, name: `node${c.lit}`, vol: 0.6, pre: KIT_PRE, strong: true });
+    else if (c.type === "vong") ev.push({ ms: c.at, name: "ring", vol: 0.55, strong: true });
+    else if (c.type === "ds") c.rows.forEach((r, i) => ev.push({ ms: r.at, name: `row${Math.min(4, i + 1)}`, vol: 0.5, strong: true }));
+    else if (c.type === "pd") ev.push({ ms: (c.big.find((w) => w.v) ?? c.big[0]).at, name: `key${(key++ % 3) + 1}`, vol: 0.32 });
+  }
+  // chu dong khong chen len am chinh trong 0.6s quanh no
+  return ev.filter((e) => e.strong || !ev.some((o) => o.strong && Math.abs(o.ms - e.ms) < 600));
 };
 
 export const VangDemEdit: React.FC<{ plan: VangDemPlan }> = ({ plan }) => {
@@ -286,7 +307,9 @@ export const VangDemEdit: React.FC<{ plan: VangDemPlan }> = ({ plan }) => {
       </Sequence>
     );
   };
-  const sfx: SfxCue[] = plan.cues.flatMap(cueSfx).map((x) => ({ frame: toF(x.ms) + Math.round(fps * 0.02), sfx: x.sfx, volume: plan.sfxVolume ?? 0.6 }));
+  const sfx: SfxCue[] = plan.sfxKit
+    ? kitEvents(plan.cues).map((e) => ({ frame: toF(e.ms - (e.pre ?? 0) * 1000), sfx: `vd-${plan.sfxKit}-${e.name}` as SfxName, volume: e.vol * ((plan.sfxVolume ?? 0.6) / 0.6) }))
+    : plan.cues.flatMap(cueSfx).map((x) => ({ frame: toF(x.ms) + Math.round(fps * 0.02), sfx: x.sfx, volume: plan.sfxVolume ?? 0.6 }));
   const Vid: React.FC<{ src: string; matte?: boolean }> = ({ src, matte }) => (
     <AbsoluteFill style={{ filter }}>
       <OffthreadVideo src={staticFile(src)} transparent={matte} muted={matte} style={{ width: "100%", height: "100%", objectFit: "cover" }} />

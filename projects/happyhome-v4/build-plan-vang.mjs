@@ -38,9 +38,9 @@ const cues = [
   pd([61, 66], [67, 70], [67, 68, 69, 70], T(61) - 60, T(71) - 80, 1100),
   pd([71, 77], [78, 85], [82], T(71) - 80, T(86) - 200),
   pd([86, 92], [93, 95], [93, 94, 95], T(86) - 80, T(96) - 30),
-  { type: "the", startMs: T(96) - 30, endMs: T(100) - 60, small: "lợi thế cực lớn về", smallAt: T(96) - 30, big: "Pháp lý", at: T(98) },
+  { type: "the", startMs: T(96) - 30, endMs: T(108) - 60, small: "lợi thế cực lớn về", smallAt: T(96) - 30, big: "Pháp lý", at: T(98) },
   // Dieu 2: 25 toa NOXH, 1 van cu dan
-  duong(2, "Điều thứ 2", T(108), T(100) - 100, T(115) - 60),
+  duong(2, "Điều thứ 2", T(110), T(108) - 60, T(115) - 60),
   pd([115, 120], [121, 126], [121, 122], T(115) - 60, T(127) - 60, 1100),
   pd([127, 132], [133, 135], [134, 135], T(127) - 60, T(136) - 100, 1100),
   sau("Nhu cầu", T(146), T(136) - 200, T(164) - 150),
@@ -79,7 +79,7 @@ const broll = [
 ];
 
 const matte = fs.existsSync("public/inputs/v4/person.webm") && process.env.NOMATTE !== "1" ? { matte: "inputs/v4/person.webm" } : {};
-const plan = { source: "inputs/v4/hq1080.mp4", ...matte, fps: 60, durationMs: END, broll, sfx: true, sfxVolume: 0.6, cues };
+const plan = { source: "inputs/v4/hq1080.mp4", ...matte, fps: 60, durationMs: END, broll, sfx: true, sfxVolume: 0.6, ...(process.env.SFXKIT ? { sfxKit: process.env.SFXKIT } : {}), cues };
 const wbw = words.filter((w) => w.text).map((w) => ({ ...w, text: clean(w.text) }));
 fs.writeFileSync(`${dir}/plan-vang.json`, JSON.stringify({ plan }, null, 1));
 fs.writeFileSync(`${dir}/plan-vang-chay-chu.json`, JSON.stringify({ plan: { ...plan, words: wbw, wordsY: 1690, accentRe: "^(25|303|200|1|vạn|Happy|Home|Phố|Hiến|Vinhomes|liền|kề|sổ|đỏ)$" } }, null, 1));

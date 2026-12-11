@@ -132,12 +132,12 @@ const FullIn: React.FC<{ dur30: number; children: React.ReactNode }> = ({ dur30,
 const The: React.FC<{ c: Extract<VdCue, { type: "the" }> }> = ({ c }) => {
   const ks = useIn(c.smallAt ?? c.startMs, c.startMs, 8);
   const k = useIn(c.at, c.startMs, 10, back);
-  const size = Math.min(c.size ?? 330, Math.floor(1000 / (c.big.length * 0.42)));
+  const size = Math.min(c.size ?? 330, Math.floor(660 / (c.big.length * 0.42)));
   return (
     <AbsoluteFill>
       <NightBg />
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", color: "#fff", textAlign: "center" }}>
-        <small style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 500, fontSize: 74, paddingTop: ".12em", opacity: ks, translate: `0 ${(1 - ks) * 20}px` }}>{c.small}</small>
+        <small style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 500, fontSize: 74, paddingTop: ".12em", marginBottom: 56, opacity: ks, translate: `0 ${(1 - ks) * 20}px` }}>{c.small}</small>
         <b style={{ fontFamily: `${FONTS.condensed}, sans-serif`, fontWeight: 700, fontSize: size, lineHeight: 1, textTransform: "uppercase", paddingTop: ".08em", whiteSpace: "nowrap", transform: `scaleY(1.25) scale(${0.7 + 0.3 * k})`, opacity: Math.min(1, k * 1.6), background: `linear-gradient(180deg,#fff 0%,${VD.goldLight} 100%)`, WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent", filter: "drop-shadow(0 0 30px rgba(240,207,122,.35))" }}>
           {c.big}
         </b>

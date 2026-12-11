@@ -331,6 +331,17 @@ def sparkle(dur=0.6):
     return y
 
 
+def pop(f0=480, ratio=2.7, dur=0.16):
+    # "pop" cuoi mau tham khao: nhat no + not vut len ~500->1300 Hz trong ~60 ms + tram ~70 Hz
+    n = int(SR * dur)
+    tt = np.arange(n) / SR
+    f = f0 * ratio ** np.clip(tt / 0.06, 0, 1)
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 38)
+    low = np.sin(2 * np.pi * 70 * tt) * np.exp(-tt * 30) * 0.8
+    clk = bp(rng.standard_normal(n), 800, 9000) * np.exp(-tt * 600) * 0.5
+    return tone + low + clk
+
+
 def kit_c():
     write("c-word", stereo_verb(place(PRE + 1.0, [(0.0, grains(PRE, 70, 1200, 9000, "up"), 0.55), (PRE - 0.12, short_whoosh(0.2, 150, 2500), 0.9),
                                                    (PRE, sub_drop(80, 45, 0.4), 0.7), (PRE, grains(0.35, 25, 2000, 8000, "down", 9), 0.3)]), 0.18))
@@ -340,8 +351,8 @@ def kit_c():
                                                    (PRE, key_enter(), 1.0), (PRE, sub_drop(75, 40, 0.6), 0.8), (PRE + 0.02, dreamy_whoosh(0.8), 0.45)]), 0.2))
     for i, n in enumerate(["D4", "F#4", "A4"], start=1):
         write(f"c-node{i}", stereo_verb(place(PRE + 1.2, [(0, dreamy_whoosh(PRE + 0.1), 0.7), (PRE, pluck(NOTE[n]), 0.9), (PRE, ui_tick(2000), 0.35)]), 0.22))
-    for i, f in enumerate([1400, 1550, 1700, 1900], start=1):
-        write(f"c-row{i}", stereo_verb(place(0.4, [(0, key_enter(0.18), 0.6), (0.004, ui_tick(f, 0.06), 0.5)]), 0.1))
+    for i, f0 in enumerate([440, 480, 520, 570], start=1):  # moi dong mot tieng pop, cao dan
+        write(f"c-row{i}", stereo_verb(place(0.5, [(0, pop(f0), 1.0)]), 0.08))
     write("c-ring", stereo_verb(place(1.2, [(k * 0.055, ui_tick(1700 + 120 * k, 0.05), 0.6) for k in range(5)] + [(0.3, sparkle(), 1.0)]), 0.25))
 
 

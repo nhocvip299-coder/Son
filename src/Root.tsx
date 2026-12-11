@@ -12,6 +12,7 @@ import { DuoEdit, type DuoPlan } from "./styles/duoWord/DuoEdit";
 import { DaoPhoEdit, type DaoPhoPlan } from "./styles/daoPho/DaoPhoEdit";
 import { DaoPhoThumb } from "./styles/daoPho/DaoPhoThumb";
 import { SoLonThumb } from "./styles/soLon/SoLonThumb";
+import { VangDemThumb } from "./styles/vangDem/VangDemThumb";
 import { SoLonEdit, type SoLonPlan } from "./styles/soLon/SoLonEdit";
 import { PhapLyEdit, type PhapLyPlan } from "./styles/phapLy/PhapLyEdit";
 import { VangDemEdit, type VangDemPlan } from "./styles/vangDem/VangDemEdit";
@@ -55,6 +56,7 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={({ props }) => ({ fps: props.plan.fps, durationInFrames: Math.max(1, Math.round((props.plan.durationMs / 1000) * props.plan.fps)) })}
       />
       <Still id="DaoPhoThumb" component={DaoPhoThumb} width={1080} height={1920} defaultProps={{ bg: "demo/thumb.png", small: "", big: "", accent: "" }} />
+      <Still id="VangDemThumb" component={VangDemThumb} width={1080} height={1920} defaultProps={{ bg: "demo/thumb.png", person: "demo/thumb.png", top: "", giant: "", small: "", big: "" }} />
       <Still id="SoLonThumb" component={SoLonThumb} width={1080} height={1920} defaultProps={{ bg: "demo/thumb.png", person: "demo/thumb.png", num: "5", side: "", small: "", big: "" }} />
       <Composition
         id="DaoPhoEdit"

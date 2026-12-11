@@ -485,7 +485,7 @@
    {
     "type": "the",
     "startMs": 24870,
-    "endMs": 25620,
+    "endMs": 26940,
     "small": "lợi thế cực lớn về",
     "smallAt": 24870,
     "big": "Pháp lý",
@@ -493,13 +493,13 @@
    },
    {
     "type": "duong",
-    "startMs": 25580,
+    "startMs": 26940,
     "endMs": 28960,
     "title": "3 lý do nên mua liền kề",
     "heading": "Điều thứ 2",
     "lit": 2,
     "prevLit": 1,
-    "at": 27000,
+    "at": 27540,
     "nodes": [
      {
       "t": "Vị trí",
@@ -507,7 +507,7 @@
      },
      {
       "t": "25 tòa NOXH",
-      "at": 27000
+      "at": 27540
      },
      {
       "t": "Chỉ 303 căn",

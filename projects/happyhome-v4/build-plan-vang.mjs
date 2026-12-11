@@ -79,7 +79,7 @@ const broll = [
 ];
 
 const matte = fs.existsSync("public/inputs/v4/person.webm") && process.env.NOMATTE !== "1" ? { matte: "inputs/v4/person.webm" } : {};
-const plan = { source: "inputs/v4/hq1080.mp4", ...matte, fps: 60, durationMs: END, broll, sfx: true, sfxVolume: 0.6, ...(process.env.SFXKIT ? { sfxKit: process.env.SFXKIT } : {}), cues };
+const plan = { source: "inputs/v4/hq1080.mp4", ...matte, fps: 60, durationMs: END, broll, sfx: true, sfxVolume: 0.6, ...(process.env.SFXKIT === "cu" ? {} : { sfxKit: process.env.SFXKIT || "c" }), cues };
 const wbw = words.filter((w) => w.text).map((w) => ({ ...w, text: clean(w.text) }));
 fs.writeFileSync(`${dir}/plan-vang.json`, JSON.stringify({ plan }, null, 1));
 fs.writeFileSync(`${dir}/plan-vang-chay-chu.json`, JSON.stringify({ plan: { ...plan, words: wbw, wordsY: 1690, accentRe: "^(25|303|200|1|vạn|Happy|Home|Phố|Hiến|Vinhomes|liền|kề|sổ|đỏ)$" } }, null, 1));

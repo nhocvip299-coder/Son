@@ -97,6 +97,7 @@
   ],
   "sfx": true,
   "sfxVolume": 0.6,
+  "sfxKit": "c",
   "cues": [
    {
     "type": "sau",

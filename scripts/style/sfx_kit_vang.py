@@ -247,6 +247,107 @@ def kit_b():
     write("b-ring", stereo_verb(arp, 0.25))
 
 
+# ---------- bo C: "UI cong nghe" (theo mau TikTok tham khao: glitch, granular, short/dreamy whoosh, Enter, tick, pluck) ----------
+def grains(dur, n_grains, lo, hi, shape="up", seed=3):
+    r = np.random.default_rng(seed)
+    n = int(SR * dur)
+    y = np.zeros(n)
+    for _ in range(n_grains):
+        u = r.random() ** (0.5 if shape == "up" else 2.0)  # mat do tang dan ve cuoi (up) hoac giam (down)
+        a = int(u * (n - SR * 0.02))
+        gl = int(SR * r.uniform(0.004, 0.014))
+        f = r.uniform(lo, hi)
+        tt = np.arange(gl) / SR
+        g = np.sin(2 * np.pi * f * tt) * np.hanning(gl) * r.uniform(0.3, 1.0)
+        y[a : a + gl] += g
+    return y
+
+
+def short_whoosh(dur=0.22, lo=200, hi=3000):
+    n = int(SR * dur)
+    x = bp(rng.standard_normal(n), lo, hi)
+    tt = np.arange(n) / n
+    return x * np.sin(np.pi * tt**0.7) ** 2
+
+
+def dreamy_whoosh(dur=0.7):
+    n = int(SR * dur)
+    x = bp(rng.standard_normal(n), 2500, 12000)
+    tt = np.arange(n) / n
+    sh = np.where(tt < 0.55, (tt / 0.55) ** 2, np.exp(-(tt - 0.55) * 9))
+    shimmer = sum(np.sin(2 * np.pi * f * np.arange(n) / SR) for f in (NOTE["D6"], NOTE["A5"] * 2)) * 0.04
+    return (x * 0.5 + shimmer) * sh
+
+
+def glitch(dur=0.16):
+    n = int(SR * dur)
+    y = np.zeros(n)
+    pos = 0
+    while pos < n:  # cac manh lap cat vun (stutter) + nhieu bitcrush
+        ln = int(SR * rng.uniform(0.008, 0.03))
+        seg = bp(rng.standard_normal(ln), 1500, 14000) if rng.random() < 0.6 else np.sign(np.sin(2 * np.pi * rng.uniform(180, 900) * np.arange(ln) / SR)) * 0.5
+        seg = np.round(seg * 6) / 6
+        y[pos : pos + ln] += seg[: n - pos] * rng.uniform(0.3, 1)
+        pos += ln + int(SR * rng.uniform(0, 0.01))
+    return y * 0.6
+
+
+def key_enter(dur=0.25):
+    n = int(SR * dur)
+    tt = np.arange(n) / SR
+    clk = bp(rng.standard_normal(n), 2500, 9000) * np.exp(-tt * 260)
+    clk2 = np.roll(bp(rng.standard_normal(n), 1800, 7000) * np.exp(-tt * 300), int(SR * 0.035)) * 0.6
+    body = np.sin(2 * np.pi * 140 * tt) * np.exp(-tt * 45) * 0.7 + np.sin(2 * np.pi * 70 * tt) * np.exp(-tt * 22) * 0.5
+    return clk + clk2 + body
+
+
+def ui_tick(f=1600, dur=0.08):
+    n = int(SR * dur)
+    tt = np.arange(n) / SR
+    chirp = np.sin(2 * np.pi * np.cumsum(f * (1 + 0.8 * np.exp(-tt * 120))) / SR) * np.exp(-tt * 70)
+    clk = bp(rng.standard_normal(n), 3000, 10000) * np.exp(-tt * 400) * 0.6
+    return chirp * 0.8 + clk
+
+
+def pluck(f, dur=0.9):
+    # Karplus-Strong (tieng "jug" gay day)
+    n = int(SR * dur)
+    p = int(SR / f)
+    buf = rng.uniform(-1, 1, p)
+    y = np.empty(n)
+    for i in range(n):
+        v = buf[i % p]
+        y[i] = v
+        buf[i % p] = 0.5 * (v + buf[(i + 1) % p]) * 0.996
+    return y * env(n, 0.001, 0.35)
+
+
+def sparkle(dur=0.6):
+    n = int(SR * dur)
+    tt = np.arange(n) / SR
+    y = np.zeros(n)
+    for k, f in enumerate([3150, 7700, 8400, 5300]):
+        y += np.sin(2 * np.pi * f * tt) * np.exp(-tt * (6 + 3 * k)) * (1 + 0.5 * np.sin(2 * np.pi * 22 * tt)) * 0.3
+    return y
+
+
+def kit_c():
+    write("c-word", stereo_verb(place(PRE + 1.0, [(0.0, grains(PRE, 70, 1200, 9000, "up"), 0.55), (PRE - 0.12, short_whoosh(0.2, 150, 2500), 0.9),
+                                                   (PRE, sub_drop(80, 45, 0.4), 0.7), (PRE, grains(0.35, 25, 2000, 8000, "down", 9), 0.3)]), 0.18))
+    for i, f in enumerate([1500, 1800, 2200], start=1):
+        write(f"c-key{i}", stereo_verb(place(0.4, [(0, ui_tick(f), 1.0)]), 0.12))
+    write("c-card", stereo_verb(place(PRE + 1.2, [(PRE - 0.18, glitch(0.16), 0.8), (PRE - 0.05, short_whoosh(0.12, 400, 6000), 0.5),
+                                                   (PRE, key_enter(), 1.0), (PRE, sub_drop(75, 40, 0.6), 0.8), (PRE + 0.02, dreamy_whoosh(0.8), 0.45)]), 0.2))
+    for i, n in enumerate(["D4", "F#4", "A4"], start=1):
+        write(f"c-node{i}", stereo_verb(place(PRE + 1.2, [(0, dreamy_whoosh(PRE + 0.1), 0.7), (PRE, pluck(NOTE[n]), 0.9), (PRE, ui_tick(2000), 0.35)]), 0.22))
+    for i, f in enumerate([1400, 1550, 1700, 1900], start=1):
+        write(f"c-row{i}", stereo_verb(place(0.4, [(0, key_enter(0.18), 0.6), (0.004, ui_tick(f, 0.06), 0.5)]), 0.1))
+    write("c-ring", stereo_verb(place(1.2, [(k * 0.055, ui_tick(1700 + 120 * k, 0.05), 0.6) for k in range(5)] + [(0.3, sparkle(), 1.0)]), 0.25))
+
+
 if __name__ == "__main__":
-    kit_a()
-    kit_b()
+    import sys
+
+    kits = sys.argv[1:] or ["a", "b", "c"]
+    for k in kits:
+        {"a": kit_a, "b": kit_b, "c": kit_c}[k]()

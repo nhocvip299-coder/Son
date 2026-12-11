@@ -258,7 +258,7 @@ export type VangDemPlan = {
   sfx?: boolean;
   sfxVolume?: number;
   /** Bo SFX rieng tong hop (scripts/style/sfx_kit_vang.py): "a" = anh vang (co cao do), "b" = chat lieu (foley). Bo trong = bo pho thong cu. */
-  sfxKit?: "a" | "b";
+  sfxKit?: "a" | "b" | "c";
 };
 
 const FULL: VdCue["type"][] = ["the", "duong"];
@@ -276,6 +276,8 @@ const cueSfx = (c: VdCue): Array<{ ms: number; sfx: SfxName }> => {
 // Bo rieng: it am hon, co cao do theo Re truong, diem cham dat dung chu. pre = giay "dang len" truoc diem cham.
 type KitEv = { ms: number; name: string; vol: number; pre?: number; strong?: boolean };
 const KIT_PRE = 0.4;
+// bo C (UI cong nghe) toan am ngan -> can day tick/hang len moi nghe ro tren giong
+const KIT_GAIN: Record<string, Partial<Record<string, number>>> = { c: { key: 1.8, row: 1.6, ring: 1.3 } };
 const kitEvents = (cues: VdCue[]): KitEv[] => {
   const ev: KitEv[] = [];
   let key = 0;
@@ -308,7 +310,7 @@ export const VangDemEdit: React.FC<{ plan: VangDemPlan }> = ({ plan }) => {
     );
   };
   const sfx: SfxCue[] = plan.sfxKit
-    ? kitEvents(plan.cues).map((e) => ({ frame: toF(e.ms - (e.pre ?? 0) * 1000), sfx: `vd-${plan.sfxKit}-${e.name}` as SfxName, volume: e.vol * ((plan.sfxVolume ?? 0.6) / 0.6) }))
+    ? kitEvents(plan.cues).map((e) => ({ frame: toF(e.ms - (e.pre ?? 0) * 1000), sfx: `vd-${plan.sfxKit}-${e.name}` as SfxName, volume: Math.min(1, e.vol * (KIT_GAIN[plan.sfxKit!]?.[e.name.replace(/\d+$/, "")] ?? 1) * ((plan.sfxVolume ?? 0.6) / 0.6)) }))
     : plan.cues.flatMap(cueSfx).map((x) => ({ frame: toF(x.ms) + Math.round(fps * 0.02), sfx: x.sfx, volume: plan.sfxVolume ?? 0.6 }));
   const Vid: React.FC<{ src: string; matte?: boolean }> = ({ src, matte }) => (
     <AbsoluteFill style={{ filter }}>

@@ -17,6 +17,7 @@ import { SoLonEdit, type SoLonPlan } from "./styles/soLon/SoLonEdit";
 import { PhapLyEdit, type PhapLyPlan } from "./styles/phapLy/PhapLyEdit";
 import { VangDemEdit, type VangDemPlan } from "./styles/vangDem/VangDemEdit";
 import { CgPopEdit, type CgPopPlan } from "./styles/chuyenGiaPop/CgPopEdit";
+import { CgPopThumb } from "./styles/chuyenGiaPop/CgPopThumb";
 import { CapcutEdit, ccPlanDurationMs, type CcEditPlan } from "./styles/textPresets/capcut/CapcutEdit";
 import { HongDangEdit, hdPlanDurationMs, type HdPlan } from "./styles/hongDang/HongDangEdit";
 import { EMPTY_PLAN, planDurationMs, type EditPlan } from "./compositions/plan";
@@ -66,6 +67,7 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{ plan: { source: "demo/bg.mp4", fps: 30, durationMs: 2000, cues: [] } as CgPopPlan }}
         calculateMetadata={({ props }) => ({ fps: props.plan.fps, durationInFrames: Math.max(1, Math.round((props.plan.durationMs / 1000) * props.plan.fps)) })}
       />
+      <Still id="CgPopThumb" component={CgPopThumb} width={1080} height={1920} defaultProps={{ bg: "demo/thumb.png", giant: "", small: "", big: "" }} />
       <Still id="DaoPhoThumb" component={DaoPhoThumb} width={1080} height={1920} defaultProps={{ bg: "demo/thumb.png", small: "", big: "", accent: "" }} />
       <Still id="VangDemThumb" component={VangDemThumb} width={1080} height={1920} defaultProps={{ bg: "demo/thumb.png", person: "demo/thumb.png", top: "", giant: "", small: "", big: "" }} />
       <Still id="SoLonThumb" component={SoLonThumb} width={1080} height={1920} defaultProps={{ bg: "demo/thumb.png", person: "demo/thumb.png", num: "5", side: "", small: "", big: "" }} />

@@ -279,6 +279,19 @@ const WordByWordCaptions: React.FC<{ words: Word[]; accent: string[] }> = ({ wor
   );
 };
 
+// Hạ giọng ~5 dB trong 0.45 s quanh mỗi SFX để SFX nghe rõ (ramp 3 khung, không giật)
+const DUCK = 0.56;
+const voiceDuck = (t: number, sfx: Sfx[]) => {
+  let v = 1;
+  for (const s of sfx) {
+    const a = s.at, b = s.at + 0.45, r = 0.05;
+    if (t < a - r || t > b + r) continue;
+    const k = t < a ? (a - t) / r : t > b ? (t - b) / r : 0;
+    v = Math.min(v, DUCK + (1 - DUCK) * Math.min(1, k));
+  }
+  return v;
+};
+
 const FastBadge: React.FC<{ speed: number; dur: number }> = ({ speed, dur }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -299,7 +312,7 @@ export const Review: React.FC<{ data: VideoData; wordByWord?: boolean }> = ({ da
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <OffthreadVideo src={staticFile(data.bg)} />
-      <Audio src={staticFile(data.vo)} />
+      <Audio src={staticFile(data.vo)} volume={(f) => voiceDuck(f / fps, data.sfx)} />
       {data.badges.map((b, i) => (
         <Sequence key={`b${i}`} from={F(b.from)} durationInFrames={F(b.to) - F(b.from)} name={`x${b.speed}`}>
           <FastBadge speed={b.speed} dur={F(b.to) - F(b.from)} />

@@ -26,8 +26,8 @@ def peak(f):
     return float(re.search(r"max_volume: ([-0-9.]+)", r.stderr).group(1))
 
 
-def gain(name, rel=-22):  # SFX đỉnh ~ -22 dB (giọng đỉnh ~ -1 dB)
-    return round(10 ** ((rel - peak(os.path.join(PUB, "sfx", name))) / 20), 3)
+def gain(name, rel=-22):  # hệ số để SFX đạt đỉnh rel dBFS
+    return 10 ** ((rel - peak(os.path.join(PUB, "sfx", name))) / 20)
 
 
 if mode == "setup":
@@ -42,23 +42,58 @@ if mode == "prep":
         run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(W, V["vo"]), "-af", f"atempo={V.get('tempo', 1.0)}", "-ar", "48000",
              os.path.join(PUB, f"vo{n}.wav")])
         shutil.copy(os.path.join(W, V["words"]), os.path.join(PUB, f"words{n}.json"))
-    MAP = {"zoomPunch": "pop-whoosh", "popBounce": "bubble-pop", "slideMask": "small-sweep", "typewriter": "type-click"}
+    MAP = {"zoomPunch": "pop-whoosh", "popBounce": "bubble-pop", "slideMask": "short-sweep", "typewriter": "type-click"}
+    # SFX phải NGHE RÕ trên giọng: bản "sáng" (tăng treble) + gain theo năng lượng cao tần của giọng tại từng mốc
+    import numpy as np
+    BR = os.path.join(PUB, "sfx", "bright"); os.makedirs(BR, exist_ok=True)
+    TARGET = float(os.environ.get("SFX_TARGET_DB", "-2"))   # SFX - giọng (dải >4 kHz), dB
+    CAP = float(os.environ.get("SFX_PEAK_DB", "-4"))        # trần đỉnh SFX, dBFS
+
+    def hp(args):
+        r = subprocess.run(["ffmpeg", "-v", "error", *args, "-af", "highpass=f=4000,highpass=f=4000", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                           capture_output=True)
+        return np.frombuffer(r.stdout, dtype=np.float32)
+
+    def bright(name):
+        out_ = os.path.join(BR, name)
+        if not os.path.exists(out_):
+            run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(PUB, "sfx", name), "-af", "highshelf=f=3500:g=8,alimiter=limit=0.95", out_])
+        return "sfx/bright/" + name
+
+    def rms_db(x): return 20 * np.log10(np.sqrt((x.astype(np.float64) ** 2).mean()) + 1e-9)
+
+    def loud_gain(file, at, voice, base_rel):
+        x = hp(["-i", os.path.join(PUB, file)]); e = np.convolve(x ** 2, np.ones(800) / 800, "same")
+        on = int(np.argmax(e > e.max() * 0.1)); x = x[on:on + 4800]       # 0.3 s từ lúc SFX bắt đầu kêu
+        i = int(at * 16000) + on; y = voice[i:i + len(x)]
+        g = gain(file[4:], base_rel)
+        if len(y) and len(x):
+            need = TARGET - (rms_db(x) + 20 * np.log10(g) - rms_db(y))
+            if need > 0: g *= 10 ** (need / 20)
+        return round(min(g, gain(file[4:], CAP)), 3)
     out = {}
     for k, V in E["videos"].items():
         n = k[-1]; wf = os.path.join(PUB, f"words{n}.json")
         if not os.path.exists(wf):
             continue
         Wd = json.load(open(wf, encoding="utf-8"))
+        voice = hp(["-i", os.path.join(PUB, f"vo{n}.wav"), "-i", os.path.join(PUB, f"bg{n}.mp4"), "-filter_complex", "[0:a][1:a]amix=inputs=2:normalize=0"]) \
+            if os.path.exists(os.path.join(PUB, f"bg{n}.mp4")) else np.zeros(1, np.float32)
         sfx, badges = [], []
-        for t in V["titles"]:
-            f = MAP[t["effect"]] + ".wav"
-            sfx.append({"at": t["at"], "file": "sfx/" + f, "volume": gain(f)})
-            if re.search(r"\d+K", t["text"]):  # giá tiền -> tiếng "ting"
-                sfx.append({"at": t["at"] + 0.15, "file": "sfx/correct-tone.wav", "volume": gain("correct-tone.wav", -26)})
+        LEAD = {"short-sweep.wav": 0.25}  # đỉnh sweep đến muộn -> kêu sớm hơn
+        def add(at, name, rel=-16):
+            at = max(0.0, at - LEAD.get(name, 0))
+            if any(abs(x["at"] - at) < 0.35 and "correct-tone" not in name for x in sfx):
+                return  # 2 SFX dồn nhau -> bỏ bớt
+            f = bright(name); sfx.append({"at": round(at, 3), "file": f, "volume": loud_gain(f, at, voice, rel)})
         for s in V["segments"]:
             if s.get("speed", 1) != 1:
                 badges.append({"from": s["t"][0], "to": s["t"][1], "speed": s["speed"]})
-                sfx.append({"at": s["t"][0], "file": "sfx/short-sweep.wav", "volume": gain("short-sweep.wav")})
+                add(s["t"][0], "short-sweep.wav")  # đỉnh sweep rơi đúng lúc vào cảnh tua
+        for t in V["titles"]:
+            add(t["at"], MAP[t["effect"]] + ".wav")
+            if re.search(r"\d+K", t["text"]):  # giá tiền -> tiếng "ting"
+                add(t["at"] + 0.15, "correct-tone.wav", -18)
         d = {"duration": V["segments"][-1]["t"][1], "bg": f"bg{n}.mp4", "vo": f"vo{n}.wav", "titles": V["titles"], "badges": badges,
              "words": [{"w": w["w"], "s": w["s"], "e": w["e"], "phrase_end": w["phrase_end"]} for w in Wd["words"]], "sfx": sfx}
         d["accent"] = sorted({w for t in V["titles"] for m in re.findall(r"\*([^*]+)\*", t["text"]) for w in m.split()})

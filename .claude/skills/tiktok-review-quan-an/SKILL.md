@@ -96,7 +96,7 @@ Clip gốc để ở thư mục riêng, ví dụ `D:\<Tên quán>\`. Ghi đườ
   |---|---|---|
   | zoomPunch | từ to + nhòe về rõ | pop-whoosh |
   | popBounce | bật từng chữ | bubble-pop |
-  | slideMask | trượt lên từ sau mặt nạ | small-sweep |
+  | slideMask | trượt lên từ sau mặt nạ | short-sweep (kêu sớm 0.25 s) |
   | typewriter | gõ từng ký tự + con trỏ vàng | type-click |
 
 - **Phụ đề:** 2–4 từ mỗi lần, ở y≈1390. Từ đang đọc tô vàng và nảy nhẹ. Không vắt qua dấu chấm.
@@ -126,3 +126,4 @@ Gói gốc viết cho Windows (`D:\`, PowerShell, Chrome đã đăng nhập). Tr
 - **Bản chạy chữ từng chữ:** template có composition `W1, W2…` (mỗi lúc 1 từ, Phudu, bật vào + phát sáng; từ nằm trong `*...*` của title và số thì vàng). `render.py final` render cả `V` và `W` → `<out>.mp4` và `<out>-chu-tung-chu.mp4` (+ bản xem nhanh). `WBW=0` để bỏ, `CONC=3` để chỉnh luồng render. Ảnh mốc chữ bản W: `COMP=W1 render.py ... stills`.
 - **Chromium:** `remotion.config.ts` trong template trỏ tới headless shell có sẵn ở `/opt/pw-browsers` (remotion.media bị chặn); trên Windows không có file đó thì Remotion tự tải như cũ.
 - **Title đè biển hiệu:** thêm `"y": 1000` vào title để hạ xuống (mặc định 520).
+- **SFX nghe rõ (tự động trong `prep`):** dùng bản "sáng" `sfx/bright/*` (highshelf +8 dB từ 3.5 kHz), gain từng mốc tính theo năng lượng >4 kHz của giọng tại đó (mục tiêu SFX ≥ giọng −2 dB, trần đỉnh −4 dBFS; chỉnh bằng `SFX_TARGET_DB`, `SFX_PEAK_DB`), giọng tự hạ ~5 dB trong 0.45 s quanh mỗi SFX, 2 SFX cách nhau <0.35 s thì bỏ bớt. Thay cho mức −22 dB cũ (quá nhỏ, không nghe thấy trên giọng).

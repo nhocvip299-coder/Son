@@ -1200,89 +1200,84 @@
   ],
   "sfx": [
    {
-    "at": 0.2,
-    "file": "sfx/pop-whoosh.wav",
-    "volume": 0.1
+    "at": 1.93,
+    "file": "sfx/bright/short-sweep.wav",
+    "volume": 0.158
    },
    {
-    "at": 2.3,
-    "file": "sfx/small-sweep.wav",
-    "volume": 0.08
+    "at": 0.2,
+    "file": "sfx/bright/pop-whoosh.wav",
+    "volume": 0.186
    },
    {
     "at": 8.1,
-    "file": "sfx/pop-whoosh.wav",
-    "volume": 0.1
+    "file": "sfx/bright/pop-whoosh.wav",
+    "volume": 0.186
    },
    {
     "at": 10.9,
-    "file": "sfx/bubble-pop.wav",
-    "volume": 0.143
+    "file": "sfx/bright/bubble-pop.wav",
+    "volume": 0.17
    },
    {
-    "at": 15.5,
-    "file": "sfx/small-sweep.wav",
-    "volume": 0.08
+    "at": 15.25,
+    "file": "sfx/bright/short-sweep.wav",
+    "volume": 0.158
    },
    {
     "at": 19.5,
-    "file": "sfx/pop-whoosh.wav",
-    "volume": 0.1
+    "file": "sfx/bright/pop-whoosh.wav",
+    "volume": 0.186
    },
    {
     "at": 19.65,
-    "file": "sfx/correct-tone.wav",
-    "volume": 0.062
+    "file": "sfx/bright/correct-tone.wav",
+    "volume": 0.126
    },
    {
     "at": 22.2,
-    "file": "sfx/type-click.wav",
-    "volume": 0.157
+    "file": "sfx/bright/type-click.wav",
+    "volume": 0.176
    },
    {
     "at": 25.0,
-    "file": "sfx/bubble-pop.wav",
-    "volume": 0.143
+    "file": "sfx/bright/bubble-pop.wav",
+    "volume": 0.17
    },
    {
     "at": 28.9,
-    "file": "sfx/pop-whoosh.wav",
-    "volume": 0.1
+    "file": "sfx/bright/pop-whoosh.wav",
+    "volume": 0.186
    },
    {
-    "at": 29.049999999999997,
-    "file": "sfx/correct-tone.wav",
-    "volume": 0.062
+    "at": 29.05,
+    "file": "sfx/bright/correct-tone.wav",
+    "volume": 0.126
    },
    {
     "at": 31.6,
-    "file": "sfx/type-click.wav",
-    "volume": 0.157
+    "file": "sfx/bright/type-click.wav",
+    "volume": 0.176
    },
    {
     "at": 35.2,
-    "file": "sfx/pop-whoosh.wav",
-    "volume": 0.1
+    "file": "sfx/bright/pop-whoosh.wav",
+    "volume": 0.186
    },
    {
     "at": 35.35,
-    "file": "sfx/correct-tone.wav",
-    "volume": 0.062
+    "file": "sfx/bright/correct-tone.wav",
+    "volume": 0.126
    },
    {
     "at": 40.6,
-    "file": "sfx/bubble-pop.wav",
-    "volume": 0.143
+    "file": "sfx/bright/bubble-pop.wav",
+    "volume": 0.17
    },
    {
-    "at": 43.4,
-    "file": "sfx/small-sweep.wav",
-    "volume": 0.08
-   },
-   {
-    "at": 2.18,
-    "file": "sfx/short-sweep.wav",
-    "volume": 0.12
+    "at": 43.15,
+    "file": "sfx/bright/short-sweep.wav",
+    "volume": 0.158
    }
   ],
   "accent": [

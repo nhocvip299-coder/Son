@@ -18,3 +18,10 @@ projects/*/remotion/out/
 projects/*/remotion/public/sfx/
 projects/*/remotion/public/fonts/
 projects/*/work/*.log
+__pycache__/
+projects/*/*.mp4
+projects/*/*-thumbnail.jpg
+projects/*/kiem-tra/*.mp4
+projects/*/kiem-tra/*.jpg
+projects/*/remotion/public/
+projects/*/remotion/stills/

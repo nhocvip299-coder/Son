@@ -1,0 +1,97 @@
+# Render video review bằng Remotion từ <du-an>/work/edl.json.
+#   python -I render.py <thu-muc-du-an> setup          chép template Remotion + npm install (1 lần/dự án)
+#   python -I render.py <thu-muc-du-an> prep  [v1 v2]   dựng nền (ffmpeg), giọng, words -> public + src/data.json
+#   python -I render.py <thu-muc-du-an> stills [v1 v2]  ảnh ghép các mốc chữ -> kiem-tra/ (để người dùng duyệt)
+#   python -I render.py <thu-muc-du-an> final [v1 v2]   render 1080p60, chuẩn âm -14 LUFS, bản xem nhanh <30MB, thumbnail
+import json, os, re, shutil, subprocess, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TPL = os.path.join(os.path.dirname(HERE), "remotion-template")
+proj = os.path.abspath(sys.argv[1]); mode = sys.argv[2]
+W = os.path.join(proj, "work"); R = os.path.join(proj, "remotion"); PUB = os.path.join(R, "public")
+E = json.load(open(os.path.join(W, "edl.json"), encoding="utf-8"))
+keys = sys.argv[3:] or list(E["videos"].keys())
+NPX = shutil.which("npx") or "npx"
+
+
+def run(cmd, **kw):
+    print(">", " ".join(map(str, cmd))[:160], flush=True)
+    r = subprocess.run(cmd, **kw)
+    if r.returncode != 0:
+        sys.exit(f"LOI: {cmd[0]} thoat {r.returncode}")
+
+
+def peak(f):
+    r = subprocess.run(["ffmpeg", "-i", f, "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True, errors="ignore")
+    return float(re.search(r"max_volume: ([-0-9.]+)", r.stderr).group(1))
+
+
+def gain(name, rel=-22):  # SFX đỉnh ~ -22 dB (giọng đỉnh ~ -1 dB)
+    return round(10 ** ((rel - peak(os.path.join(PUB, "sfx", name))) / 20), 3)
+
+
+if mode == "setup":
+    shutil.copytree(TPL, R, dirs_exist_ok=True)
+    run(["npm", "install", "--no-audit", "--no-fund"], cwd=R, shell=os.name == "nt")
+    sys.exit(0)
+
+if mode == "prep":
+    for k in keys:
+        V = E["videos"][k]; n = k[-1]
+        run([sys.executable, "-I", os.path.join(HERE, "build_bg.py"), proj, k])
+        run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(W, V["vo"]), "-af", f"atempo={V.get('tempo', 1.0)}", "-ar", "48000",
+             os.path.join(PUB, f"vo{n}.wav")])
+        shutil.copy(os.path.join(W, V["words"]), os.path.join(PUB, f"words{n}.json"))
+    MAP = {"zoomPunch": "pop-whoosh", "popBounce": "bubble-pop", "slideMask": "small-sweep", "typewriter": "type-click"}
+    out = {}
+    for k, V in E["videos"].items():
+        n = k[-1]; wf = os.path.join(PUB, f"words{n}.json")
+        if not os.path.exists(wf):
+            continue
+        Wd = json.load(open(wf, encoding="utf-8"))
+        sfx, badges = [], []
+        for t in V["titles"]:
+            f = MAP[t["effect"]] + ".wav"
+            sfx.append({"at": t["at"], "file": "sfx/" + f, "volume": gain(f)})
+            if re.search(r"\d+K", t["text"]):  # giá tiền -> tiếng "ting"
+                sfx.append({"at": t["at"] + 0.15, "file": "sfx/correct-tone.wav", "volume": gain("correct-tone.wav", -26)})
+        for s in V["segments"]:
+            if s.get("speed", 1) != 1:
+                badges.append({"from": s["t"][0], "to": s["t"][1], "speed": s["speed"]})
+                sfx.append({"at": s["t"][0], "file": "sfx/short-sweep.wav", "volume": gain("short-sweep.wav")})
+        d = {"duration": V["segments"][-1]["t"][1], "bg": f"bg{n}.mp4", "vo": f"vo{n}.wav", "titles": V["titles"], "badges": badges,
+             "words": [{"w": w["w"], "s": w["s"], "e": w["e"], "phrase_end": w["phrase_end"]} for w in Wd["words"]], "sfx": sfx}
+        if V.get("thumb"):
+            d["thumb"] = {"bg": f"bg{n}.mp4", "zoom": 1.0, **V["thumb"]}
+        out["V" + n] = d
+    json.dump(out, open(os.path.join(R, "src", "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("OK data.json:", list(out))
+    sys.exit(0)
+
+KT = os.path.join(proj, "kiem-tra"); os.makedirs(KT, exist_ok=True)
+for k in keys:
+    V = E["videos"][k]; n = k[-1]; comp = "V" + n
+    if mode == "stills":
+        frames = [round((t["at"] + 0.45) * 60) for t in V["titles"]]
+        ins = []
+        for fr in frames:
+            p = os.path.join(R, "stills", f"{k}_{fr}.png")
+            run([NPX, "remotion", "still", "src/index.ts", comp, p, f"--frame={fr}", "--scale=0.33"], cwd=R, shell=os.name == "nt")
+            ins += ["-i", p]
+        cols = 6; m = len(frames)
+        layout = "|".join(f"{'+'.join(['w0']*(i%cols)) or '0'}_{'+'.join(['h0']*(i//cols)) or '0'}" for i in range(m))
+        run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", f"xstack=inputs={m}:layout={layout}:fill=black" if m > 1 else "null",
+             os.path.join(KT, f"video-{n}-cac-moc-chu.jpg")])
+    elif mode == "final":
+        raw = os.path.join(R, "out", f"{k}.mp4"); os.makedirs(os.path.dirname(raw), exist_ok=True)
+        run([NPX, "remotion", "render", "src/index.ts", comp, raw, "--codec=h264", "--crf=16", "--x264-preset=medium",
+             "--audio-codec=aac", "--audio-bitrate=320k", "--concurrency=50%"], cwd=R, shell=os.name == "nt")
+        final = os.path.join(proj, V["out"] + ".mp4")
+        run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000",
+             "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", final])
+        run(["ffmpeg", "-v", "error", "-y", "-i", final, "-vf", "fps=30", "-c:v", "libx264", "-b:v", "3400k", "-maxrate", "3800k",
+             "-bufsize", "7M", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", os.path.join(KT, f"xem-nhanh-video-{n}.mp4")])
+        if V.get("thumb"):
+            run([NPX, "remotion", "still", "src/index.ts", "T" + n, os.path.join(proj, V["out"] + "-thumbnail.jpg"),
+                 "--image-format=jpeg", "--jpeg-quality=92"], cwd=R, shell=os.name == "nt")
+        print("OK", final)

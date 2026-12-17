@@ -1,0 +1,57 @@
+{
+ "src": "D:/<Tên quán>/<thư mục clip gốc>",
+ "videos": {
+  "v1": {
+   "vo": "vo1.mp3",
+   "tempo": 1.0,
+   "words": "words1.json",
+   "out": "Ten-quan-video-1",
+   "thumb": {
+    "at": 10.0,
+    "label": "Review quán ngon",
+    "l1": "MÓN CHÍNH",
+    "l2": "GIÁ 50K",
+    "sub": "ĐỊA CHỈ NGẮN"
+   },
+   "segments": [
+    {
+     "t": [
+      0,
+      2.4
+     ],
+     "clip": "A001_xxx.mov",
+     "a": 3.0,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "note": "mở: món ăn cận"
+    },
+    {
+     "t": [
+      2.4,
+      5.0
+     ],
+     "clip": "IMG_0120.MOV",
+     "a": 40.0,
+     "speed": 3,
+     "note": "đường đi, tua x3"
+    }
+   ],
+   "titles": [
+    {
+     "at": 0.3,
+     "dur": 2.0,
+     "effect": "zoomPunch",
+     "text": "MÓN CHÍNH|*GIÁ 50K*"
+    },
+    {
+     "at": 2.6,
+     "dur": 2.2,
+     "effect": "slideMask",
+     "text": "SÁT BÊN *ĐỊA DANH*"
+    }
+   ]
+  }
+ }
+}

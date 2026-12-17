@@ -13,3 +13,4 @@ Người dùng điều khiển từ iPhone/iPad bằng tiếng Việt. Trả l�
 2. `analyze` + `transcribe` (whisper.cpp large-v3-turbo, đường dẫn tuyệt đối) → sửa lỗi tên riêng bằng `projects/<du-an>/asr-fixes.json`.
 3. Kịch bản neo theo chỉ số từ → plan → preview stills → render 60fps → `master-audio` (-14 LUFS) → `qc`.
 4. Skills: `mau-hong-dang` (phong cách), `text-presets-bds` (40 preset CapCut từ dữ liệu thật).
+5. Video review quán ăn TikTok: skill `tiktok-review-quan-an` (kịch bản đanh đá, giọng ElevenLabs, chữ Phudu vàng/trắng, align.py + render.py).

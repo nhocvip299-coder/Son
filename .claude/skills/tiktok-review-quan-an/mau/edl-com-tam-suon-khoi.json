@@ -1,0 +1,676 @@
+{
+ "src": "D:/Cơm tấm sườn khói/Cơm tấm sườn khói",
+ "videos": {
+  "v1": {
+   "vo": "vo1.mp3",
+   "tempo": 1.03,
+   "words": "words1.json",
+   "out": "Com-tam-suon-khoi-video-1",
+   "segments": [
+    {
+     "t": [
+      0.0,
+      1.4
+     ],
+     "clip": "A001_10011715_C014.MOV",
+     "a": 0.0,
+     "zoom": [
+      1.1,
+      1.18
+     ],
+     "note": "HOOK: sườn trên vỉ than"
+    },
+    {
+     "t": [
+      1.4,
+      3.4
+     ],
+     "clip": "IMG_0093.mov",
+     "a": 0.3,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "vỉ sườn trên than hoa"
+    },
+    {
+     "t": [
+      3.4,
+      5.62
+     ],
+     "clip": "A001_10011715_C014.MOV",
+     "a": 2.6,
+     "zoom": [
+      1.05,
+      1.25
+     ],
+     "note": "cận sườn cháy cạnh"
+    },
+    {
+     "t": [
+      5.62,
+      9.7
+     ],
+     "clip": "A001_10040945_C032.MOV",
+     "a": 0.3,
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "note": "mặt tiền quán, biển hiệu"
+    },
+    {
+     "t": [
+      9.7,
+      12.2
+     ],
+     "clip": "IMG_0120.mov",
+     "a": 12.0,
+     "speed": 3,
+     "note": "đường đi (x3)"
+    },
+    {
+     "t": [
+      12.2,
+      15.2
+     ],
+     "clip": "IMG_0121.mov",
+     "a": 2.0,
+     "speed": 3,
+     "note": "phố cây đa cạnh đền (x3)"
+    },
+    {
+     "t": [
+      15.2,
+      17.2
+     ],
+     "clip": "A001_10040945_C032.MOV",
+     "a": 4.4,
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "note": "xe máy đỗ trước cửa"
+    },
+    {
+     "t": [
+      17.2,
+      19.4
+     ],
+     "clip": "IMG_0121.mov",
+     "a": 12.0,
+     "speed": 3,
+     "note": "ô tô đỗ ven đường (x3)"
+    },
+    {
+     "t": [
+      19.4,
+      23.0
+     ],
+     "clip": "A001_10040954_C034.MOV",
+     "a": 0.5,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "note": "khói than, vỉ sườn"
+    },
+    {
+     "t": [
+      23.0,
+      28.3
+     ],
+     "clip": "A001_09281022_C034.MOV",
+     "a": 0.5,
+     "zoom": [
+      1.05,
+      1.25
+     ],
+     "note": "đĩa cơm tấm (zoom đĩa)"
+    },
+    {
+     "t": [
+      28.3,
+      30.2
+     ],
+     "clip": "A001_09281024_C036.MOV",
+     "a": 0.0,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "note": "trứng ốp, sườn"
+    },
+    {
+     "t": [
+      30.2,
+      32.1
+     ],
+     "clip": "A001_09281022_C034.MOV",
+     "a": 7.0,
+     "zoom": [
+      1.05,
+      1.2
+     ],
+     "note": "dưa leo, đồ chua, mỡ hành"
+    },
+    {
+     "t": [
+      32.1,
+      36.0
+     ],
+     "clip": "A001_09281024_C037.MOV",
+     "a": 0.5,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "canh nóng, chén ớt"
+    },
+    {
+     "t": [
+      36.0,
+      38.0
+     ],
+     "clip": "A001_09281026_C040.MOV",
+     "a": 0.3,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "xúc cơm"
+    },
+    {
+     "t": [
+      38.0,
+      40.0
+     ],
+     "clip": "A001_09281026_C040.MOV",
+     "a": 3.5,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "gắp đồ chua"
+    },
+    {
+     "t": [
+      40.0,
+      43.5
+     ],
+     "clip": "A001_09281025_C038.MOV",
+     "a": 0.0,
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "note": "cả mâm: cơm, canh, nước mắm (giá 60K)"
+    },
+    {
+     "t": [
+      43.5,
+      47.1
+     ],
+     "clip": "A001_09281025_C038.MOV",
+     "a": 9.0,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "ăn"
+    },
+    {
+     "t": [
+      47.1,
+      49.9
+     ],
+     "clip": "IMG_0093.mov",
+     "a": 4.5,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "nướng tại chỗ"
+    },
+    {
+     "t": [
+      49.9,
+      51.4
+     ],
+     "clip": "A001_09281026_C040.MOV",
+     "a": 14.0,
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "note": "bàn ghế, quán sạch"
+    },
+    {
+     "t": [
+      51.4,
+      54.8
+     ],
+     "clip": "A001_09281026_C040.MOV",
+     "a": 8.0,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "ăn"
+    },
+    {
+     "t": [
+      54.8,
+      59.45
+     ],
+     "clip": "A001_10040945_C032.MOV",
+     "a": 1.9,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "note": "lời kết: mặt tiền quán"
+    }
+   ],
+   "titles": [
+    {
+     "at": 1.5,
+     "dur": 3.0,
+     "effect": "zoomPunch",
+     "text": "SƯỜN NƯỚNG|*THAN HOA*"
+    },
+    {
+     "at": 5.8,
+     "dur": 3.8,
+     "effect": "popBounce",
+     "text": "CƠM TẤM SƯỜN KHÓI|30 LÔ 2 *ĐỀN LỪ 1*"
+    },
+    {
+     "at": 9.9,
+     "dur": 3.0,
+     "effect": "slideMask",
+     "text": "SÁT BÊN *ĐỀN LỪ*"
+    },
+    {
+     "at": 15.3,
+     "dur": 3.8,
+     "effect": "popBounce",
+     "text": "XE MÁY *FREE*|Ô TÔ ĐỖ VEN ĐƯỜNG"
+    },
+    {
+     "at": 20.5,
+     "dur": 2.4,
+     "effect": "typewriter",
+     "text": "BỤNG RÉO *ẦM ẦM*"
+    },
+    {
+     "at": 24.6,
+     "dur": 3.0,
+     "effect": "zoomPunch",
+     "text": "SƯỜN TO BẢN|*CHÁY CẠNH*"
+    },
+    {
+     "at": 32.2,
+     "dur": 3.0,
+     "effect": "popBounce",
+     "text": "KÈM *CANH*|+ *NƯỚC MẮM ỚT*"
+    },
+    {
+     "at": 40.8,
+     "dur": 1.9,
+     "effect": "zoomPunch",
+     "text": "ĐẦY ĐỦ *60K*"
+    },
+    {
+     "at": 42.7,
+     "dur": 2.4,
+     "effect": "slideMask",
+     "text": "CHỈ TỪ *45K*"
+    },
+    {
+     "at": 47.3,
+     "dur": 2.6,
+     "effect": "popBounce",
+     "text": "NƯỚNG *TẠI CHỖ*"
+    },
+    {
+     "at": 55.0,
+     "dur": 4.45,
+     "effect": "slideMask",
+     "text": "*CƠM TẤM SƯỜN KHÓI*|30 LÔ 2 ĐỀN LỪ 1"
+    }
+   ],
+   "thumb": {
+    "at": 25.5,
+    "label": "Review quán ngon",
+    "l1": "CƠM TẤM",
+    "l2": "60K NO CĂNG",
+    "sub": "30 LÔ 2 ĐỀN LỪ 1 - HOÀNG MAI"
+   }
+  },
+  "v2": {
+   "vo": "vo2.mp3",
+   "tempo": 1.0,
+   "words": "words2.json",
+   "out": "Com-tam-suon-khoi-video-2",
+   "segments": [
+    {
+     "t": [
+      0.0,
+      3.9
+     ],
+     "clip": "A001_09281022_C035.MOV",
+     "a": 0.0,
+     "zoom": [
+      1.0,
+      1.18
+     ],
+     "note": "HOOK: đĩa cơm tấm 60K (zoom đĩa)"
+    },
+    {
+     "t": [
+      3.9,
+      5.8
+     ],
+     "clip": "A001_09281022_C035.MOV",
+     "a": 8.0,
+     "zoom": [
+      1.05,
+      1.15
+     ],
+     "note": "góc khác của đĩa"
+    },
+    {
+     "t": [
+      5.8,
+      9.9
+     ],
+     "clip": "A001_09281747_C056.MOV",
+     "a": 0.0,
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "note": "khay trứng ốp la"
+    },
+    {
+     "t": [
+      9.9,
+      12.7
+     ],
+     "clip": "A001_10040955_C035.MOV",
+     "a": 0.0,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "note": "sườn kẹp vỉ trên than"
+    },
+    {
+     "t": [
+      12.7,
+      15.8
+     ],
+     "clip": "A001_10040955_C035.MOV",
+     "a": 5.0,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "note": "lật vỉ sườn"
+    },
+    {
+     "t": [
+      15.8,
+      19.6
+     ],
+     "clip": "IMG_0092.mov",
+     "a": 0.5,
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "note": "sườn nướng xong bóng nhẫy"
+    },
+    {
+     "t": [
+      19.6,
+      21.8
+     ],
+     "clip": "IMG_0117.mov",
+     "a": 5.0,
+     "speed": 3,
+     "note": "đường đi (x3)"
+    },
+    {
+     "t": [
+      21.8,
+      24.6
+     ],
+     "clip": "A001_10040945_C032.MOV",
+     "a": 0.5,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "quán biển đỏ"
+    },
+    {
+     "t": [
+      24.6,
+      26.8
+     ],
+     "clip": "A001_10040945_C032.MOV",
+     "a": 4.2,
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "note": "xe máy để ngay cửa"
+    },
+    {
+     "t": [
+      26.8,
+      28.4
+     ],
+     "clip": "IMG_0114.mov",
+     "a": 2.0,
+     "speed": 3,
+     "note": "ô tô đỗ ven đường (x3)"
+    },
+    {
+     "t": [
+      28.4,
+      30.2
+     ],
+     "clip": "A001_09281022_C035.MOV",
+     "a": 12.0,
+     "zoom": [
+      1.05,
+      1.2
+     ],
+     "note": "đĩa sườn đầy đủ 60K"
+    },
+    {
+     "t": [
+      30.2,
+      35.0
+     ],
+     "clip": "A001_09281025_C038.MOV",
+     "a": 4.0,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "note": "nĩa lướt qua sườn, chả, bì"
+    },
+    {
+     "t": [
+      35.0,
+      37.0
+     ],
+     "clip": "A001_09281024_C036.MOV",
+     "a": 0.5,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "đặt chén nước chấm"
+    },
+    {
+     "t": [
+      37.0,
+      39.85
+     ],
+     "clip": "A001_09281024_C037.MOV",
+     "a": 15.5,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "note": "rót nước mắm ớt"
+    },
+    {
+     "t": [
+      39.85,
+      42.7
+     ],
+     "clip": "A001_09281025_C038.MOV",
+     "a": 13.0,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "ăn"
+    },
+    {
+     "t": [
+      42.7,
+      45.1
+     ],
+     "clip": "A001_10040955_C035.MOV",
+     "a": 9.0,
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "note": "nướng tại chỗ (vỉ sườn trên than)"
+    },
+    {
+     "t": [
+      45.1,
+      47.1
+     ],
+     "clip": "A001_09281024_C037.MOV",
+     "a": 21.0,
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "note": "bàn ăn sạch sẽ"
+    },
+    {
+     "t": [
+      47.1,
+      50.3
+     ],
+     "clip": "A001_09281025_C038.MOV",
+     "a": 17.0,
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "note": "ăn"
+    },
+    {
+     "t": [
+      50.3,
+      55.56
+     ],
+     "clip": "A001_10040945_C032.MOV",
+     "a": 1.2,
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "note": "lời kết: mặt tiền quán"
+    }
+   ],
+   "titles": [
+    {
+     "at": 0.3,
+     "dur": 3.4,
+     "effect": "zoomPunch",
+     "text": "CƠM TẤM *60K*|CHUẨN VỊ SÀI GÒN"
+    },
+    {
+     "at": 6.0,
+     "dur": 3.0,
+     "effect": "popBounce",
+     "text": "TRỨNG ỐP|*CAM RỰC*"
+    },
+    {
+     "at": 11.2,
+     "dur": 3.0,
+     "effect": "typewriter",
+     "text": "NƯỚNG *THAN HOA*"
+    },
+    {
+     "at": 15.9,
+     "dur": 3.6,
+     "effect": "popBounce",
+     "text": "CƠM TẤM SƯỜN KHÓI|30 LÔ 2 *ĐỀN LỪ 1*"
+    },
+    {
+     "at": 19.7,
+     "dur": 2.0,
+     "effect": "slideMask",
+     "text": "SÁT BÊN *ĐỀN LỪ*"
+    },
+    {
+     "at": 24.7,
+     "dur": 3.6,
+     "effect": "popBounce",
+     "text": "XE MÁY *FREE*|Ô TÔ ĐỖ VEN ĐƯỜNG"
+    },
+    {
+     "at": 28.5,
+     "dur": 2.2,
+     "effect": "zoomPunch",
+     "text": "ĐẦY ĐỦ *60K*"
+    },
+    {
+     "at": 37.1,
+     "dur": 2.6,
+     "effect": "popBounce",
+     "text": "QUÊN LUÔN|*NGƯỜI YÊU CŨ*"
+    },
+    {
+     "at": 40.0,
+     "dur": 2.6,
+     "effect": "slideMask",
+     "text": "CHỈ TỪ *45K*"
+    },
+    {
+     "at": 42.8,
+     "dur": 2.2,
+     "effect": "popBounce",
+     "text": "NƯỚNG *TẠI CHỖ*"
+    },
+    {
+     "at": 50.4,
+     "dur": 5.16,
+     "effect": "slideMask",
+     "text": "*CƠM TẤM SƯỜN KHÓI*|30 LÔ 2 ĐỀN LỪ 1"
+    }
+   ],
+   "thumb": {
+    "at": 17.5,
+    "label": "Chuẩn vị Sài Gòn",
+    "l1": "SƯỜN NƯỚNG",
+    "l2": "THAN HOA",
+    "sub": "CHỈ TỪ 45K - ĐỀN LỪ 1"
+   }
+  }
+ }
+}

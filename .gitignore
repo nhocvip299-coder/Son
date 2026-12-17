@@ -10,3 +10,11 @@ reference/*.mp4
 reference/*.MP4
 inputs/
 styles/text-presets/source-zip/
+projects/*/remotion/node_modules/
+projects/*/remotion/public/*.mp4
+projects/*/remotion/public/*.wav
+projects/*/work/tmp_*/
+projects/*/remotion/out/
+projects/*/remotion/public/sfx/
+projects/*/remotion/public/fonts/
+projects/*/work/*.log

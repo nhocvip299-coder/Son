@@ -1,1 +1,1332 @@
-{}
+{
+ "V1": {
+  "duration": 47.2,
+  "bg": "bg1.mp4",
+  "vo": "vo1.wav",
+  "titles": [
+   {
+    "at": 0.2,
+    "dur": 2.0,
+    "effect": "zoomPunch",
+    "text": "TRẢI NGHIỆM|*ẨM THỰC TỪ SƠN*"
+   },
+   {
+    "at": 2.3,
+    "dur": 3.3,
+    "effect": "slideMask",
+    "text": "ĐỀN ĐÔ RẼ VÀO|*LÊ QUANG ĐẠO*"
+   },
+   {
+    "at": 8.1,
+    "dur": 2.6,
+    "effect": "zoomPunch",
+    "text": "TRÂU TRÀ GIANG|*SỐ 1 TỪ SƠN*",
+    "y": 1000
+   },
+   {
+    "at": 10.9,
+    "dur": 3.4,
+    "effect": "popBounce",
+    "text": "CÓ NGƯỜI|*HƯỚNG DẪN ĐỖ XE*"
+   },
+   {
+    "at": 15.5,
+    "dur": 3.0,
+    "effect": "slideMask",
+    "text": "NHÂN VIÊN|*ĐÔNG + NHIỆT TÌNH*"
+   },
+   {
+    "at": 19.5,
+    "dur": 2.6,
+    "effect": "zoomPunch",
+    "text": "TRÂU NHÚNG MẺ|*600K/NỒI*"
+   },
+   {
+    "at": 22.2,
+    "dur": 2.0,
+    "effect": "typewriter",
+    "text": "ĐỎ AU|*THÁI MỎNG TANG*"
+   },
+   {
+    "at": 25.0,
+    "dur": 2.9,
+    "effect": "popBounce",
+    "text": "MẺ CHUA THANH|*MỀM KHÔNG DAI*"
+   },
+   {
+    "at": 28.9,
+    "dur": 2.6,
+    "effect": "zoomPunch",
+    "text": "TRÂU SỐT TIÊU XANH|*200K/ĐĨA*"
+   },
+   {
+    "at": 31.6,
+    "dur": 2.7,
+    "effect": "typewriter",
+    "text": "XÈO XÈO|*BỐC KHÓI*"
+   },
+   {
+    "at": 35.2,
+    "dur": 2.6,
+    "effect": "zoomPunch",
+    "text": "TRÂU CUỐN CẢI XANH|*250K/ĐĨA*"
+   },
+   {
+    "at": 40.6,
+    "dur": 2.6,
+    "effect": "popBounce",
+    "text": "CHƯA ĂN LÀ|*TỰ XEM LẠI MÌNH*"
+   },
+   {
+    "at": 43.4,
+    "dur": 3.6,
+    "effect": "slideMask",
+    "text": "TRÂU TRÀ GIANG|*LÊ QUANG ĐẠO*",
+    "y": 1000
+   }
+  ],
+  "badges": [
+   {
+    "from": 2.18,
+    "to": 5.8,
+    "speed": 3
+   }
+  ],
+  "words": [
+   {
+    "w": "Hôm",
+    "s": 0.0,
+    "e": 0.22,
+    "phrase_end": false
+   },
+   {
+    "w": "nay",
+    "s": 0.22,
+    "e": 0.42,
+    "phrase_end": false
+   },
+   {
+    "w": "chị",
+    "s": 0.52,
+    "e": 0.62,
+    "phrase_end": false
+   },
+   {
+    "w": "đi",
+    "s": 0.62,
+    "e": 0.74,
+    "phrase_end": false
+   },
+   {
+    "w": "trải",
+    "s": 0.74,
+    "e": 0.98,
+    "phrase_end": false
+   },
+   {
+    "w": "nghiệm",
+    "s": 0.98,
+    "e": 1.18,
+    "phrase_end": false
+   },
+   {
+    "w": "ẩm",
+    "s": 1.18,
+    "e": 1.36,
+    "phrase_end": false
+   },
+   {
+    "w": "thực",
+    "s": 1.36,
+    "e": 1.5,
+    "phrase_end": false
+   },
+   {
+    "w": "Từ",
+    "s": 1.5,
+    "e": 1.7,
+    "phrase_end": false
+   },
+   {
+    "w": "Sơn.",
+    "s": 1.7,
+    "e": 2.0,
+    "phrase_end": true
+   },
+   {
+    "w": "Chạy",
+    "s": 2.18,
+    "e": 2.54,
+    "phrase_end": false
+   },
+   {
+    "w": "tới",
+    "s": 2.54,
+    "e": 2.68,
+    "phrase_end": false
+   },
+   {
+    "w": "đoạn",
+    "s": 2.68,
+    "e": 2.86,
+    "phrase_end": false
+   },
+   {
+    "w": "đền",
+    "s": 2.86,
+    "e": 3.04,
+    "phrase_end": false
+   },
+   {
+    "w": "Đô,",
+    "s": 3.04,
+    "e": 3.3,
+    "phrase_end": true
+   },
+   {
+    "w": "rẽ",
+    "s": 3.52,
+    "e": 3.68,
+    "phrase_end": false
+   },
+   {
+    "w": "vào",
+    "s": 3.68,
+    "e": 3.82,
+    "phrase_end": false
+   },
+   {
+    "w": "đường",
+    "s": 3.82,
+    "e": 4.0,
+    "phrase_end": false
+   },
+   {
+    "w": "Lê",
+    "s": 4.0,
+    "e": 4.2,
+    "phrase_end": false
+   },
+   {
+    "w": "Quang",
+    "s": 4.2,
+    "e": 4.38,
+    "phrase_end": false
+   },
+   {
+    "w": "Đạo,",
+    "s": 4.38,
+    "e": 4.6,
+    "phrase_end": true
+   },
+   {
+    "w": "Từ",
+    "s": 4.6,
+    "e": 4.84,
+    "phrase_end": false
+   },
+   {
+    "w": "Sơn,",
+    "s": 4.84,
+    "e": 5.16,
+    "phrase_end": true
+   },
+   {
+    "w": "Bắc",
+    "s": 5.16,
+    "e": 5.4,
+    "phrase_end": false
+   },
+   {
+    "w": "Ninh,",
+    "s": 5.4,
+    "e": 5.6,
+    "phrase_end": true
+   },
+   {
+    "w": "thấy",
+    "s": 5.8,
+    "e": 6.02,
+    "phrase_end": false
+   },
+   {
+    "w": "cái",
+    "s": 6.02,
+    "e": 6.16,
+    "phrase_end": false
+   },
+   {
+    "w": "biển",
+    "s": 6.16,
+    "e": 6.36,
+    "phrase_end": false
+   },
+   {
+    "w": "trâu",
+    "s": 6.36,
+    "e": 6.62,
+    "phrase_end": false
+   },
+   {
+    "w": "tươi",
+    "s": 6.62,
+    "e": 6.9,
+    "phrase_end": false
+   },
+   {
+    "w": "trâu",
+    "s": 6.9,
+    "e": 7.12,
+    "phrase_end": false
+   },
+   {
+    "w": "giật",
+    "s": 7.12,
+    "e": 7.3,
+    "phrase_end": false
+   },
+   {
+    "w": "sáng",
+    "s": 7.3,
+    "e": 7.6,
+    "phrase_end": false
+   },
+   {
+    "w": "rực.",
+    "s": 7.6,
+    "e": 7.84,
+    "phrase_end": true
+   },
+   {
+    "w": "Đây",
+    "s": 8.08,
+    "e": 8.28,
+    "phrase_end": false
+   },
+   {
+    "w": "rồi,",
+    "s": 8.28,
+    "e": 8.54,
+    "phrase_end": true
+   },
+   {
+    "w": "Trâu",
+    "s": 8.86,
+    "e": 9.02,
+    "phrase_end": false
+   },
+   {
+    "w": "Trà",
+    "s": 9.02,
+    "e": 9.26,
+    "phrase_end": false
+   },
+   {
+    "w": "Giang,",
+    "s": 9.26,
+    "e": 9.52,
+    "phrase_end": true
+   },
+   {
+    "w": "số",
+    "s": 9.52,
+    "e": 9.82,
+    "phrase_end": false
+   },
+   {
+    "w": "một",
+    "s": 9.82,
+    "e": 10.08,
+    "phrase_end": false
+   },
+   {
+    "w": "Từ",
+    "s": 10.08,
+    "e": 10.26,
+    "phrase_end": false
+   },
+   {
+    "w": "Sơn.",
+    "s": 10.26,
+    "e": 10.56,
+    "phrase_end": true
+   },
+   {
+    "w": "Vừa",
+    "s": 10.8,
+    "e": 11.1,
+    "phrase_end": false
+   },
+   {
+    "w": "tới",
+    "s": 11.1,
+    "e": 11.3,
+    "phrase_end": false
+   },
+   {
+    "w": "là",
+    "s": 11.3,
+    "e": 11.44,
+    "phrase_end": false
+   },
+   {
+    "w": "có",
+    "s": 11.44,
+    "e": 11.56,
+    "phrase_end": false
+   },
+   {
+    "w": "người",
+    "s": 11.56,
+    "e": 11.74,
+    "phrase_end": false
+   },
+   {
+    "w": "ra",
+    "s": 11.74,
+    "e": 11.9,
+    "phrase_end": false
+   },
+   {
+    "w": "hướng",
+    "s": 11.9,
+    "e": 12.16,
+    "phrase_end": false
+   },
+   {
+    "w": "dẫn",
+    "s": 12.16,
+    "e": 12.34,
+    "phrase_end": false
+   },
+   {
+    "w": "đỗ",
+    "s": 12.34,
+    "e": 12.52,
+    "phrase_end": false
+   },
+   {
+    "w": "xe",
+    "s": 12.52,
+    "e": 12.72,
+    "phrase_end": false
+   },
+   {
+    "w": "luôn,",
+    "s": 12.72,
+    "e": 12.94,
+    "phrase_end": true
+   },
+   {
+    "w": "ô",
+    "s": 13.18,
+    "e": 13.34,
+    "phrase_end": false
+   },
+   {
+    "w": "tô",
+    "s": 13.34,
+    "e": 13.46,
+    "phrase_end": false
+   },
+   {
+    "w": "xe",
+    "s": 13.46,
+    "e": 13.66,
+    "phrase_end": false
+   },
+   {
+    "w": "máy",
+    "s": 13.66,
+    "e": 13.86,
+    "phrase_end": false
+   },
+   {
+    "w": "cứ",
+    "s": 13.86,
+    "e": 14.04,
+    "phrase_end": false
+   },
+   {
+    "w": "thoải",
+    "s": 14.04,
+    "e": 14.3,
+    "phrase_end": false
+   },
+   {
+    "w": "mái.",
+    "s": 14.3,
+    "e": 14.58,
+    "phrase_end": true
+   },
+   {
+    "w": "Vào",
+    "s": 14.88,
+    "e": 15.12,
+    "phrase_end": false
+   },
+   {
+    "w": "trong,",
+    "s": 15.12,
+    "e": 15.36,
+    "phrase_end": true
+   },
+   {
+    "w": "nhân",
+    "s": 15.58,
+    "e": 15.68,
+    "phrase_end": false
+   },
+   {
+    "w": "viên",
+    "s": 15.68,
+    "e": 15.94,
+    "phrase_end": false
+   },
+   {
+    "w": "đông,",
+    "s": 15.94,
+    "e": 16.22,
+    "phrase_end": true
+   },
+   {
+    "w": "nhiệt",
+    "s": 16.38,
+    "e": 16.54,
+    "phrase_end": false
+   },
+   {
+    "w": "tình,",
+    "s": 16.54,
+    "e": 16.78,
+    "phrase_end": true
+   },
+   {
+    "w": "đưa",
+    "s": 16.98,
+    "e": 17.1,
+    "phrase_end": false
+   },
+   {
+    "w": "menu",
+    "s": 17.1,
+    "e": 17.36,
+    "phrase_end": false
+   },
+   {
+    "w": "tận",
+    "s": 17.36,
+    "e": 17.6,
+    "phrase_end": false
+   },
+   {
+    "w": "tay,",
+    "s": 17.6,
+    "e": 17.86,
+    "phrase_end": true
+   },
+   {
+    "w": "chị",
+    "s": 18.04,
+    "e": 18.14,
+    "phrase_end": false
+   },
+   {
+    "w": "chốt",
+    "s": 18.14,
+    "e": 18.44,
+    "phrase_end": false
+   },
+   {
+    "w": "luôn",
+    "s": 18.44,
+    "e": 18.64,
+    "phrase_end": false
+   },
+   {
+    "w": "ba",
+    "s": 18.64,
+    "e": 18.84,
+    "phrase_end": false
+   },
+   {
+    "w": "món.",
+    "s": 18.84,
+    "e": 19.08,
+    "phrase_end": true
+   },
+   {
+    "w": "Món",
+    "s": 19.4,
+    "e": 19.58,
+    "phrase_end": false
+   },
+   {
+    "w": "đầu",
+    "s": 19.58,
+    "e": 19.74,
+    "phrase_end": false
+   },
+   {
+    "w": "tiên,",
+    "s": 19.74,
+    "e": 20.0,
+    "phrase_end": true
+   },
+   {
+    "w": "trâu",
+    "s": 20.24,
+    "e": 20.4,
+    "phrase_end": false
+   },
+   {
+    "w": "nhúng",
+    "s": 20.4,
+    "e": 20.62,
+    "phrase_end": false
+   },
+   {
+    "w": "mẻ,",
+    "s": 20.62,
+    "e": 20.88,
+    "phrase_end": true
+   },
+   {
+    "w": "sáu",
+    "s": 21.1,
+    "e": 21.2,
+    "phrase_end": false
+   },
+   {
+    "w": "trăm",
+    "s": 21.2,
+    "e": 21.3,
+    "phrase_end": false
+   },
+   {
+    "w": "nghìn",
+    "s": 21.3,
+    "e": 21.56,
+    "phrase_end": false
+   },
+   {
+    "w": "một",
+    "s": 21.56,
+    "e": 21.7,
+    "phrase_end": false
+   },
+   {
+    "w": "nồi.",
+    "s": 21.7,
+    "e": 21.9,
+    "phrase_end": true
+   },
+   {
+    "w": "Trâu",
+    "s": 22.16,
+    "e": 22.36,
+    "phrase_end": false
+   },
+   {
+    "w": "tươi",
+    "s": 22.36,
+    "e": 22.64,
+    "phrase_end": false
+   },
+   {
+    "w": "đỏ",
+    "s": 22.64,
+    "e": 22.94,
+    "phrase_end": false
+   },
+   {
+    "w": "au,",
+    "s": 22.94,
+    "e": 23.2,
+    "phrase_end": true
+   },
+   {
+    "w": "thái",
+    "s": 23.38,
+    "e": 23.56,
+    "phrase_end": false
+   },
+   {
+    "w": "mỏng",
+    "s": 23.56,
+    "e": 23.86,
+    "phrase_end": false
+   },
+   {
+    "w": "tang,",
+    "s": 23.86,
+    "e": 24.1,
+    "phrase_end": true
+   },
+   {
+    "w": "thả",
+    "s": 24.28,
+    "e": 24.46,
+    "phrase_end": false
+   },
+   {
+    "w": "vào",
+    "s": 24.46,
+    "e": 24.6,
+    "phrase_end": false
+   },
+   {
+    "w": "nồi",
+    "s": 24.6,
+    "e": 24.78,
+    "phrase_end": false
+   },
+   {
+    "w": "mẻ",
+    "s": 24.78,
+    "e": 25.0,
+    "phrase_end": false
+   },
+   {
+    "w": "chua",
+    "s": 25.0,
+    "e": 25.26,
+    "phrase_end": false
+   },
+   {
+    "w": "thanh",
+    "s": 25.26,
+    "e": 25.5,
+    "phrase_end": false
+   },
+   {
+    "w": "đang",
+    "s": 25.5,
+    "e": 25.66,
+    "phrase_end": false
+   },
+   {
+    "w": "sôi,",
+    "s": 25.66,
+    "e": 26.0,
+    "phrase_end": true
+   },
+   {
+    "w": "vài",
+    "s": 26.2,
+    "e": 26.42,
+    "phrase_end": false
+   },
+   {
+    "w": "giây",
+    "s": 26.42,
+    "e": 26.6,
+    "phrase_end": false
+   },
+   {
+    "w": "là",
+    "s": 26.6,
+    "e": 26.74,
+    "phrase_end": false
+   },
+   {
+    "w": "vớt,",
+    "s": 26.74,
+    "e": 27.04,
+    "phrase_end": true
+   },
+   {
+    "w": "mềm",
+    "s": 27.18,
+    "e": 27.44,
+    "phrase_end": false
+   },
+   {
+    "w": "mà",
+    "s": 27.44,
+    "e": 27.58,
+    "phrase_end": false
+   },
+   {
+    "w": "không",
+    "s": 27.58,
+    "e": 27.76,
+    "phrase_end": false
+   },
+   {
+    "w": "dai.",
+    "s": 27.76,
+    "e": 27.98,
+    "phrase_end": true
+   },
+   {
+    "w": "Tiếp",
+    "s": 27.98,
+    "e": 28.46,
+    "phrase_end": false
+   },
+   {
+    "w": "theo,",
+    "s": 28.46,
+    "e": 28.72,
+    "phrase_end": true
+   },
+   {
+    "w": "trâu",
+    "s": 28.92,
+    "e": 29.1,
+    "phrase_end": false
+   },
+   {
+    "w": "sốt",
+    "s": 29.1,
+    "e": 29.34,
+    "phrase_end": false
+   },
+   {
+    "w": "tiêu",
+    "s": 29.34,
+    "e": 29.52,
+    "phrase_end": false
+   },
+   {
+    "w": "xanh,",
+    "s": 29.52,
+    "e": 29.78,
+    "phrase_end": true
+   },
+   {
+    "w": "hai",
+    "s": 29.92,
+    "e": 30.05,
+    "phrase_end": false
+   },
+   {
+    "w": "trăm",
+    "s": 30.05,
+    "e": 30.18,
+    "phrase_end": false
+   },
+   {
+    "w": "nghìn",
+    "s": 30.18,
+    "e": 30.4,
+    "phrase_end": false
+   },
+   {
+    "w": "một",
+    "s": 30.4,
+    "e": 30.52,
+    "phrase_end": false
+   },
+   {
+    "w": "đĩa,",
+    "s": 30.52,
+    "e": 30.8,
+    "phrase_end": true
+   },
+   {
+    "w": "bưng",
+    "s": 31.06,
+    "e": 31.2,
+    "phrase_end": false
+   },
+   {
+    "w": "ra",
+    "s": 31.2,
+    "e": 31.4,
+    "phrase_end": false
+   },
+   {
+    "w": "còn",
+    "s": 31.4,
+    "e": 31.6,
+    "phrase_end": false
+   },
+   {
+    "w": "xèo",
+    "s": 31.6,
+    "e": 31.88,
+    "phrase_end": false
+   },
+   {
+    "w": "xèo",
+    "s": 31.88,
+    "e": 32.16,
+    "phrase_end": false
+   },
+   {
+    "w": "bốc",
+    "s": 32.16,
+    "e": 32.32,
+    "phrase_end": false
+   },
+   {
+    "w": "khói,",
+    "s": 32.32,
+    "e": 32.68,
+    "phrase_end": true
+   },
+   {
+    "w": "tiêu",
+    "s": 32.76,
+    "e": 32.98,
+    "phrase_end": false
+   },
+   {
+    "w": "xanh",
+    "s": 32.98,
+    "e": 33.2,
+    "phrase_end": false
+   },
+   {
+    "w": "nguyên",
+    "s": 33.2,
+    "e": 33.5,
+    "phrase_end": false
+   },
+   {
+    "w": "chùm",
+    "s": 33.5,
+    "e": 33.76,
+    "phrase_end": false
+   },
+   {
+    "w": "thơm",
+    "s": 33.76,
+    "e": 34.04,
+    "phrase_end": false
+   },
+   {
+    "w": "lừng.",
+    "s": 34.04,
+    "e": 34.3,
+    "phrase_end": true
+   },
+   {
+    "w": "Cuối",
+    "s": 34.5,
+    "e": 34.8,
+    "phrase_end": false
+   },
+   {
+    "w": "cùng,",
+    "s": 34.8,
+    "e": 35.02,
+    "phrase_end": true
+   },
+   {
+    "w": "trâu",
+    "s": 35.24,
+    "e": 35.42,
+    "phrase_end": false
+   },
+   {
+    "w": "cuốn",
+    "s": 35.42,
+    "e": 35.66,
+    "phrase_end": false
+   },
+   {
+    "w": "cải",
+    "s": 35.66,
+    "e": 35.86,
+    "phrase_end": false
+   },
+   {
+    "w": "xanh,",
+    "s": 35.86,
+    "e": 36.16,
+    "phrase_end": true
+   },
+   {
+    "w": "hai",
+    "s": 36.3,
+    "e": 36.36,
+    "phrase_end": false
+   },
+   {
+    "w": "trăm",
+    "s": 36.36,
+    "e": 36.42,
+    "phrase_end": false
+   },
+   {
+    "w": "rưỡi,",
+    "s": 36.42,
+    "e": 36.48,
+    "phrase_end": true
+   },
+   {
+    "w": "lá",
+    "s": 37.02,
+    "e": 37.28,
+    "phrase_end": false
+   },
+   {
+    "w": "cải",
+    "s": 37.28,
+    "e": 37.56,
+    "phrase_end": false
+   },
+   {
+    "w": "cuốn",
+    "s": 37.56,
+    "e": 37.8,
+    "phrase_end": false
+   },
+   {
+    "w": "thịt",
+    "s": 37.8,
+    "e": 38.02,
+    "phrase_end": false
+   },
+   {
+    "w": "trâu",
+    "s": 38.02,
+    "e": 38.24,
+    "phrase_end": false
+   },
+   {
+    "w": "chấm",
+    "s": 38.24,
+    "e": 38.5,
+    "phrase_end": false
+   },
+   {
+    "w": "nước",
+    "s": 38.5,
+    "e": 38.62,
+    "phrase_end": false
+   },
+   {
+    "w": "chấm",
+    "s": 38.62,
+    "e": 38.88,
+    "phrase_end": false
+   },
+   {
+    "w": "cay",
+    "s": 38.88,
+    "e": 39.08,
+    "phrase_end": false
+   },
+   {
+    "w": "cay,",
+    "s": 39.08,
+    "e": 39.32,
+    "phrase_end": true
+   },
+   {
+    "w": "ăn",
+    "s": 39.5,
+    "e": 39.66,
+    "phrase_end": false
+   },
+   {
+    "w": "hoài",
+    "s": 39.66,
+    "e": 39.98,
+    "phrase_end": false
+   },
+   {
+    "w": "không",
+    "s": 39.98,
+    "e": 40.14,
+    "phrase_end": false
+   },
+   {
+    "w": "ngán.",
+    "s": 40.14,
+    "e": 40.44,
+    "phrase_end": true
+   },
+   {
+    "w": "Ai",
+    "s": 40.62,
+    "e": 40.84,
+    "phrase_end": false
+   },
+   {
+    "w": "ở",
+    "s": 40.84,
+    "e": 40.96,
+    "phrase_end": false
+   },
+   {
+    "w": "Từ",
+    "s": 40.96,
+    "e": 41.08,
+    "phrase_end": false
+   },
+   {
+    "w": "Sơn",
+    "s": 41.08,
+    "e": 41.34,
+    "phrase_end": false
+   },
+   {
+    "w": "mà",
+    "s": 41.34,
+    "e": 41.48,
+    "phrase_end": false
+   },
+   {
+    "w": "chưa",
+    "s": 41.48,
+    "e": 41.64,
+    "phrase_end": false
+   },
+   {
+    "w": "ăn",
+    "s": 41.64,
+    "e": 41.86,
+    "phrase_end": false
+   },
+   {
+    "w": "thì",
+    "s": 41.86,
+    "e": 42.02,
+    "phrase_end": false
+   },
+   {
+    "w": "tự",
+    "s": 42.02,
+    "e": 42.26,
+    "phrase_end": false
+   },
+   {
+    "w": "xem",
+    "s": 42.26,
+    "e": 42.46,
+    "phrase_end": false
+   },
+   {
+    "w": "lại",
+    "s": 42.46,
+    "e": 42.62,
+    "phrase_end": false
+   },
+   {
+    "w": "mình",
+    "s": 42.62,
+    "e": 42.78,
+    "phrase_end": false
+   },
+   {
+    "w": "đi",
+    "s": 42.78,
+    "e": 42.92,
+    "phrase_end": false
+   },
+   {
+    "w": "nha.",
+    "s": 42.92,
+    "e": 43.18,
+    "phrase_end": true
+   },
+   {
+    "w": "Trâu",
+    "s": 43.36,
+    "e": 43.62,
+    "phrase_end": false
+   },
+   {
+    "w": "Trà",
+    "s": 43.62,
+    "e": 43.86,
+    "phrase_end": false
+   },
+   {
+    "w": "Giang,",
+    "s": 43.86,
+    "e": 44.1,
+    "phrase_end": true
+   },
+   {
+    "w": "Lê",
+    "s": 44.26,
+    "e": 44.4,
+    "phrase_end": false
+   },
+   {
+    "w": "Quang",
+    "s": 44.4,
+    "e": 44.58,
+    "phrase_end": false
+   },
+   {
+    "w": "Đạo,",
+    "s": 44.58,
+    "e": 44.84,
+    "phrase_end": true
+   },
+   {
+    "w": "đi",
+    "s": 45.0,
+    "e": 45.1,
+    "phrase_end": false
+   },
+   {
+    "w": "ngay",
+    "s": 45.1,
+    "e": 45.42,
+    "phrase_end": false
+   },
+   {
+    "w": "kẻo",
+    "s": 45.42,
+    "e": 45.7,
+    "phrase_end": false
+   },
+   {
+    "w": "hết",
+    "s": 45.7,
+    "e": 45.9,
+    "phrase_end": false
+   },
+   {
+    "w": "trâu",
+    "s": 45.9,
+    "e": 46.1,
+    "phrase_end": false
+   },
+   {
+    "w": "tươi!",
+    "s": 46.1,
+    "e": 46.4,
+    "phrase_end": true
+   }
+  ],
+  "sfx": [
+   {
+    "at": 0.2,
+    "file": "sfx/pop-whoosh.wav",
+    "volume": 0.1
+   },
+   {
+    "at": 2.3,
+    "file": "sfx/small-sweep.wav",
+    "volume": 0.08
+   },
+   {
+    "at": 8.1,
+    "file": "sfx/pop-whoosh.wav",
+    "volume": 0.1
+   },
+   {
+    "at": 10.9,
+    "file": "sfx/bubble-pop.wav",
+    "volume": 0.143
+   },
+   {
+    "at": 15.5,
+    "file": "sfx/small-sweep.wav",
+    "volume": 0.08
+   },
+   {
+    "at": 19.5,
+    "file": "sfx/pop-whoosh.wav",
+    "volume": 0.1
+   },
+   {
+    "at": 19.65,
+    "file": "sfx/correct-tone.wav",
+    "volume": 0.062
+   },
+   {
+    "at": 22.2,
+    "file": "sfx/type-click.wav",
+    "volume": 0.157
+   },
+   {
+    "at": 25.0,
+    "file": "sfx/bubble-pop.wav",
+    "volume": 0.143
+   },
+   {
+    "at": 28.9,
+    "file": "sfx/pop-whoosh.wav",
+    "volume": 0.1
+   },
+   {
+    "at": 29.049999999999997,
+    "file": "sfx/correct-tone.wav",
+    "volume": 0.062
+   },
+   {
+    "at": 31.6,
+    "file": "sfx/type-click.wav",
+    "volume": 0.157
+   },
+   {
+    "at": 35.2,
+    "file": "sfx/pop-whoosh.wav",
+    "volume": 0.1
+   },
+   {
+    "at": 35.35,
+    "file": "sfx/correct-tone.wav",
+    "volume": 0.062
+   },
+   {
+    "at": 40.6,
+    "file": "sfx/bubble-pop.wav",
+    "volume": 0.143
+   },
+   {
+    "at": 43.4,
+    "file": "sfx/small-sweep.wav",
+    "volume": 0.08
+   },
+   {
+    "at": 2.18,
+    "file": "sfx/short-sweep.wav",
+    "volume": 0.12
+   }
+  ],
+  "accent": [
+   "+",
+   "1",
+   "200K/ĐĨA",
+   "250K/ĐĨA",
+   "600K/NỒI",
+   "BỐC",
+   "DAI",
+   "DẪN",
+   "HƯỚNG",
+   "KHÓI",
+   "KHÔNG",
+   "LÊ",
+   "LẠI",
+   "MÌNH",
+   "MỀM",
+   "MỎNG",
+   "NHIỆT",
+   "QUANG",
+   "SƠN",
+   "SỐ",
+   "TANG",
+   "THÁI",
+   "THỰC",
+   "TÌNH",
+   "TỪ",
+   "TỰ",
+   "XE",
+   "XEM",
+   "ĐÔNG",
+   "ĐẠO",
+   "ĐỖ",
+   "ẨM"
+  ],
+  "thumb": {
+   "bg": "bg1.mp4",
+   "zoom": 1.0,
+   "at": 22.6,
+   "label": "Trải nghiệm Từ Sơn",
+   "l1": "TRÂU TƯƠI",
+   "l2": "SỐ 1 TỪ SƠN",
+   "sub": "NHÚNG MẺ 600K"
+  }
+ }
+}

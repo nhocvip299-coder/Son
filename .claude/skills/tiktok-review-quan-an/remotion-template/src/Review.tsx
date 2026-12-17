@@ -16,7 +16,7 @@ export type Word = { w: string; s: number; e: number; phrase_end: boolean };
 export type Title = { at: number; dur: number; effect: "zoomPunch" | "popBounce" | "slideMask" | "typewriter"; text: string; y?: number };
 export type Badge = { from: number; to: number; speed: number };
 export type Sfx = { at: number; file: string; volume: number };
-export type VideoData = { duration: number; bg: string; vo: string; titles: Title[]; badges: Badge[]; words: Word[]; sfx: Sfx[] };
+export type VideoData = { duration: number; bg: string; vo: string; titles: Title[]; badges: Badge[]; words: Word[]; sfx: Sfx[]; accent?: string[] };
 
 const YEL = "#FFD21F";
 const FONT = "Phudu";
@@ -240,6 +240,45 @@ const paginate = (words: Word[]) => {
   return pages;
 };
 
+
+// Bản "chạy chữ từng chữ": mỗi lúc chỉ 1 từ đang đọc, bật vào + phát sáng (CapCut), từ nằm trong *...* của title -> vàng
+const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+const WbwWord: React.FC<{ w: Word; dur: number; accent: boolean }> = ({ w, dur, accent }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const sp = spring({ frame: f, fps, config: { damping: 12, stiffness: 260, mass: 0.5 } });
+  const out = interpolate(f, [dur - 3, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const text = w.w.replace(/[.,!?:;]+$/, "");
+  const color = accent ? YEL : "#fff";
+  const size = Math.min(124, Math.floor(900 / Math.max(3, [...text].length * 0.58)));
+  return (
+    <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", top: 1390 - size * 0.2 }}>
+      <div style={{ ...textBase(size), color, opacity: Math.min(1, sp * 1.4) * out, scale: `${interpolate(sp, [0, 1], [0.6, 1])}`, translate: `0 ${interpolate(sp, [0, 1], [18, 0])}px`, filter: `drop-shadow(0 0 10px ${color}99) drop-shadow(0 0 24px ${color}44)` }}>
+        {text}
+      </div>
+    </AbsoluteFill>
+  );
+};
+const WordByWordCaptions: React.FC<{ words: Word[]; accent: string[] }> = ({ words, accent }) => {
+  const { fps } = useVideoConfig();
+  const A = new Set(accent.map(norm));
+  return (
+    <>
+      {words.map((w, i) => {
+        const from = Math.round(w.s * fps);
+        const next = words[i + 1];
+        const end = Math.min(next ? next.s : w.e + 0.6, w.e + 0.6);
+        const dur = Math.max(2, Math.round(end * fps) - from);
+        return (
+          <Sequence key={`w${i}`} from={from} durationInFrames={dur} name={`W ${w.w}`}>
+            <WbwWord w={w} dur={dur} accent={A.has(norm(w.w)) || /\d/.test(w.w)} />
+          </Sequence>
+        );
+      })}
+    </>
+  );
+};
+
 const FastBadge: React.FC<{ speed: number; dur: number }> = ({ speed, dur }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -253,7 +292,7 @@ const FastBadge: React.FC<{ speed: number; dur: number }> = ({ speed, dur }) => 
   );
 };
 
-export const Review: React.FC<{ data: VideoData }> = ({ data }) => {
+export const Review: React.FC<{ data: VideoData; wordByWord?: boolean }> = ({ data, wordByWord }) => {
   const { fps } = useVideoConfig();
   const F = (s: number) => Math.round(s * fps);
   const pages = paginate(data.words);
@@ -266,7 +305,8 @@ export const Review: React.FC<{ data: VideoData }> = ({ data }) => {
           <FastBadge speed={b.speed} dur={F(b.to) - F(b.from)} />
         </Sequence>
       ))}
-      {pages.map((p, i) => {
+      {wordByWord ? <WordByWordCaptions words={data.words} accent={data.accent ?? []} /> : null}
+      {!wordByWord && pages.map((p, i) => {
         const st = p[0].s;
         const next = pages[i + 1];
         const endS = next ? Math.min(next[0].s, p[p.length - 1].e + 0.4) : p[p.length - 1].e + 0.4;

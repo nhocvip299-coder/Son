@@ -61,6 +61,7 @@ if mode == "prep":
                 sfx.append({"at": s["t"][0], "file": "sfx/short-sweep.wav", "volume": gain("short-sweep.wav")})
         d = {"duration": V["segments"][-1]["t"][1], "bg": f"bg{n}.mp4", "vo": f"vo{n}.wav", "titles": V["titles"], "badges": badges,
              "words": [{"w": w["w"], "s": w["s"], "e": w["e"], "phrase_end": w["phrase_end"]} for w in Wd["words"]], "sfx": sfx}
+        d["accent"] = sorted({w for t in V["titles"] for m in re.findall(r"\*([^*]+)\*", t["text"]) for w in m.split()})
         if V.get("thumb"):
             d["thumb"] = {"bg": f"bg{n}.mp4", "zoom": 1.0, **V["thumb"]}
         out["V" + n] = d
@@ -76,21 +77,25 @@ for k in keys:
         ins = []
         for fr in frames:
             p = os.path.join(R, "stills", f"{k}_{fr}.png")
-            run([NPX, "remotion", "still", "src/index.ts", comp, p, f"--frame={fr}", "--scale=0.33"], cwd=R, shell=os.name == "nt")
+            run([NPX, "remotion", "still", "src/index.ts", os.environ.get("COMP") or comp, p, f"--frame={fr}", "--scale=0.33"], cwd=R, shell=os.name == "nt")
             ins += ["-i", p]
         cols = 6; m = len(frames)
         layout = "|".join(f"{'+'.join(['w0']*(i%cols)) or '0'}_{'+'.join(['h0']*(i//cols)) or '0'}" for i in range(m))
         run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", f"xstack=inputs={m}:layout={layout}:fill=black" if m > 1 else "null",
              os.path.join(KT, f"video-{n}-cac-moc-chu.jpg")])
     elif mode == "final":
-        raw = os.path.join(R, "out", f"{k}.mp4"); os.makedirs(os.path.dirname(raw), exist_ok=True)
-        run([NPX, "remotion", "render", "src/index.ts", comp, raw, "--codec=h264", "--crf=16", "--x264-preset=medium",
-             "--audio-codec=aac", "--audio-bitrate=320k", "--concurrency=50%"], cwd=R, shell=os.name == "nt")
-        final = os.path.join(proj, V["out"] + ".mp4")
-        run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000",
-             "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", final])
-        run(["ffmpeg", "-v", "error", "-y", "-i", final, "-vf", "fps=30", "-c:v", "libx264", "-b:v", "3400k", "-maxrate", "3800k",
-             "-bufsize", "7M", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", os.path.join(KT, f"xem-nhanh-video-{n}.mp4")])
+        # bản thường (V) + bản chạy chữ từng chữ (W) — WBW=0 để bỏ bản W
+        for c, suf, kt in [(comp, "", f"xem-nhanh-video-{n}.mp4"), ("W" + n, "-chu-tung-chu", f"xem-nhanh-video-{n}-chu-tung-chu.mp4")]:
+            if suf and os.environ.get("WBW") == "0":
+                continue
+            raw = os.path.join(R, "out", f"{c}.mp4"); os.makedirs(os.path.dirname(raw), exist_ok=True)
+            run([NPX, "remotion", "render", "src/index.ts", c, raw, "--codec=h264", "--crf=16", "--x264-preset=medium",
+                 "--audio-codec=aac", "--audio-bitrate=320k", "--concurrency=" + os.environ.get("CONC", "50%")], cwd=R, shell=os.name == "nt")
+            final = os.path.join(proj, V["out"] + suf + ".mp4")
+            run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000",
+                 "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", final])
+            run(["ffmpeg", "-v", "error", "-y", "-i", final, "-vf", "fps=30", "-c:v", "libx264", "-b:v", "3400k", "-maxrate", "3800k",
+                 "-bufsize", "7M", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", os.path.join(KT, kt)])
         if V.get("thumb"):
             run([NPX, "remotion", "still", "src/index.ts", "T" + n, os.path.join(proj, V["out"] + "-thumbnail.jpg"),
                  "--image-format=jpeg", "--jpeg-quality=92"], cwd=R, shell=os.name == "nt")

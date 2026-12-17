@@ -18,12 +18,13 @@ new FontFace("Phudu", `url(${staticFile("fonts/Phudu.ttf")})`, { weight: "100 90
 
 type Entry = VideoData & { thumb?: ThumbProps };
 const D = data as unknown as Record<string, Entry>;
-// V1, V2... = video; T1, T2... = thumbnail (1 khung)
+// V1, V2... = video; W1, W2... = bản chạy chữ từng chữ; T1, T2... = thumbnail (1 khung)
 export const RemotionRoot: React.FC = () => (
   <>
     {Object.entries(D).map(([id, d]) => (
       <React.Fragment key={id}>
         <Composition id={id} component={Review} defaultProps={{ data: d }} durationInFrames={Math.round(d.duration * 60)} fps={60} width={1080} height={1920} />
+        <Composition id={id.replace("V", "W")} component={Review} defaultProps={{ data: d, wordByWord: true }} durationInFrames={Math.round(d.duration * 60)} fps={60} width={1080} height={1920} />
         {d.thumb ? (
           <Composition id={id.replace("V", "T")} component={Thumb} defaultProps={d.thumb} durationInFrames={1} fps={60} width={1080} height={1920} />
         ) : null}

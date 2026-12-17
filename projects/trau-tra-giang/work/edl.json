@@ -1,0 +1,307 @@
+{
+ "src": "/home/user/Son/inputs/trau-tra-giang",
+ "videos": {
+  "v1": {
+   "vo": "vo1.mp3",
+   "tempo": 1.0,
+   "words": "words1.json",
+   "out": "Trau-Tra-Giang-video-1",
+   "thumb": {
+    "at": 22.6,
+    "label": "Trải nghiệm Từ Sơn",
+    "l1": "TRÂU TƯƠI",
+    "l2": "SỐ 1 TỪ SƠN",
+    "sub": "NHÚNG MẺ 600K"
+   },
+   "segments": [
+    {
+     "t": [
+      0,
+      2.18
+     ],
+     "clip": "A001_12161840_C080.mov",
+     "a": 6.2,
+     "note": "HOOK: chảo tiêu xanh bốc khói",
+     "zoom": [
+      1.08,
+      1.18
+     ]
+    },
+    {
+     "t": [
+      2.18,
+      5.8
+     ],
+     "clip": "A001_12161834_C076.mov",
+     "a": 0.0,
+     "note": "đường đi Lê Quang Đạo (x3)",
+     "speed": 3
+    },
+    {
+     "t": [
+      5.8,
+      8.08
+     ],
+     "clip": "A001_12161835_C077.mov",
+     "a": 0.3,
+     "note": "biển trâu tươi trâu giật",
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "t": [
+      8.08,
+      10.8
+     ],
+     "clip": "A001_12161833_C074.mov",
+     "a": 3.6,
+     "note": "biển SỐ 1 TỪ SƠN",
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "t": [
+      10.8,
+      14.88
+     ],
+     "clip": "A001_12161833_C075.mov",
+     "a": 0.6,
+     "note": "vỉa hè, chỗ đỗ xe",
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "t": [
+      14.88,
+      16.9
+     ],
+     "clip": "A001_12161829_C072.mov",
+     "a": 0.3,
+     "note": "trong quán",
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "t": [
+      16.9,
+      19.4
+     ],
+     "clip": "A001_12161830_C073.mov",
+     "a": 2.0,
+     "note": "xem menu",
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "t": [
+      19.4,
+      22.16
+     ],
+     "clip": "A001_12161838_C079.mov",
+     "a": 0.4,
+     "note": "nồi lẩu mẻ",
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "t": [
+      22.16,
+      24.28
+     ],
+     "clip": "A001_12161835_C078.mov",
+     "a": 0.6,
+     "note": "đĩa trâu tươi đỏ au",
+     "zoom": [
+      1.05,
+      1.18
+     ]
+    },
+    {
+     "t": [
+      24.28,
+      27.98
+     ],
+     "clip": "A001_12161838_C079.mov",
+     "a": 8.8,
+     "note": "nhúng trâu, vớt",
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "t": [
+      27.98,
+      31.06
+     ],
+     "clip": "A001_12161840_C080.mov",
+     "a": 0.3,
+     "note": "trâu sốt tiêu xanh",
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "t": [
+      31.06,
+      34.5
+     ],
+     "clip": "A001_12161840_C080.mov",
+     "a": 3.4,
+     "note": "xèo xèo bốc khói",
+     "zoom": [
+      1.08,
+      1.2
+     ]
+    },
+    {
+     "t": [
+      34.5,
+      37.02
+     ],
+     "clip": "A001_12161844_C081.mov",
+     "a": 0.5,
+     "note": "trâu cuốn cải xanh",
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "t": [
+      37.02,
+      40.62
+     ],
+     "clip": "A001_12161844_C081.mov",
+     "a": 3.8,
+     "note": "lá cải, bánh, thịt trâu",
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "t": [
+      40.62,
+      43.36
+     ],
+     "clip": "A001_12161835_C078.mov",
+     "a": 6.0,
+     "note": "cả bàn lẩu",
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "t": [
+      43.36,
+      47.2
+     ],
+     "clip": "A001_12161835_C077.mov",
+     "a": 1.5,
+     "note": "mặt tiền - CTA",
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ],
+   "titles": [
+    {
+     "at": 0.2,
+     "dur": 2.0,
+     "effect": "zoomPunch",
+     "text": "TRẢI NGHIỆM|*ẨM THỰC TỪ SƠN*"
+    },
+    {
+     "at": 2.3,
+     "dur": 3.3,
+     "effect": "slideMask",
+     "text": "ĐỀN ĐÔ RẼ VÀO|*LÊ QUANG ĐẠO*"
+    },
+    {
+     "at": 8.1,
+     "dur": 2.6,
+     "effect": "zoomPunch",
+     "text": "TRÂU TRÀ GIANG|*SỐ 1 TỪ SƠN*",
+     "y": 1000
+    },
+    {
+     "at": 10.9,
+     "dur": 3.4,
+     "effect": "popBounce",
+     "text": "CÓ NGƯỜI|*HƯỚNG DẪN ĐỖ XE*"
+    },
+    {
+     "at": 15.5,
+     "dur": 3.0,
+     "effect": "slideMask",
+     "text": "NHÂN VIÊN|*ĐÔNG + NHIỆT TÌNH*"
+    },
+    {
+     "at": 19.5,
+     "dur": 2.6,
+     "effect": "zoomPunch",
+     "text": "TRÂU NHÚNG MẺ|*600K/NỒI*"
+    },
+    {
+     "at": 22.2,
+     "dur": 2.0,
+     "effect": "typewriter",
+     "text": "ĐỎ AU|*THÁI MỎNG TANG*"
+    },
+    {
+     "at": 25.0,
+     "dur": 2.9,
+     "effect": "popBounce",
+     "text": "MẺ CHUA THANH|*MỀM KHÔNG DAI*"
+    },
+    {
+     "at": 28.9,
+     "dur": 2.6,
+     "effect": "zoomPunch",
+     "text": "TRÂU SỐT TIÊU XANH|*200K/ĐĨA*"
+    },
+    {
+     "at": 31.6,
+     "dur": 2.7,
+     "effect": "typewriter",
+     "text": "XÈO XÈO|*BỐC KHÓI*"
+    },
+    {
+     "at": 35.2,
+     "dur": 2.6,
+     "effect": "zoomPunch",
+     "text": "TRÂU CUỐN CẢI XANH|*250K/ĐĨA*"
+    },
+    {
+     "at": 40.6,
+     "dur": 2.6,
+     "effect": "popBounce",
+     "text": "CHƯA ĂN LÀ|*TỰ XEM LẠI MÌNH*"
+    },
+    {
+     "at": 43.4,
+     "dur": 3.6,
+     "effect": "slideMask",
+     "text": "TRÂU TRÀ GIANG|*LÊ QUANG ĐẠO*",
+     "y": 1000
+    }
+   ]
+  }
+ }
+}

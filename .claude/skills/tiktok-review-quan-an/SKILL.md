@@ -121,3 +121,8 @@ Gói gốc viết cho Windows (`D:\`, PowerShell, Chrome đã đăng nhập). Tr
 - **Giọng ElevenLabs:** không có Chrome đăng nhập ở đây → người dùng tự tạo giọng và gửi file mp3 (upload hoặc link Drive). Không tự nhập mật khẩu/API key.
 - **Hẹn giờ TikTok (bước 10):** không làm được từ cloud nếu không có máy người dùng gắn vào; gửi video + thumbnail + caption để người dùng tự đăng.
 - **Theo CLAUDE.md của repo:** luôn xuất thêm bản "chạy chữ từng chữ" (`WordByWord`, `src/styles/textPresets/capcut/`); SFX phải nghe rõ trên giọng (đo năng lượng cao tần quanh mốc SFX — mức -22 dB mặc định có thể phải nâng); bản xem nhanh gửi qua SendUserFile (~60 MB được, không cần ép <30 MB).
+- **Căn từ chính xác hơn (ưu tiên trên cloud):** chạy Whisper large-v3-turbo (faster-whisper, `HF_HUB_DISABLE_XET=1` vì host xethub bị chặn; đưa âm thanh dạng float32 16 kHz thay vì đường dẫn) → `asr.json`, rồi
+  `python3 -I scripts/asr_to_words.py kich-ban/video1.txt work/asr.json <tempo> work/words1.json <giây>`: giữ đúng chữ kịch bản, lấy mốc giờ của Whisper (đạt ~98% từ khớp). Cũng dùng để nhận ra file giọng thuộc kịch bản nào. `align.py` chỉ là phương án dự phòng.
+- **Bản chạy chữ từng chữ:** template có composition `W1, W2…` (mỗi lúc 1 từ, Phudu, bật vào + phát sáng; từ nằm trong `*...*` của title và số thì vàng). `render.py final` render cả `V` và `W` → `<out>.mp4` và `<out>-chu-tung-chu.mp4` (+ bản xem nhanh). `WBW=0` để bỏ, `CONC=3` để chỉnh luồng render. Ảnh mốc chữ bản W: `COMP=W1 render.py ... stills`.
+- **Chromium:** `remotion.config.ts` trong template trỏ tới headless shell có sẵn ở `/opt/pw-browsers` (remotion.media bị chặn); trên Windows không có file đó thì Remotion tự tải như cũ.
+- **Title đè biển hiệu:** thêm `"y": 1000` vào title để hạ xuống (mặc định 520).

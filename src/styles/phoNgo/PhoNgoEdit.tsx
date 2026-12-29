@@ -260,8 +260,8 @@ const eventsD = (cues: PnCue[], extra: Ev[]): Ev[] => {
     else if (c.type === "so") ev.push({ ms: c.at, n: num++ % 2 ? "unlock" : "levelup", vol: 0.75, strong: true });
     else if (c.type === "huyhieu" || c.type === "thanh") ev.push({ ms: c.at, n: "reward", vol: 0.75, strong: true });
     else if (c.type === "the") c.rows.forEach((r) => ev.push({ ms: r.at, n: "coin", vol: 0.75, strong: true }));
-    else if (c.type === "nut") ev.push({ ms: c.at, n: "click", vol: 1, strong: true }, { ms: c.at, n: "choir", vol: 0.65, strong: true });
-    else ev.push({ ms: (c.big.find((w) => w.v) ?? c.big[0]).at, n: "click", vol: 1 });
+    else if (c.type === "nut") ev.push({ ms: c.at, n: "click", vol: 0.65, strong: true }, { ms: c.at, n: "choir", vol: 0.65, strong: true });
+    else ev.push({ ms: (c.big.find((w) => w.v) ?? c.big[0]).at, n: "click", vol: 0.65 });
   }
   return ev.filter((e) => e.strong || !ev.some((o) => o.strong && Math.abs(o.ms - e.ms) < 350));
 };

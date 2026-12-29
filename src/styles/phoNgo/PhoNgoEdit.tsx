@@ -199,15 +199,16 @@ const Nut: React.FC<{ c: Extract<PnCue, { type: "nut" }> }> = ({ c }) => {
 };
 
 /** Ba dai quet trai -> phai; tai `at` dai nau phu kin khung (doi khung hinh ngay luc do). */
-export const DAI_MS = 380;
+export const DAI_MS = 300;
 const Dai: React.FC<{ c: Extract<PnCue, { type: "dai" }> }> = ({ c }) => {
   const ms = useMs();
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
       {[PN.gold, PN.orange, PN.wood].map((col, i) => {
-        const lag = (i - 1) * 55;
-        const e = interpolate(ms, [c.at - DAI_MS + lag, c.at + lag * 0.2], [-135, 0], { ...clamp, easing: Easing.out(Easing.cubic) });
-        const o = interpolate(ms, [c.at + 30 + (2 - i) * 55, c.at + DAI_MS + (2 - i) * 40], [0, 135], { ...clamp, easing: Easing.in(Easing.cubic) });
+        // vang vao truoc – ra sau, nau vao sau – ra truoc; toc do gan deu nen chi kin khung vai khung hinh
+        const lag = (2 - i) * 45;
+        const e = interpolate(ms, [c.at - DAI_MS - lag, c.at - lag], [-140, 0], { ...clamp, easing: Easing.bezier(0.3, 0.1, 0.7, 0.8) });
+        const o = interpolate(ms, [c.at + lag, c.at + DAI_MS + lag], [0, 140], { ...clamp, easing: Easing.bezier(0.3, 0.2, 0.7, 0.9) });
         return <div key={col} style={{ position: "absolute", left: "-12%", width: "124%", top: 0, bottom: 0, translate: `${e + o}% 0`, transform: "skewX(-9deg)", background: `linear-gradient(90deg, rgba(0,0,0,.25), transparent 12% 88%, rgba(255,255,255,.18)), ${col}` }} />;
       })}
     </AbsoluteFill>

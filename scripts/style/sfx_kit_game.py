@@ -1,8 +1,9 @@
 """Bo SFX "D – game/reward": tu tong hop lai 10 am theo so do (cao do, nhip, dai tan) cua mau TikTok
 @vietanh.videoeditor "10 sound effects – phan 2". KHONG cat am thanh goc (co am ban quyen: Iron Man, Epidemic Sound).
   click woosh reward blast chan riser coin levelup unlock choir  ->  public/sfx/vd-d-<ten>.wav (48 kHz stereo)
-Dung: python3 scripts/style/sfx_kit_game.py   (can numpy)
+Dung: python3 scripts/style/sfx_kit_game.py [wav mau 48 kHz stereo de do lai duong bao]   (can numpy)
 """
+import sys
 import wave
 from pathlib import Path
 import numpy as np
@@ -42,14 +43,58 @@ def bell(n, s, d, bright=1.0):
     f = hz(n) if isinstance(n, str) else n; t = T(s)
     y = sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t / (d * q)) for k, a, q in ((1, 1, 1), (2, 0.38 * bright, 0.7), (3, 0.14 * bright, 0.45), (5.09, 0.12 * bright, 0.3)))
     return y * np.clip(t / 0.002, 0, 1)
-def save(name, y, peak=0.93, fade=0.06):
+# ---- "match EQ" theo thoi gian: nan am tu tong hop theo duong bao nang luong (1/6 quang tam x thoi gian) da do tu mau.
+# File sfx_kit_game_env.npz chi chua duong bao da lam min (khong chua am thanh). Tao lai: them tham so <wav mau>.
+SEG = dict(click=(.05, .36), woosh=(.45, 1.2), reward=(1.255, 1.9), blast=(1.97, 2.72), chan=(2.84, 4.4), riser=(4.42, 5.17), coin=(5.32, 6.42), levelup=(6.44, 8.13), unlock=(8.175, 9.98), choir=(9.99, 12.93))
+ENV = Path(__file__).with_name("sfx_kit_game_env.npz")
+NB = 62
+CF = 25 * 2 ** (np.arange(NB) / 6)
+def win(name): return (512, 64) if name == "click" else (2048, 256)
+def stft(x, n, h):
+    x = np.pad(x, (n, n + (-len(x)) % h)); w = np.hanning(n + 1)[:n]
+    return np.array([np.fft.rfft(x[i : i + n] * w) for i in range(0, len(x) - n + 1, h)])
+def istft(S, n, h, L):
+    w = np.hanning(n + 1)[:n]; y = np.zeros(len(S) * h + n); d = np.zeros_like(y)
+    for i, X in enumerate(S):
+        y[i * h : i * h + n] += np.fft.irfft(X, n) * w; d[i * h : i * h + n] += w * w
+    return (y / np.maximum(d, 0.05))[n : n + L]
+def wmat(n):
+    f = np.fft.rfftfreq(n, 1 / SR); W = np.maximum(0, 1 - np.abs(np.log2(np.maximum(f, 12) / CF[:, None])) * 6)
+    for i in np.where(W.sum(1) == 0)[0]: W[i, np.argmin(np.abs(f - CF[i]))] = 1
+    return W / W.sum(1, keepdims=True), f
+def envl(x, name):
+    n, h = win(name); W, _ = wmat(n); return np.sqrt(np.abs(stft(x, n, h)) ** 2 @ W.T)
+if len(sys.argv) > 1:
+    with wave.open(sys.argv[1]) as w: R = np.frombuffer(w.readframes(w.getnframes()), "<i2").reshape(-1, w.getnchannels()).T / 32768
+    np.savez_compressed(ENV, **{k: np.stack([envl(c[int(a * SR) : int(b * SR)], k) for c in R]).astype("f2") for k, (a, b) in SEG.items()})
+TARGET = np.load(ENV)
+def match(y, name):
+    n, h = win(name); W, f = wmat(n); a, b = SEG[name]; L = int(b * SR) - int(a * SR); out = []
+    for ch in (0, 1):
+        x = np.pad(y[ch], (0, max(0, L - len(y[ch]))))[:L]
+        x = x / np.abs(x).max() + 2e-3 * np.random.default_rng(5 + ch).standard_normal(L)  # nen nhieu nhe de moi dai deu co chat lieu
+        tgt = TARGET[name][ch].astype(float)
+        for _ in range(3):
+            S = stft(x, n, h); e = np.sqrt(np.abs(S) ** 2 @ W.T); m = min(len(e), len(tgt))
+            g = np.clip(tgt[:m] / (e[:m] + 1e-5), 0, 60)
+            G = np.array([np.interp(np.log2(np.maximum(f, 12)), np.log2(CF), r) for r in g])
+            x = istft(S[:m] * G, n, h, L)
+        out.append(x)
+    return np.stack(out)
+def loud(y):
+    """do to tuc thoi lon nhat (cua so 200 ms, loc gan giong tai nghe/loa dien thoai: 200 Hz tro len)"""
+    m = band(y.mean(0), 200, 12000); k = int(0.2 * SR); m = np.pad(m, (0, max(0, k - len(m))))
+    c = np.cumsum(np.r_[0, m**2]); return 10 * np.log10(((c[k:] - c[:-k]) / k).max() + 1e-12)
+def save(name, y, peak=0.95, fade=0.03):
     y = np.atleast_2d(y); y = np.repeat(y, 2, 0) if len(y) == 1 else y
-    y = np.tanh(1.25 * y / np.abs(y).max()); y *= peak / np.abs(y).max()
+    y = match(y, name)
+    g = min(10 ** ((-15 - loud(y)) / 20), 2.2 * peak / np.abs(y).max())  # cung do to; dinh vuot thi go mem
+    y = y * g; y = np.where(np.abs(y) > 0.6, np.sign(y) * (0.6 + 0.35 * np.tanh((np.abs(y) - 0.6) / 0.35)), y)
     n = int(SR * fade); y[:, -n:] *= np.linspace(1, 0, n)
     with wave.open(str(OUT / f"vd-d-{name}.wav"), "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((y.T * 32767).astype("<i2").tobytes())
-    print(name, round(y.shape[1] / SR, 2), "s")
+    print(name, round(y.shape[1] / SR, 2), "s, do to", round(loud(y), 1))
 
 # 1. MOUSE CLICK: nhan + nha, cach 105 ms
 def tick(f, g): return g * (2.2 * noise(0.03, 2500, 14000) * dec(0.03, 0.0004, 0.0035) + 0.8 * np.sin(2 * np.pi * f * T(0.03)) * dec(0.03, 0.0005, 0.005) + 0.4 * np.sin(2 * np.pi * 420 * T(0.03)) * dec(0.03, 0.001, 0.006))

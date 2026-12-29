@@ -4,13 +4,13 @@
   "fps": 60,
   "durationMs": 40080,
   "voiceVolume": 0.5,
-  "sfxVolume": 0.8,
+  "sfxVolume": 0.85,
   "sfxKit": "d",
   "extraSfx": [
    {
     "ms": 24120,
     "n": "blast",
-    "vol": 0.3
+    "vol": 0.6
    }
   ],
   "shots": [

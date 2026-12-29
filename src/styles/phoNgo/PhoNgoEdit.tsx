@@ -255,12 +255,12 @@ const eventsD = (cues: PnCue[], extra: Ev[]): Ev[] => {
   const ev: Ev[] = extra.map((e) => ({ ...e, strong: true }));
   let num = 0;
   for (const c of cues) {
-    if (c.type === "tieude") ev.push({ ms: c.at, n: "chan", vol: 1, strong: true });
-    else if (c.type === "dai") ev.push({ ms: c.at, n: "riser", vol: 0.55, pre: 740, strong: true }, { ms: c.at, n: "woosh", vol: 0.9, pre: 170, strong: true });
-    else if (c.type === "so") ev.push({ ms: c.at, n: num++ % 2 ? "unlock" : "levelup", vol: 0.46, strong: true });
-    else if (c.type === "huyhieu" || c.type === "thanh") ev.push({ ms: c.at, n: "reward", vol: 0.42, strong: true });
-    else if (c.type === "the") c.rows.forEach((r) => ev.push({ ms: r.at, n: "coin", vol: 0.42, strong: true }));
-    else if (c.type === "nut") ev.push({ ms: c.at, n: "click", vol: 0.9, strong: true }, { ms: c.at, n: "choir", vol: 0.38, strong: true });
+    if (c.type === "tieude") ev.push({ ms: c.at, n: "chan", vol: 0.85, strong: true });
+    else if (c.type === "dai") ev.push({ ms: c.at, n: "riser", vol: 0.6, pre: 740, strong: true }, { ms: c.at, n: "woosh", vol: 0.75, pre: 170, strong: true });
+    else if (c.type === "so") ev.push({ ms: c.at, n: num++ % 2 ? "unlock" : "levelup", vol: 0.75, strong: true });
+    else if (c.type === "huyhieu" || c.type === "thanh") ev.push({ ms: c.at, n: "reward", vol: 0.75, strong: true });
+    else if (c.type === "the") c.rows.forEach((r) => ev.push({ ms: r.at, n: "coin", vol: 0.75, strong: true }));
+    else if (c.type === "nut") ev.push({ ms: c.at, n: "click", vol: 1, strong: true }, { ms: c.at, n: "choir", vol: 0.65, strong: true });
     else ev.push({ ms: (c.big.find((w) => w.v) ?? c.big[0]).at, n: "click", vol: 1 });
   }
   return ev.filter((e) => e.strong || !ev.some((o) => o.strong && Math.abs(o.ms - e.ms) < 350));

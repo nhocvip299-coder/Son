@@ -10,6 +10,7 @@ import { CapcutPageCompare } from "./styles/textPresets/capcut/CapcutPageCompare
 import { CapcutSamples } from "./styles/textPresets/capcut/CapcutSamples";
 import { CapcutEdit, ccPlanDurationMs, type CcEditPlan } from "./styles/textPresets/capcut/CapcutEdit";
 import { HongDangEdit, hdPlanDurationMs, type HdPlan } from "./styles/hongDang/HongDangEdit";
+import { PhoNgoEdit, type PhoNgoPlan } from "./styles/phoNgo/PhoNgoEdit";
 import { EMPTY_PLAN, planDurationMs, type EditPlan } from "./compositions/plan";
 
 export const RemotionRoot: React.FC = () => {
@@ -55,6 +56,16 @@ export const RemotionRoot: React.FC = () => {
           fps: props.plan.fps,
           durationInFrames: Math.max(1, Math.round((hdPlanDurationMs(props.plan) / 1000) * props.plan.fps)),
         })}
+      />
+      <Composition
+        id="PhoNgoEdit"
+        component={PhoNgoEdit}
+        durationInFrames={60}
+        fps={60}
+        width={1080}
+        height={1920}
+        defaultProps={{ plan: { source: "demo/bg.mp4", fps: 60, durationMs: 1000, shots: [], cues: [] } as PhoNgoPlan }}
+        calculateMetadata={({ props }) => ({ fps: props.plan.fps, durationInFrames: Math.max(1, Math.round((props.plan.durationMs / 1000) * props.plan.fps)) })}
       />
       <Composition
         id="AutoEdit"

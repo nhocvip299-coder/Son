@@ -15,6 +15,8 @@ import "@fontsource/montserrat/900.css";
 import "@fontsource/dancing-script/600.css";
 import "@fontsource/playfair-display/700.css";
 import "@fontsource/playfair-display/500-italic.css";
+import "@fontsource/playfair-display/900.css";
+import "@fontsource/dancing-script/700.css";
 import "@fontsource/oswald/700.css";
 import "@fontsource/nunito/900.css";
 import "@fontsource/nunito/900-italic.css";
@@ -67,6 +69,8 @@ const SPECS: Array<[number, string, string?]> = [
   [500, "Noto Serif"],
   [500, "Playfair Display"],
   [300, "Public Sans", "italic"],
+  [900, "Playfair Display"],
+  [700, "Dancing Script"],
 ];
 // Chuoi mau phu ca 3 subset (latin, latin-ext, vietnamese) de trinh duyet tai du file
 const SAMPLE = "AaBb09 ĂăÂâĐđÊêÔôƠơƯư ẠạẢảẤấẦầẨẩẪẫẬậẮắẰằẲẳẴẵẶặ ỆệỐốỒồỔổỖỗỘộỚớỜờỞởỠỡỢợỨứỪừỬửỮữỰựỲỳỴỵỶỷỸỹ ŁłŚś₫";

@@ -54,7 +54,7 @@ const shots = [
   { startMs: T3, endMs: 34800, from: 1.02, to: 1.1, ox: 50, oy: 47 },
   { startMs: 34800, endMs: DUR + 500, from: 1.1, to: 1.2, ox: 45, oy: 45 },
 ];
-const base = { source: "inputs/ga-dong-tao/src.mp4", fps: 60, durationMs: DUR, voiceVolume: 0.5, sfxVolume: 0.42, sfxKit: "d", extraSfx: [{ ms: at(64), n: "blast", vol: 0.6 }], shots };
+const base = { source: "inputs/ga-dong-tao/src.mp4", fps: 60, durationMs: DUR, voiceVolume: 0.5, sfxVolume: 0.21, sfxKit: "d", extraSfx: [{ ms: at(64), n: "blast", vol: 0.6 }], shots };
 fs.writeFileSync(`${D}/plan.json`, JSON.stringify({ plan: { ...base, cues } }, null, 1));
 const words = [...W.slice(0, 11), ...g, ...W.slice(12)];
 fs.writeFileSync(`${D}/plan-chay-chu.json`, JSON.stringify({ plan: { ...base, cues: cues.filter((c) => c.type !== "pd"), words, wordsY: 1235, accentRe: "^(gà|đông|tảo,?|36|chuẩn|gốc|9|tháng|năm,?|dai|giòn\\.?|sơn|hưng|yên|đặc|sản)$" } }, null, 1));

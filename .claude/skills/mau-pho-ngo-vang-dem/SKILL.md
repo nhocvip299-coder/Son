@@ -16,3 +16,4 @@ Học từ `autosocial.topexpert.vn/pho-ngo-vang-dem/preview.mp4` (công khai). 
 - giọng gốc to thì đặt `voiceVolume` để SFX nổi, master đưa về -14 LUFS. Kiểm bằng `scripts/style/sfx_check.py` (âm mix/giọng đã lọc highpass 2,5 kHz).
 - Mốc từ: whisper `-dtw large.v3.turbo` + `scripts/pipeline/dtw_words.py`; DTW có thể bỏ sót câu, đối chiếu với `transcribe.mjs`.
 - Phụ đề phải giữ ≥0,35 s sau từ cuối. Số/huy hiệu đặt bên phía trống, không đè mặt hoặc món ăn (kiểm bằng `scripts/style/stills.mjs`).
+- Xuất 4K: nguồn `src-hq.mp4` (cắt từ file gốc 4K, x264 CRF 6), `remotion render ... --scale=2 --jpeg-quality=100 --crf=14 --muted`, ghép tiếng đã master bằng `-c copy`. Khoảng 25 phút/bản 40 giây, ~180 MB.

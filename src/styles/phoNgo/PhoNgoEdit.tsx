@@ -51,6 +51,10 @@ export type PhoNgoPlan = {
   wordsY?: number;
   accentRe?: string;
   sfxVolume?: number;
+  /** "c" = UI cong nghe (mac dinh), "d" = game/reward (scripts/style/sfx_kit_game.py, theo mau TikTok nguoi dung gui). */
+  sfxKit?: "c" | "d";
+  /** Tieng dat tay them (chi bo "d"), vd "blast" luc phong can. */
+  extraSfx?: Array<{ ms: number; n: string; vol: number }>;
   /** Giong goc qua to -> ha truoc khi tron (master se dua ve -14 LUFS). */
   voiceVolume?: number;
 };
@@ -246,6 +250,22 @@ const events = (cues: PnCue[]): Ev[] => {
   return ev.filter((e) => e.strong || !ev.some((o) => o.strong && Math.abs(o.ms - e.ms) < 450));
 };
 
+// Bo "D": moi loai khoi mot tieng rieng. pre = ms tu dau file toi diem cham.
+const eventsD = (cues: PnCue[], extra: Ev[]): Ev[] => {
+  const ev: Ev[] = extra.map((e) => ({ ...e, strong: true }));
+  let num = 0;
+  for (const c of cues) {
+    if (c.type === "tieude") ev.push({ ms: c.at, n: "chan", vol: 1, strong: true });
+    else if (c.type === "dai") ev.push({ ms: c.at, n: "riser", vol: 0.55, pre: 740, strong: true }, { ms: c.at, n: "woosh", vol: 0.9, pre: 170, strong: true });
+    else if (c.type === "so") ev.push({ ms: c.at, n: num++ % 2 ? "unlock" : "levelup", vol: 0.46, strong: true });
+    else if (c.type === "huyhieu" || c.type === "thanh") ev.push({ ms: c.at, n: "reward", vol: 0.42, strong: true });
+    else if (c.type === "the") c.rows.forEach((r) => ev.push({ ms: r.at, n: "coin", vol: 0.42, strong: true }));
+    else if (c.type === "nut") ev.push({ ms: c.at, n: "click", vol: 0.9, strong: true }, { ms: c.at, n: "choir", vol: 0.38, strong: true });
+    else ev.push({ ms: (c.big.find((w) => w.v) ?? c.big[0]).at, n: "click", vol: 1 });
+  }
+  return ev.filter((e) => e.strong || !ev.some((o) => o.strong && Math.abs(o.ms - e.ms) < 350));
+};
+
 const Cam: React.FC<{ shots: PnShot[]; children: React.ReactNode }> = ({ shots, children }) => {
   const ms = useMs();
   const s = shots.find((x) => ms >= x.startMs && ms < x.endMs) ?? shots[shots.length - 1];
@@ -261,7 +281,8 @@ export const PhoNgoEdit: React.FC<{ plan: PhoNgoPlan }> = ({ plan }) => {
       <Start.Provider value={c.startMs}>{c.type === "dai" ? <Body c={c} /> : <Soft endMs={c.endMs}><Body c={c} /></Soft>}</Start.Provider>
     </Sequence>
   );
-  const sfx: SfxCue[] = events(plan.cues).map((e) => ({ frame: Math.max(0, toF(e.ms - (e.pre ?? 0))), sfx: `vd-c-${e.n}` as SfxName, volume: Math.min(1, e.vol * (plan.sfxVolume ?? 1)) }));
+  const kit = plan.sfxKit ?? "c";
+  const sfx: SfxCue[] = (kit === "d" ? eventsD(plan.cues, plan.extraSfx ?? []) : events(plan.cues)).map((e) => ({ frame: Math.max(0, toF(e.ms - (e.pre ?? 0))), sfx: `vd-${kit}-${e.n}` as SfxName, volume: Math.min(1, e.vol * (plan.sfxVolume ?? 1)) }));
   return (
     <AbsoluteFill style={{ backgroundColor: PN.wood }}>
       <Cam shots={plan.shots}>

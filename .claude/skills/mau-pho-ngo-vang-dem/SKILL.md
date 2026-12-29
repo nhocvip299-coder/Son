@@ -12,6 +12,7 @@ Học từ `autosocial.topexpert.vn/pho-ngo-vang-dem/preview.mp4` (công khai). 
 - Cue: `tieude` (đầu video), `pd` (phụ đề 2 tầng), `the` (thẻ cam, thay phụ đề trong đoạn liệt kê), `so`, `huyhieu`, `thanh`, `nut`, `dai` (chuyển cảnh; `at` = lúc phủ kín, đổi `shots` đúng mốc đó, đặt vào chỗ ngắt hơi).
 - `shots`: phóng/dời khung. Nguồn cắt từ 4K (vd 1620x2880) để phóng gần vẫn nét.
 - Bản từng chữ: bỏ `pd`, thêm `words` + `wordsY 1235`, giữ các khối còn lại.
-- SFX: bộ `vd-c-*`; giọng gốc to thì đặt `voiceVolume` để SFX nổi, master đưa về -14 LUFS. Kiểm bằng `scripts/style/sfx_check.py` (âm mix/giọng đã lọc highpass 2,5 kHz).
+- SFX: `sfxKit: "d"` = bộ game/reward theo mẫu TikTok người dùng gửi (`scripts/style/sfx_kit_game.py`, tự tổng hợp, không cắt âm gốc vì bản quyền): tiêu đề=chan, dải=riser+woosh, số=levelup/unlock, huy hiệu/thanh=reward, thẻ=coin, nút=click+choir, phụ đề=click, `extraSfx` blast khi phóng cận. SFX giữ dưới giọng ≥2,5 dB ở dải 300–4000 Hz. Bỏ trống = bộ `vd-c-*`. Đổi SFX không cần render lại hình: render `--codec=wav` rồi ghép.
+- giọng gốc to thì đặt `voiceVolume` để SFX nổi, master đưa về -14 LUFS. Kiểm bằng `scripts/style/sfx_check.py` (âm mix/giọng đã lọc highpass 2,5 kHz).
 - Mốc từ: whisper `-dtw large.v3.turbo` + `scripts/pipeline/dtw_words.py`; DTW có thể bỏ sót câu, đối chiếu với `transcribe.mjs`.
 - Phụ đề phải giữ ≥0,35 s sau từ cuối. Số/huy hiệu đặt bên phía trống, không đè mặt hoặc món ăn (kiểm bằng `scripts/style/stills.mjs`).
